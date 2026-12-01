@@ -1,38 +1,38 @@
 {
   "prices": {
     "gold": {
-      "price_per_gram_inr": 12431.25,
-      "price_usd_oz": 4110.88,
-      "change_percent": 0.96,
-      "change_value_usd": 39.2,
-      "price_per_10g_inr": 124312.48
+      "price_per_gram_inr": 10741.83,
+      "price_usd_oz": 3616.62,
+      "change_percent": -0.28,
+      "change_value_usd": -10.33,
+      "price_per_10g_inr": 107418.27
     },
     "silver": {
-      "price_per_gram_inr": 159.63,
-      "price_usd_oz": 52.79,
-      "change_percent": 1.62,
-      "change_value_usd": 0.84,
-      "price_per_kg_inr": 159630.43
+      "price_per_gram_inr": 128.32,
+      "price_usd_oz": 43.2,
+      "change_percent": 0.51,
+      "change_value_usd": 0.22,
+      "price_per_kg_inr": 128319.96
     },
     "platinum": {
-      "price_per_gram_inr": 4690.45,
-      "price_usd_oz": 1551.08,
-      "change_percent": 0.78,
-      "change_value_usd": 12.08
+      "price_per_gram_inr": 3878.07,
+      "price_usd_oz": 1305.69,
+      "change_percent": -0.17,
+      "change_value_usd": -2.16
     },
     "currencies": {
-      "USD_INR": 94.0567,
-      "EUR_INR": 104.8687,
-      "GBP_INR": 125.677,
-      "JPY_INR": 0.594,
-      "CHF_INR": 114.7453,
-      "AUD_INR": 64.6127,
-      "CAD_INR": 66.6313,
-      "SGD_INR": 73.3157
+      "USD_INR": 92.3814,
+      "EUR_INR": 100.6005,
+      "GBP_INR": 120.4922,
+      "JPY_INR": 0.5787,
+      "CHF_INR": 109.8079,
+      "AUD_INR": 61.1029,
+      "CAD_INR": 64.711,
+      "SGD_INR": 71.5525
     },
-    "gold_silver_ratio": 77.88,
-    "timestamp": "2026-11-09T11:54:14.425351",
+    "gold_silver_ratio": 83.71,
+    "timestamp": "2026-12-01T02:57:39.259334",
     "source": "GoldAPI"
   },
-  "timestamp": "2026-11-09T11:54:14.455706"
+  "timestamp": "2026-12-01T02:57:39.260073"
 }
