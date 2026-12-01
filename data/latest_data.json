@@ -1,24 +1,24 @@
 {
   "prices": {
     "gold": {
-      "price_per_gram_inr": 10741.83,
-      "price_usd_oz": 3616.62,
-      "change_percent": -0.28,
-      "change_value_usd": -10.33,
-      "price_per_10g_inr": 107418.27
+      "price_per_gram_inr": 10714.03,
+      "price_usd_oz": 3607.26,
+      "change_percent": -0.54,
+      "change_value_usd": -19.68,
+      "price_per_10g_inr": 107140.27
     },
     "silver": {
-      "price_per_gram_inr": 128.32,
-      "price_usd_oz": 43.2,
-      "change_percent": 0.51,
-      "change_value_usd": 0.22,
-      "price_per_kg_inr": 128319.96
+      "price_per_gram_inr": 128.27,
+      "price_usd_oz": 43.19,
+      "change_percent": 0.47,
+      "change_value_usd": 0.2,
+      "price_per_kg_inr": 128269.47
     },
     "platinum": {
-      "price_per_gram_inr": 3878.07,
-      "price_usd_oz": 1305.69,
-      "change_percent": -0.17,
-      "change_value_usd": -2.16
+      "price_per_gram_inr": 3900.24,
+      "price_usd_oz": 1313.15,
+      "change_percent": 0.41,
+      "change_value_usd": 5.31
     },
     "currencies": {
       "USD_INR": 92.3814,
@@ -30,8 +30,8 @@
       "CAD_INR": 64.711,
       "SGD_INR": 71.5525
     },
-    "gold_silver_ratio": 83.71,
-    "timestamp": "2026-12-01T02:57:39.259334",
+    "gold_silver_ratio": 83.53,
+    "timestamp": "2026-12-01T21:41:42.880632",
     "source": "GoldAPI"
   },
   "currencies": {
@@ -53,8 +53,8 @@
         "sell": 65,
         "hold": 25
       },
-      "summary": "Gold is showing negative signals. Slight decline of -0.3%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-01T02:57:43.482175",
+      "summary": "Gold is showing negative signals. Slight decline of -0.5%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-01T21:41:47.497810",
       "source": "rule-based"
     },
     "silver": {
@@ -66,19 +66,19 @@
         "hold": 29
       },
       "summary": "Silver is showing negative signals. Positive daily movement of 0.5%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-01T02:57:43.531978",
+      "timestamp": "2026-12-01T21:41:47.542303",
       "source": "rule-based"
     },
     "platinum": {
       "metal": "platinum",
       "recommendation": "SELL",
       "confidence": {
-        "buy": 10,
-        "sell": 65,
-        "hold": 25
+        "buy": 15,
+        "sell": 56,
+        "hold": 29
       },
-      "summary": "Platinum is showing negative signals. Slight decline of -0.2%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-01T02:57:43.585208",
+      "summary": "Platinum is showing negative signals. Positive daily movement of 0.4%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-01T21:41:47.588772",
       "source": "rule-based"
     }
   },
@@ -90,14 +90,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -9.3% in 4 weeks",
+        "Weak momentum: -9.5% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 107418.27,
+      "support": 107140.27,
       "resistance": 134616.17,
-      "current_price": 107418.27,
-      "ma_short": 118342.62,
-      "ma_long": 126005.6,
+      "current_price": 107140.27,
+      "ma_short": 118273.12,
+      "ma_long": 125982.43,
       "trend_score": -3.5
     },
     "silver": {
@@ -107,14 +107,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -14.5% in 4 weeks",
+        "Weak momentum: -14.6% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 128319.96,
+      "support": 128269.47,
       "resistance": 203128.02,
-      "current_price": 128319.96,
-      "ma_short": 148819.92,
-      "ma_long": 176546.55,
+      "current_price": 128269.47,
+      "ma_short": 148807.3,
+      "ma_long": 176542.34,
       "trend_score": -3.5
     },
     "platinum": {
@@ -124,44 +124,35 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -11.6% in 4 weeks",
+        "Weak momentum: -11.1% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 3878.07,
+      "support": 3900.24,
       "resistance": 5662.91,
-      "current_price": 3878.07,
-      "ma_short": 4403.21,
-      "ma_long": 4978.26,
+      "current_price": 3900.24,
+      "ma_short": 4408.75,
+      "ma_long": 4980.11,
       "trend_score": -3.5
     }
   },
   "news": [
     {
-      "title": "Dollar hovers near 20-month high ahead of US labour data",
-      "description": "With traders on edge for significant labor data and an upcoming Federal Reserve meeting, the US dollar is close to touching a 20-month high. The euro has fallen to its lowest level since early April 2025, now at $1.0885, while the Japanese yen is under significant strain, approaching the critical 16",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms",
+      "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+      "description": "Singapore Airlines has approved a significant capital injection into Air India to maintain its stake in the airline. This capital infusion aims to support Air India's efforts in raising up to 300 billion rupees in equity. The Indian carrier previously announced a record annual loss, prompting the ne",
+      "url": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-01",
       "image": "",
-      "category": "central_bank"
+      "category": "currency"
     },
     {
-      "title": "Gold eases as firm dollar, Fed-hike bets weigh",
-      "description": "Gold prices edged lower as the dollar strengthened, seeing a decline of 0.4% in spot gold and 0.8% in futures, amidst fluctuating market conditions. Meanwhile, global stock markets ended November on a mildly optimistic note despite facing recent setbacks. The Bank of Japan's comments on inflation vi",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms",
+      "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says",
+      "description": "BlackRock Investment Institute expects the recent return of foreign investors to Indian equities to continue into 2027, as resilient growth in Asia's third-largest economy provides a diversification opportunity for global funds heavily exposed to the AI theme.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/foreign-inflows-to-india-stocks-should-stretch-into-2027-blackrock-investment-institute-says/articleshow/136332808.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-01",
       "image": "",
-      "category": "central_bank"
-    },
-    {
-      "title": "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
-      "description": "MSCI Inc.\u2019s index for Asia Pacific shares rose 0.4%, led by gains in South Korean equities. Sentiment toward stocks remained firm as US equity-index futures climbed 0.2% early Tuesday. That came after the S&amp;P 500 Index and the Nasdaq 100 Index advanced, with a key gauge of semiconductor-related ",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-update-asian-stocks-rise-on-ai-trade-bonds-hold-losses/articleshow/136310759.cms",
-      "source": "Economic Times Markets",
-      "date": "2026-12-01",
-      "image": "",
-      "category": "geopolitics"
+      "category": "market"
     },
     {
       "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Retreats As Dollar Tests Yearly Highs - FXEmpire",
@@ -173,238 +164,247 @@
       "category": "currency"
     },
     {
-      "title": "Gold prices extend recovery as focus shifts to US jobs data",
-      "description": "Gold prices experienced a significant uptick on Monday, continuing the positive trend from last week as investor focus shifts towards the impending US employment report. Analysts predict an interest rate boost from the Federal Reserve next week, which could e\u2026",
-      "url": "https://m.economictimes.com/markets/commodities/news/gold-prices-extend-recovery-as-focus-shifts-to-us-jobs-data/articleshow/136279291.cms",
-      "source": "Economictimes.com",
-      "date": "2026-11-30",
-      "image": "https://img.etimg.com/thumb/msid-136279341,resizemode-4,width-1200,height-900,imgsize-2216329,overlay-etmarkets/articleshow.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Andhra Pradesh-born Raja Reddy becomes 1st Telugu to sit in Australia\u2019s Victoria Parliament",
-      "description": "Raja Ramesh Reddy has triumphed in the Victoria Parliament election for the Point Cook seat in Melbourne, signaling a pivotal win for the Liberal party in this area. His campaign concentrated on enhancing police presence and boosting infrastructure investment\u2026",
-      "url": "https://timesofindia.indiatimes.com/city/vijayawada/rajahmundry-born-raja-reddy-becomes-first-telugu-to-sit-in-australias-victoria-parliament/articleshow/136275011.cms",
+      "title": "Metro Phase-III To Connect NMRDA Growth Centres, Fadnavis Pitches Nagpur As Investment Magnet",
+      "description": "Nagpur Metro Phase III to link NMRDA growth centres; Fadnavis pitches city as investment hub as meet showcases 16 projects worth Rs40,000 crore.",
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/metro-phase-iii-to-connect-nmrda-growth-centres-fadnavis-pitches-nagpur-as-investment-magnet/articleshow/136307468.cms",
       "source": "The Times of India",
       "date": "2026-11-30",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136275010/136275010.jpg",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136307467/136307467.jpg",
       "category": "market"
     },
     {
-      "title": "$1.5 trillion intergenerational wealth transfer: Where will the next generation invest? What it means for capital markets",
-      "description": "As wealth gets transferred, its form is evolving. The next generation is moving from illiquid and concentrated holdings to diversified, financialised portfolios. Mutual funds, equities, portfolio management services, and alternative investments will increasin\u2026",
-      "url": "https://m.economictimes.com/wealth/invest/1-5-trillion-intergenerational-wealth-transfer-where-will-the-next-generation-invest-what-it-means-for-capital-markets/articleshow/136228934.cms",
-      "source": "Economictimes.com",
+      "title": "Call On Rs 68k-Cr Waiver Of Farm Power Dues In Winter Session",
+      "description": "Maharashtra CM Fadnavis says decision on Rs 68,000-crore farm power dues waiver due in winter session; aims 12-hour daytime supply in a year.",
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/call-on-rs-68k-cr-waiver-of-farm-power-dues-in-winter-session/articleshow/136306995.cms",
+      "source": "The Times of India",
       "date": "2026-11-30",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-133140,resizemode-75,msid-136228934/wealth/invest/1-5-trillion-intergenerational-wealth-transfer-where-will-the-next-generation-invest-what-it-means-for-capital-markets.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Stretchable electronic skin for human\u2013robot interaction using chitosan\u2013glycerol substrate upcycled from exoskeletons of Tenebrio molitor larvae",
-      "description": "Scientific Reports - Stretchable electronic skin for human\u2013robot interaction using chitosan\u2013glycerol substrate upcycled from exoskeletons of Tenebrio molitor larvae",
-      "url": "https://www.nature.com/articles/s41598-026-59969-8",
-      "source": "Nature.com",
-      "date": "2026-11-30",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-59969-8/MediaObjects/41598_2026_59969_Fig1_HTML.png",
-      "category": "market"
-    },
-    {
-      "title": "Sustained government capex crucial to support domestic demand amid global headwinds: EY Report",
-      "description": "Sustaining government capital expenditure is crucial for maintaining domestic demand while export demand remains strong. Capital expenditure growth has slowed compared to the previous year, prompting the need for continued investment. The report highlights a \u2026",
-      "url": "https://m.economictimes.com/news/economy/finance/government-capital-expenditure-vital-for-economic-growth-amid-global-uncertainties-ey-report/articleshow/136279718.cms",
-      "source": "Economictimes.com",
-      "date": "2026-11-30",
-      "image": "https://img.etimg.com/thumb/msid-136279717,resizemode-4,width-1200,height-900,imgsize-159350,overlay-economictimes/articleshow.jpg",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136306992/136306992.jpg",
       "category": "supply_demand"
     },
     {
-      "title": "GIFF holds 29th AGM on Artificial Intelligence in Ghana\u2019s Logistics Industry",
-      "description": "The Ghana Institute of Freight Forwarders (GIFF) has held its 29th Annual General Meeting (AGM) in Takoradi, bringing together government officials, industry regulators, freight forwarders and other logistics stakeholders to deliberate on the future of the in\u2026",
-      "url": "https://thechronicle.com.gh/giff-holds-29th-agm-on-artificial-intelligence-in-ghanas-logistics-industry/",
-      "source": "Thechronicle.com.gh",
+      "title": "UP Assembly strength to rise to 605 without state division: Yogi",
+      "description": "UP CM Yogi Adityanath says UP Assembly seats may rise from 403 to 605 without state division; 33% women\u2019s quota to start in 2029 after delimitation.",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/up-assembly-strength-to-rise-to-605-without-state-division-yogi/articleshow/136306737.cms",
+      "source": "The Times of India",
       "date": "2026-11-30",
-      "image": "https://thechronicle.com.gh/wp-content/uploads/2026/11/1-22.jpg",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136306736/136306736.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Saini invites overseas Haryanvis to Gita Mahotsav in Kurukshetra",
+      "description": "Haryana CM Nayab Singh Saini invites overseas Haryanvis in UK to attend International Gita Jayanti Mahotsav in Kurukshetra, Dec 5-25.",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/saini-invites-overseas-haryanvis-to-gita-mahotsav-in-kurukshetra/articleshow/136306222.cms",
+      "source": "The Times of India",
+      "date": "2026-11-30",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136306221/136306221.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Leopold Aschenbrenner's investor letter reveals how human his AI-obsessed hedge fund is",
+      "description": "The hedge fund has made its name by betting big on a world in which AI replace people. Its own processes are still very human.",
+      "url": "https://www.businessinsider.com/situational-awareness-human-led-process-leopold-aschenbrenner-letter-2026-11",
+      "source": "Business Insider",
+      "date": "2026-11-30",
+      "image": "https://i.insider.com/6b0dc08d73f126f9eccbbce3?width=1200&format=jpeg",
+      "category": "market"
+    },
+    {
+      "title": "Haryana bags Rs 16,800cr investment commitments during CM\u2019s UK visit",
+      "description": "Haryana secures Rs 16,800 crore investment commitments during CM Nayab Singh Saini\u2019s UK visit; talks also include a global university campus proposal and Policy-2026 incentives.",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/haryana-bags-rs-16800cr-investment-commitments-during-cms-uk-visit/articleshow/136305702.cms",
+      "source": "The Times of India",
+      "date": "2026-11-30",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
+    },
+    {
+      "title": "SGB premature redemption December 2026: Gold bond exit dates and application deadlines",
+      "description": "Investors must pay attention to the application deadlines, which fall before the respective redemption dates. Missing the specified deadline could mean waiting until the next eligible premature redemption opportunity",
+      "url": "https://www.livemint.com/money/personal-finance/sgb-premature-redemption-december-2026-gold-bond-exit-dates-and-application-deadlines-11796061114008.html",
+      "source": "Livemint",
+      "date": "2026-11-30",
+      "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/sgbs_1796062377973_OjLY_1796062396931_3eHW_b82aa37d-95c0-4c0c-b34c-165f247963d4_2VE5.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "Welfare or freebie? Blurred line puts states\u2019 finances under strain: NITI Aayog vice-chairperson Ashok Kumar Lahiri",
+      "description": "NITI Aayog\u2019s Ashok Lahiri warns blurred welfare vs freebies is boosting subsidies and cash transfers, straining states\u2019 finances and limiting capital spending.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/welfare-or-freebie-blurred-line-puts-states-finances-under-strain-niti-aayog-vice-chairperson-ashok-kumar-lahiri/articleshow/136305508.cms",
+      "source": "The Times of India",
+      "date": "2026-11-30",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136305502/136305502.jpg",
       "category": "geopolitics"
     },
     {
-      "title": "Seiden Law LLP: US Federal Judge Grants Yim Leak the Right to Seek Discovery From Whale Hunting Contributor Jacob Sims",
-      "description": "-A US federal judge in Washington, D.C. has granted the application of Cambodian businessman Yim Leak under 28 U.S.C. 1782, authorizing him to serve subpoenas ...",
-      "url": "https://en.antaranews.com/news/446255/seiden-law-llp-us-federal-judge-grants-yim-leak-the-right-to-seek-discovery-from-whale-hunting-contributor-jacob-sims",
-      "source": "Antaranews.com",
+      "title": "EXCLUSIVE: Amiri Enters Fine Jewelry With Spinelli\u00a0Kilcollin",
+      "description": "Amiri makes its fine jewelry debut in collaboration with Los Angeles jeweler Spinelli Kilcollin, with pieces priced from $1,200 to $29,900.",
+      "url": "https://wwd.com/accessories-news/jewelry/exclusive-amiri-enter-fine-jewelry-with-spinelli-kilcollin-1239470514/",
+      "source": "WWD",
       "date": "2026-11-30",
-      "image": "https://cdn.antaranews.com/cache/1200x800/2020/03/23/Logo-BusinessWire-800x600.jpg",
+      "image": "https://wwd.com/wp-content/uploads/2026/11/01-INES-MANAI_AMIRI-SS27_SHOT_27_0847_4x5-1920.jpg",
+      "category": "market"
+    },
+    {
+      "title": "They painted their dark cherry cabinets Benjamin Moore Greenwich Village with white uppers: a whole new kitchen",
+      "description": "If you grew up in an American tract home between 2004 and 2014, you already know this kitchen on sight: dark cherry shaker cabinets, white subway tile over grey-veined quartz, a stainless microwave above a stainless range, little silver tombstone pulls on eve\u2026",
+      "url": "https://www.thecoolist.com/they-painted-their-dark-cherry-cabinets-benjamin-moore-greenwich-village-with-white-uppers-a-whole-new-kitchen/",
+      "source": "Thecoolist.com",
+      "date": "2026-11-30",
+      "image": "https://cdn.thecoolist.com/wp-content/uploads/2026/11/dark-cherry-kitchen-before-greenwich-village-makeover.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "This Winter's Jewelry Trends Are Bold, Colorful, and Perfect for Holiday Party Season",
+      "description": "This winter's jewelry trends are bold, colorful, and made for holiday party season. Shop French hook earrings, candy-colored gemstones, and more.",
+      "url": "https://www.cosmopolitan.com/style-beauty/fashion/a74417830/winter-holiday-jewelry-trends/",
+      "source": "Cosmopolitan.com",
+      "date": "2026-11-30",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/2a7049c3-73bd-4cc7-859c-8cce510e26ee.jpeg?crop=0.52xw:0.446xh;0.263xw,0.04xh&resize=1200:*",
+      "category": "market"
+    },
+    {
+      "title": "Silver\u2019s Cyber Monday Sale",
+      "description": "This may be one of the last chances to buy silver cheap\u2026",
+      "url": "https://dailyreckoning.com/post/silvers-cyber-monday-sale",
+      "source": "Dailyreckoning.com",
+      "date": "2026-11-30",
+      "image": "https://images.ctfassets.net/vha3zb1lo47k/76Ces1jfnwKDiVyIgUp826/e4b8009b7868f1655dc4913b5698a2b0/dr-hero-img-11-30-26.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "Gold vs silver: Which precious metal is a better investment amid market volatility?",
+      "description": "While analysts remain positive on gold over the long term, they consider silver a relatively riskier investment because of its higher price volatility and exposure to industrial demand",
+      "url": "https://www.livemint.com/money/personal-finance/gold-vs-silver-which-precious-metal-is-a-better-investment-amid-market-volatility-11796056867063.html",
+      "source": "Livemint",
+      "date": "2026-11-30",
+      "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/goldsilver_1796056969749_zzGH_1796056988662_Km6u_d78f8408-2893-4535-a6b2-0ae11feec3ca_svF3.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Gold dips 1%, silver down 2% as dollar rises",
+      "description": "The prices of gold and silver declined on Monday, with the former falling by more than 1% and the latter shedding 2%. The metals were pressured by a stronger US dollar and expectations of a hawkish Fe...",
+      "url": "https://biztoc.com/x/66bdec36ecc6ee33",
+      "source": "Biztoc.com",
+      "date": "2026-11-30",
+      "image": "https://cdn.biztoc.com/66bdec36ecc6ee33_s.webp",
+      "category": "currency"
+    },
+    {
+      "title": "Comes Advent",
+      "description": "\u201cTo live outside the law you must be honest.\u201d \u2014 Bob Dylan",
+      "url": "https://www.kunstler.com/p/comes-advent",
+      "source": "Kunstler.com",
+      "date": "2026-11-30",
+      "image": "https://substackcdn.com/image/fetch/$s_!Vdij!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F162f70e8-0f91-470a-a03b-2e31aec48093_700x572.jpeg",
+      "category": "market"
+    },
+    {
+      "title": "Money news you might have missed: 8th Pay Commission, EPFO reforms, gold adulteration, ATM charges and RBI rules",
+      "description": "The past week brought several developments for savers, investors and bank customers, ranging from proposed EPFO withdrawal changes and 8th Pay Commission demands to revised ATM directions and new safeguards against digital payment fraud.",
+      "url": "https://www.livemint.com/money/money-news-you-might-have-missed-8th-pay-commission-epfo-reforms-gold-adulteration-atm-charges-and-rbi-rules-11796044456495.html",
+      "source": "Livemint",
+      "date": "2026-11-30",
+      "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/EPFO_1796045376483_Iheb_1796045376661_UmXF_e871ba7c-54d0-4a2f-ad28-b7b859d7ae53_XUjV.png",
       "category": "central_bank"
     },
     {
-      "title": "Does the USA have fur farms?",
-      "description": "Does the USA Have Fur Farms? An In-Depth Look Yes, the USA does indeed have fur farms, although their numbers have significantly declined over the past few decades due to economic factors, ethical concerns, and changing consumer preferences. These farms prima\u2026",
-      "url": "https://www.lifesciencesworld.com/does-the-usa-have-fur-farms/",
-      "source": "Lifesciencesworld.com",
+      "title": "kazesynth added to PyPI",
+      "description": "A terminal UI and CLI to queue and run VapourSynth encodes.",
+      "url": "https://pypi.org/project/kazesynth/",
+      "source": "Pypi.org",
       "date": "2026-11-30",
       "image": null,
       "category": "market"
     },
     {
-      "title": "Asian shares extend rally as investors eye Nvidia woes, US jobs data",
-      "description": "Asian equities rebounded after a weak month, but investor sentiment remains clouded by concerns over Nvidia's governance and a US jobs report that could influence the Federal Reserve's rate decision",
-      "url": "https://www.business-standard.com/markets/news/asian-shares-extend-rally-as-investors-eye-nvidia-woes-us-jobs-data-126113000060_1.html",
-      "source": "Business Standard",
+      "title": "designoptpy-point added to PyPI",
+      "description": "DesignOptPy point algorithms and utilities",
+      "url": "https://pypi.org/project/designoptpy-point/",
+      "source": "Pypi.org",
       "date": "2026-11-30",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/01/full/1793502897-6179.jpg",
-      "category": "central_bank"
-    },
-    {
-      "title": "Stocks to watch: ITC Hotels, Lupin, SBI, NTPC, RailTel, GAIL, BCCL, BPCL",
-      "description": "Stocks to watch today: ITC Hotels, Lupin, SBI, NTPC, RailTel, GAIL, BCCL, BPCL, Devyani International, KEC International, among others, will be in focus.",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-itc-hotels-lupin-sbi-ntpc-railtel-gail-bccl-bpcl-126113000095_1.html",
-      "source": "Business Standard",
-      "date": "2026-11-30",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-01/30/full/1738177869-8806.jpg",
+      "image": null,
       "category": "market"
     },
     {
-      "title": "Nations Championship has been a winner but Fiji situation must be resolved \u2013 Patrick McKendry",
-      "description": "OPINION: The global competition gave spectators plenty of great rugby to watch.",
-      "url": "https://www.nzherald.co.nz/sport/rugby/nations-championship-has-been-a-winner-but-fiji-situation-must-be-resolved-patrick-mckendry/5EUF6C6LIRGMFDTTJ5EAJIODGU/",
-      "source": "New Zealand Herald",
+      "title": "Tishman Speyer Buys Second Multifamily Asset in South Florida",
+      "description": "Real estate giant Tishman Speyer is doubling down on South Florida after buying a second multifamily asset in the region.\u00a0 The New York-based firm paid $59.4 million for the ground lease of a 264-unit complex in Dania Beach, Fla., property records show. The e\u2026",
+      "url": "https://commercialobserver.com/2026/11/tishman-speyer-dania-point-kimco-realty-meyers-group/",
+      "source": "Commercial Observer",
       "date": "2026-11-30",
-      "image": "https://www.nzherald.co.nz/resizer/v2/CO5KRTYAPNBE3BQDG3Q7VLSDOA.jpg?auth=77993710d509ddfda27f1f5cd62ca68e830c3a332e8cc278e14a05d76b2b9e2a",
+      "image": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/11/Nikita-Rao-Avery-Dania-Point-Dania-Beach-FL-credit-Kim-Seng.jpg?quality=80",
       "category": "market"
     },
     {
-      "title": "UK Crypto Regulation: MPs Cut the Strategy Clause 9-6, Keep the Recovery Fix",
-      "description": "A Commons committee kept a power to fix crypto asset recovery rules and voted 9-6 to remove a statutory digital assets strategy from the Financial Services and Markets Bill.",
-      "url": "https://www.dcforecasts.com/regulation/uk-crypto-regulation-strategy-clause-recovery-power/",
-      "source": "Dcforecasts.com",
+      "title": "designoptpy-core added to PyPI",
+      "description": "Shared DesignOptPy algorithms, geometry, numerical methods, and data interfaces",
+      "url": "https://pypi.org/project/designoptpy-core/",
+      "source": "Pypi.org",
       "date": "2026-11-30",
-      "image": "https://www.dcforecasts.com/wp-content/uploads/2026/11/uk-crypto-regulation-strategy-clause-recovery-power.webp",
+      "image": null,
       "category": "market"
     },
     {
-      "title": "Defence law reveals a government invested in handing over Australian sovereignty",
-      "description": "With barely any debate or scrutiny, Labor has waved through a sweeping defence law that exalts the defence minister to egregious heights.\nThe post Defence law reveals a government invested in handing over Australian sovereignty appeared first on Crikey.",
-      "url": "https://www.crikey.com.au/2026/11/30/defence-law-labor-australia-defence-minister-richard-marles/",
-      "source": "Crikey",
+      "title": "designoptpy added to PyPI",
+      "description": "Engineering optimization algorithms and applications",
+      "url": "https://pypi.org/project/designoptpy/",
+      "source": "Pypi.org",
       "date": "2026-11-30",
-      "image": "https://assets.crikey.com.au/wp-content/uploads/sites/3/2026/11/20261110172364883980-original-copy.jpg?quality=70&w=840",
+      "image": null,
       "category": "market"
     },
     {
-      "title": "Washington spent $1.37 for every dollar it brought in. Here\u2019s where the money went",
-      "description": "Federal spending hit nearly $7.4 trillion in fiscal 2026, leaving a $2 trillion deficit as Social Security, Medicare and interest costs climb.",
-      "url": "https://www.foxnews.com/politics/washington-spent-1-37-every-dollar-brought-money-went",
-      "source": "Fox News",
+      "title": "Want a raise? Try this exercise before talking to your boss. #careeradvice #salary #careertips",
+      "description": "Business Insider is a global newsroom covering business, technology, innovation, and the economy. Visit our homepage for the ...",
+      "url": "https://biztoc.com/x/9abe410ea680ef9a",
+      "source": "Biztoc.com",
       "date": "2026-11-30",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/07/capitol-dome-statue.png",
-      "category": "central_bank"
+      "image": "https://cdn.biztoc.com/9abe410ea680ef9a_s.webp",
+      "category": "market"
     },
     {
-      "title": "They Promised Savings. They Pocketed Billions.",
-      "description": "Corporate megastores promised government debit-card mandates would lower prices for American families. Instead, they kept the profits.",
-      "url": "https://dailycaller.com/2026/11/29/they-promised-savings-they-pocketed-billions/",
+      "title": "\u2018Hunger Games\u2019 Up, \u2018Hexed\u2019 Down and More Takeaways From the Thanksgiving Box Office",
+      "description": "\"Sunrise on the Reaping\" tides theaters over before the holiday feast, but Hollywood's original animation struggles continue\nThe post \u2018Hunger Games\u2019 Up, \u2018Hexed\u2019 Down and More Takeaways From the Thanksgiving Box Office appeared first on TheWrap.",
+      "url": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-up-hexed-down-and-more-takeaways-from-the-thanksgiving-box-office/",
+      "source": "TheWrap",
+      "date": "2026-11-30",
+      "image": "https://www.thewrap.com/wp-content/uploads/2026/11/Screenshot-682.png",
+      "category": "market"
+    },
+    {
+      "title": "Anthropic Jumps 15.9% as AI Firms Claw Back Losses",
+      "description": "More gains for technology stocks on Monday helped a mixed US market trim the losses for its manic November. The S&P 500 rose 47.24 points, or 0.6%, to 7,344.73 and is on its first two-day winning streak in three weeks. The Dow Jones Industrial Average rose...",
+      "url": "https://www.newser.com/story/400844/anthropic-jumps-159-as-ai-firms-claw-back-losses.html",
+      "source": "Newser",
+      "date": "2026-11-30",
+      "image": "https://cdn.newser.com/image/1727512-17-20261130153644-anthropic-jumps-159-ai-firms-claw-back-losses.jpeg",
+      "category": "market"
+    },
+    {
+      "title": "2027: Shagari urges Sokoto residents to back Tinubu, Aliyu\u2019s re-election",
+      "description": "Former minister Mukhtar Shehu Shagari urges Sokoto residents to back Tinubu and Governor Aliyu\u2019s re-election in 2027, citing continuity and development.\n\nRead More: https://punchng.com/2027-shagari-urges-sokoto-residents-to-back-tinubu-aliyus-re-election/",
+      "url": "https://punchng.com/2027-shagari-urges-sokoto-residents-to-back-tinubu-aliyus-re-election/",
+      "source": "The Punch",
+      "date": "2026-11-30",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2026/08/21021051/A-former-Deputy-Governor-of-Sokoto-State-Mukhtar-Shehu-Shagari._1787274651.webp",
+      "category": "market"
+    },
+    {
+      "title": "Environment minister outlines 'building blocks' of climate plan",
+      "description": "Environment and Climate Change Minister Julie Dabrusin outlined in broad strokes the Carney government's approach to dealing with climate change, but stopped short of saying when Canadians will see a detailed plan.",
+      "url": "https://www.cbc.ca/news/politics/carney-government-climate-plan-9.7442324",
+      "source": "CBC News",
+      "date": "2026-11-30",
+      "image": "https://i.cbc.ca/ais/61413a74-38f5-47c0-a2fc-5fb2baf9a404,1796073765813/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C197%2C8305%2C4671%29%3B",
+      "category": "market"
+    },
+    {
+      "title": "Here\u2019s Why Pro-Gun Legal Group Wants To Keep Suit Against Trump Administration Going",
+      "description": "A pro-Second Amendment legal group told a federal court an August memo from the Justice Department did not render a case over a gun ban \u201cmoot.\u201d",
+      "url": "https://dailycaller.com/2026/11/30/heres-why-a-pro-gun-legal-group-wants-to-keep-suing-the-trump-administration/",
       "source": "The Daily Caller",
       "date": "2026-11-30",
-      "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F11%2FMrMegastore%2520Daily%2520Caller%2520640x360%2520(1)-1.png",
-      "category": "market"
-    },
-    {
-      "title": "Dollar hovers near 20-month high on AI rally, bets on tighter Fed policy",
-      "description": "The US dollar gained as renewed demand for AI-linked stocks drew capital into US assets, while markets weighed the prospect of tighter Federal Reserve policy and a possible Bank of Japan rate hike",
-      "url": "https://www.business-standard.com/markets/news/dollar-hovers-near-20-month-high-on-ai-rally-bets-on-tighter-fed-policy-126113000071_1.html",
-      "source": "Business Standard",
-      "date": "2026-11-30",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/18/full/1789713006-6008.JPG",
+      "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F11%2FDCNF%2520-%25202A%2520NPS%2520Gun%2520Ban%2520-%2520Featured.jpg",
       "category": "central_bank"
-    },
-    {
-      "title": "EU to Station Troops in Ukraine, Anthropic IPO Set for $1T Valuation, Gates Says Catastrophe May Be Needed",
-      "description": "Today\u2019s Digest covers EU troops in Ukraine, Ukraine-Russia talks, Iran missile claims, Hegseth impeachment stall, Anthropic IPO, China yuan bonds in Canada, AI regulations, Gates on cyberattacks, blackout risks, and nuclear energy issues. Geopolitics Brussels\u2026",
-      "url": "https://activistpost.com/eu-to-station-troops-in-ukraine-anthropic-ipo-set-for-1t-valuation-gates-says-catastrophe-may-be-needed/",
-      "source": "Activistpost.com",
-      "date": "2026-11-30",
-      "image": "https://activistpost.com/wp-content/uploads/2026/11/iranian-revolutionary-guard-hacker-1794245989941-gj3rbs-1024x683.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "2027 could finally see a true emerging-market rally: Harsh Gupta Madhusudan",
-      "description": "With double-digit earnings growth, valuations at around 20x, and rupee recovering to 92 levels against the dollar, there are enough tailwinds for both domestic & foreign investors to stay put, he said",
-      "url": "https://www.business-standard.com/markets/news/2027-could-finally-see-a-true-emerging-market-rally-harsh-gupta-madhusudan-126112900069_1.html",
-      "source": "Business Standard",
-      "date": "2026-11-30",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/29/full/1795918773-8982.png",
-      "category": "currency"
-    },
-    {
-      "title": "Gold and silver prices may gain on this week\u2019s AI headlines, payrolls data \u2013 Saxo Bank - Kitco",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOdmFudmhJVzhlUk9tcW5tVXRsVVA3c244b2lsOENndHdGT2ZnUjItM21GWE9SQVRra0pETWxKTDBFNzJDLVBfelNJc0NpMUZPMnBpOGIyUjdNdDBNQTVab18wLUxtY095c3VLa1Jua09wTGFNaC1QbXNZdmozeTdWOWhJUmtCY0xxclRsZHdRSTNZWlVYRWFCMGdfcWdzb01OY3Rzd2xiZHFwOUVrY09LMkhad3lFSkR3b0",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdmFudmhJVzhlUk9tcW5tVXRsVVA3c244b2lsOENndHdGT2ZnUjItM21GWE9SQVRra0pETWxKTDBFNzJDLVBfelNJc0NpMUZPMnBpOGIyUjdNdDBNQTVab18wLUxtY095c3VLa1Jua09wTGFNaC1QbXNZdmozeTdWOWhJUmtCY0xxclRsZHdRSTNZWlVYRWFCMGdfcWdzb01OY3Rzd2xiZHFwOUVrY09LMkhad3lFSkR3b0Jyag?oc=5",
-      "source": "Google News - Precious Metals",
-      "date": "2026-11-30",
-      "image": "",
-      "category": "metals"
-    },
-    {
-      "title": "Commodity Corner: Oil heads for first monthly decline since June; gold extends gains ahead of US jobs data - Moneycontrol.com",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZk5EQzFXRnNyY1gwbVlLNTRsVW1uQ1ZBQURpVFk4NDZVbWJKQ2FNUU9MRHcxOC04X1Ytay1Yc1k3UnE4V24zaV9hZHpaUHpLWktmZUM0WTJIM0p1RVFJbGhyTElRenlkTUVHejVsOFdpbTQzZGxwWDVUc0pTTUdRTHJRUllWakIzUzlkcTByU0k2YUtySmF2RG9MZXNCYU9sUHhZbmRLTnZGZ0w3dG5tbndaS2NnZVdJdk",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZk5EQzFXRnNyY1gwbVlLNTRsVW1uQ1ZBQURpVFk4NDZVbWJKQ2FNUU9MRHcxOC04X1Ytay1Yc1k3UnE4V24zaV9hZHpaUHpLWktmZUM0WTJIM0p1RVFJbGhyTElRenlkTUVHejVsOFdpbTQzZGxwWDVUc0pTTUdRTHJRUllWakIzUzlkcTByU0k2YUtySmF2RG9MZXNCYU9sUHhZbmRLTnZGZ0w3dG5tbndaS2NnZVdJdkEtN3VLVXgzZW45QUVCeGk5Y0xEUVV6UkIxaDRhZnZxaUFUWW9zYnlkWHJQZVlkNU9hNkJQTVVNcUt0Nmw1T3hUeWPSAYICQVVfeXFMUDZzY0NZeXd4dnNXc1FZNXM5N3MxOTYwV242WUUxN09fZ2k4eC0xcjZfeG9RZklGMEtaLXpHOU1SNnlaWkRLQUV2S2E4ODUxNl92V2kySHZxTXZpS3dWak4zWmIxQWFNa2kxbEEtOUEycVpwY3BoOVhNdW51THJLclFFS25HSmZxVTNxZnB0X1JXNHJRVHhJVzY4R2d1YXVqeVI4ay00WWtWdmg5akF5NHlfU2N2Z3g2WUlKWHpxcUF0dGVETlFJajJkOWdITXR1c24ydWNIT0xkZDRWUWEtQ1NwejVNS2l0U0RGZVhnVTB4blhsNmdxTmRJVllwNkNaZlZB?oc=5",
-      "source": "Google News - Precious Metals",
-      "date": "2026-11-30",
-      "image": "",
-      "category": "metals"
-    },
-    {
-      "title": "The HexClad Cyber Monday sale drops prices on pots, pans, knives, and more by up to 52%",
-      "description": "HexClad makes extremely durable non-stick pans and cooking accessories. They're all on sale right now, including large cookware sets.\nThe post The HexClad Cyber Monday sale drops prices on pots, pans, knives, and more by up to 52% appeared first on Popular Sc\u2026",
-      "url": "https://www.popsci.com/gear/hexclad-cookware-cyber-monday-deals/",
-      "source": "Popular Science",
-      "date": "2026-11-29",
-      "image": "https://www.popsci.com/wp-content/uploads/2026/11/hexclad-pan-cyber-monday.jpg?quality=85&w=1200",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Leopold Aschenbrenner\u2019s next big AI bet: billions of robots",
-      "description": "Situational Awareness' leaked memo reveals its Physical Intelligence investment and search for robotics supply chain opportunities.",
-      "url": "https://www.businessinsider.com/leopold-aschenbrenner-says-robotics-chatgpt-moment-could-come-in-2027-2026-11",
-      "source": "Business Insider",
-      "date": "2026-11-29",
-      "image": "https://i.insider.com/6b0c820c0b69407d788a78de?width=1200&format=jpeg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "\u2018Vidarbha needs 100 people with Rs 1k cr industries\u2019",
-      "description": "Nitin Gadkari urges Vidarbha to build 100 industries worth Rs 1,000 crore each in two years, calling for local investment, vision, technology and job creation.",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/vidarbha-needs-100-people-with-rs-1k-cr-industries/articleshow/136275189.cms",
-      "source": "The Times of India",
-      "date": "2026-11-29",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136275188/136275188.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Gadkari slams \u2018politics of freebies\u2019, presses for self-reliant farmers",
-      "description": "Nitin Gadkari criticises \u201cpolitics of freebies\u201d at Agrovision Expo, urging self-reliant, water-efficient farming using AI, soil testing and modern tech.",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/gadkari-slams-politics-of-freebies-presses-for-self-reliant-farmers/articleshow/136275141.cms",
-      "source": "The Times of India",
-      "date": "2026-11-29",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136275139/136275139.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Focus on industry: New Noida to have 71 sectors for factories, 19 for housing",
-      "description": "New Noida (DNGIR) plan: 71 industrial sectors, 19 residential, phased land acquisition till 2041; compensation at Greater Noida/Yamuna rates with plots.",
-      "url": "https://timesofindia.indiatimes.com/city/noida/focus-on-industry-new-noida-to-have-71-sectors-for-factories-19-for-housing/articleshow/136275062.cms",
-      "source": "The Times of India",
-      "date": "2026-11-29",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136275061/136275061.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Times Dhandho: Diamonds shine brighter as gold and silver prices cool",
-      "description": "A Sharp Correction In Prices Of The Precious Metals Has Brought Hopes Of Revival To The Struggling Industry. Demand For Diamond-Studded Jewellery Is Driving Momentum",
-      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/times-dhandho-diamonds-shine-brighter-as-gold-and-silver-prices-cool/articleshow/136274850.cms",
-      "source": "The Times of India",
-      "date": "2026-11-29",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-      "category": "supply_demand"
     }
   ],
   "history": [
@@ -551,15 +551,15 @@
     {
       "date": "2026-12-01",
       "week": "2026-W49",
-      "gold_10g": 107418.27,
-      "silver_kg": 128319.96,
-      "platinum_g": 3878.07,
-      "gold_usd_oz": 3616.62,
-      "silver_usd_oz": 43.2,
-      "platinum_usd_oz": 1305.69
+      "gold_10g": 107140.27,
+      "silver_kg": 128269.47,
+      "platinum_g": 3900.24,
+      "gold_usd_oz": 3607.26,
+      "silver_usd_oz": 43.19,
+      "platinum_usd_oz": 1313.15
     }
   ],
-  "timestamp": "2026-12-01T08:27:43.595178+05:30",
+  "timestamp": "2026-12-02T03:11:47.601610+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
