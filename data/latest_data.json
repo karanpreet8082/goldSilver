@@ -1,0 +1,568 @@
+{
+  "prices": {
+    "gold": {
+      "price_per_gram_inr": 11321.33,
+      "price_usd_oz": 3782.76,
+      "change_percent": 1.31,
+      "change_value_usd": 48.86,
+      "price_per_10g_inr": 113213.29
+    },
+    "silver": {
+      "price_per_gram_inr": 138.12,
+      "price_usd_oz": 46.15,
+      "change_percent": 0.49,
+      "change_value_usd": 0.23,
+      "price_per_kg_inr": 138115.21
+    },
+    "platinum": {
+      "price_per_gram_inr": 4132.82,
+      "price_usd_oz": 1380.88,
+      "change_percent": 1.08,
+      "change_value_usd": 14.73
+    },
+    "currencies": {
+      "USD_INR": 93.0889,
+      "EUR_INR": 100.7347,
+      "GBP_INR": 120.7535,
+      "JPY_INR": 0.5791,
+      "CHF_INR": 109.3748,
+      "AUD_INR": 61.6401,
+      "CAD_INR": 65.2569,
+      "SGD_INR": 71.9222
+    },
+    "gold_silver_ratio": 81.97,
+    "timestamp": "2026-12-04T21:06:37.716704",
+    "source": "GoldAPI"
+  },
+  "currencies": {
+    "USD_INR": 93.0889,
+    "EUR_INR": 100.7347,
+    "GBP_INR": 120.7535,
+    "JPY_INR": 0.5791,
+    "CHF_INR": 109.3748,
+    "AUD_INR": 61.6401,
+    "CAD_INR": 65.2569,
+    "SGD_INR": 71.9222
+  },
+  "analysis": {
+    "gold": {
+      "metal": "gold",
+      "recommendation": "HOLD",
+      "confidence": {
+        "buy": 25,
+        "sell": 25,
+        "hold": 50
+      },
+      "summary": "Gold is showing negative signals. Strong daily gain of 1.3%. Technical indicators show bearish trend. Recommendation: HOLD with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-04T21:06:42.104603",
+      "source": "rule-based"
+    },
+    "silver": {
+      "metal": "silver",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 15,
+        "sell": 56,
+        "hold": 29
+      },
+      "summary": "Silver is showing negative signals. Positive daily movement of 0.5%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-04T21:06:42.158774",
+      "source": "rule-based"
+    },
+    "platinum": {
+      "metal": "platinum",
+      "recommendation": "HOLD",
+      "confidence": {
+        "buy": 25,
+        "sell": 25,
+        "hold": 50
+      },
+      "summary": "Platinum is showing negative signals. Strong daily gain of 1.1%. Technical indicators show bearish trend. Recommendation: HOLD with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-04T21:06:42.218215",
+      "source": "rule-based"
+    }
+  },
+  "technical": {
+    "gold": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -4.4% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 113213.29,
+      "resistance": 134616.17,
+      "current_price": 113213.29,
+      "ma_short": 119791.37,
+      "ma_long": 126488.51,
+      "trend_score": -3.5
+    },
+    "silver": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -8.0% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 138115.21,
+      "resistance": 203128.02,
+      "current_price": 138115.21,
+      "ma_short": 151268.74,
+      "ma_long": 177362.82,
+      "trend_score": -3.5
+    },
+    "platinum": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -5.8% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 4132.82,
+      "resistance": 5662.91,
+      "current_price": 4132.82,
+      "ma_short": 4466.9,
+      "ma_long": 4999.49,
+      "trend_score": -3.5
+    }
+  },
+  "news": [
+    {
+      "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Rebounds From Session Lows After NFP Report - FXEmpire",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdXZHbzdOblZKaXpXWnU5eHBSbk9pWmdtVjM2X21nN3JVRXhxbGdlTUFIdWZLYjJHV0FadmFHNWlJVEMzTWgzZkxLbTFYa0tUU0J6RWI5dDNhcm1jbjRlRzIyZW02R1lPQ0JiTFZoSVlWeVUydUNBZi1HaHNQUXMtNEdFbldRWk1OZ3VjWmNNVmR6MS05WFVkOHJXc3V2blhUZHJoQXBDSWRVWVRXME9aT3hHY3kycElqdl",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdXZHbzdOblZKaXpXWnU5eHBSbk9pWmdtVjM2X21nN3JVRXhxbGdlTUFIdWZLYjJHV0FadmFHNWlJVEMzTWgzZkxLbTFYa0tUU0J6RWI5dDNhcm1jbjRlRzIyZW02R1lPQ0JiTFZoSVlWeVUydUNBZi1HaHNQUXMtNEdFbldRWk1OZ3VjWmNNVmR6MS05WFVkOHJXc3V2blhUZHJoQXBDSWRVWVRXME9aT3hHY3kycElqdlBBV3ozUGxqS3hEbHVPWEtxMWJrRnNmNmNj?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2026-12-04",
+      "image": "",
+      "category": "currency"
+    },
+    {
+      "title": "Rs 6,000 crore investment stuck as around 100 Bengal projects wait for environment clearance for nearly a year",
+      "description": "Bengal faces year-long environmental clearance delays for ~100 large construction projects, stalling Rs 5,000\u20136,000 crore investments on the PARIVESH portal.",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/rs-6000-crore-investment-stuck-as-around-100-bengal-projects-wait-for-environment-clearance-for-nearly-a-year/articleshow/136434010.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136434009/136434009.jpg",
+      "category": "market"
+    },
+    {
+      "title": "HC reserves order on Agrawal\u2019s plea to quash ACB FIR",
+      "description": "Rajasthan HC reserved its order on IAS Shikhar Agrawal\u2019s plea to quash an ACB FIR in the Ananta villas case, amid claims of financial stake and concessions.",
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/hc-reserves-order-on-agrawals-plea-to-quash-acb-fir/articleshow/136433846.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
+    },
+    {
+      "title": "MSEDCL files for Rs10k cr IPO, to use Rs9.5k cr to repay debt",
+      "description": "MSEDCL files DRHP with SEBI for Rs10,000 crore IPO; plans to use Rs9,500 crore to repay debt. India\u2019s largest power distributor reported Rs1.29 lakh cr revenue.",
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/msedcl-files-for-rs10k-cr-ipo-to-use-rs9-5k-cr-to-repay-debt/articleshow/136433582.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Howard Schultz-founded VC firm Maveron is winding down",
+      "description": "The Seattle-based firm, which backed eBay and Allbirds, will no longer raised any more VC funds.",
+      "url": "https://www.businessinsider.com/howard-schultz-founded-vc-firm-maveron-is-winding-down-2026-12",
+      "source": "Business Insider",
+      "date": "2026-12-03",
+      "image": "https://i.insider.com/6b11b41b8af5445f55e0e851?width=1200&format=jpeg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Haryana signs Rs 21k cr UK investment MoUs, eyes 35k jobs",
+      "description": "Haryana signs UK MoUs worth Rs 21,773 crore during CM Saini\u2019s visit, targeting 35,000 jobs; total global outreach proposals reach Rs 36,273 crore.",
+      "url": "https://timesofindia.indiatimes.com/city/gurgaon/haryana-signs-rs-21k-cr-uk-investment-mous-eyes-35k-jobs/articleshow/136433369.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136433368/136433368.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Fujifilm to invest \u20b9700 cr in Dholera semiconductor ecosystem",
+      "description": "Fujifilm to invest \u20b9700 crore in Dholera for an advanced materials facility, supporting Tata Electronics\u2019 300mm semiconductor fab and wider vendor ecosystem.",
+      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/fujifilm-to-invest-700-cr-in-dholera-semiconductor-ecosystem/articleshow/136433131.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136433130/136433130.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Carefully weigh economic returns from AI data centre, cautions CEA Anantha Nageswaran at Andhra Pradesh conclave",
+      "description": "CEA V Anantha Nageswaran urges Andhra Pradesh to weigh AI data centre returns vs power-water costs, curb cash doles, and boost capex for growth.",
+      "url": "https://timesofindia.indiatimes.com/city/vijayawada/carefully-weigh-economic-returns-from-ai-data-centre-cautions-cea-anantha-nageswaran-at-andhra-pradesh-conclave/articleshow/136433128.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136433127/136433127.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Kolkata Police nabs 4 for 10 crore cyber frauds in 7 states",
+      "description": "Kolkata Police arrest 4 accused of Rs 10 crore cyber fraud across 7 states; seized cash, cards and cheque books; probe into mule accounts continues.",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/kolkata-police-nabs-4-for-10-crore-cyber-frauds-in-7-states/articleshow/136432384.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Withdraw your products, court tells engg firm in commercial espionage case",
+      "description": "Kolkata court grants Tega Industries interim relief in mining equipment trade secrets case, restraining AIA Engineering from disputed products and ordering recall.",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/withdraw-your-products-court-tells-engg-firm-in-commercial-espionage-case/articleshow/136434005.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136434004/136434004.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Researchers find UV fluorescence in Ridleys at Rushikulya",
+      "description": "Researchers from ZSI and GUIDE documented UV-induced green fluorescence in 2,453 Olive Ridley turtles at Odisha\u2019s Rushikulya rookery during the 2025 arribada.",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/researchers-find-uv-fluorescence-in-ridleys-at-rushikulya/articleshow/136431411.cms",
+      "source": "The Times of India",
+      "date": "2026-12-03",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136431409/136431409.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Gold prices up by 2%, reaching their highest level in two weeks",
+      "description": "Spot silver also increased by 3.7% to $46.19 per ounce, after touching $46.20 earlier in the session",
+      "url": "https://www.emirates247.com/business/gold-prices-up-by-2-reaching-their-highest-level-in-two-weeks/8455",
+      "source": "Emirates 24|7",
+      "date": "2026-12-03",
+      "image": "https://api.emirates247.com/emirates247/uploads/images/2026/12/03/13364.webp",
+      "category": "metals"
+    },
+    {
+      "title": "Gold rallies toward $3,700, silver surges as U.S. private hiring remains subdued - Kitco AM Report",
+      "description": "Spot gold and silver prices were sharply higher in early U.S. trading Wednesday, as renewed bargain hunting, continuing geopolitical tensions in the Middle East and modest U.S. private-sector hiring supported precious metals despite elevated Treasury yields a\u2026",
+      "url": "https://biztoc.com/x/b4282305463b4b3b",
+      "source": "Biztoc.com",
+      "date": "2026-12-03",
+      "image": "https://cdn.biztoc.com/b4282305463b4b3b_s.webp",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Silver jumps 4% ahead of US jobs report",
+      "description": "Precious metals extended gains on Thursday, with silver jumping more than 4% ahead of the release of the US jobs report.Silver jumped 3.53% to $46.18 per ounce at 5:11 am ET, while gold rose 1.46% to ...",
+      "url": "https://biztoc.com/x/7d7ca0761c64e5d0",
+      "source": "Biztoc.com",
+      "date": "2026-12-03",
+      "image": "https://cdn.biztoc.com/7d7ca0761c64e5d0_s.webp",
+      "category": "metals"
+    },
+    {
+      "title": "Gold, silver price correction offers opportunity to accumulate: Experts",
+      "description": "Gold, silver price prediction: Experts said that the recent correction in gold and silver prices offers investors an opportunity to gradually increase their exposure to precious metals.",
+      "url": "https://www.business-standard.com/markets/news/gold-silver-price-correction-offers-opportunity-to-accumulate-experts-126120300569_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-03",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-04/07/full/1775547549-1203.jpeg",
+      "category": "metals"
+    },
+    {
+      "title": "The TECHAN-ish saga, the Ruling and what comes next, the Chatzigiannakis affair deepens, Hadjiminas\u2019s mega-deal, the Bank of Chania, Telis and the shipowner",
+      "description": "Good morning. The TECHAN saga came to a head yesterday, with plenty of suspense and endless speculation until the white smoke went up after nearly 28 hours of proceedings. We learnt that the three businessmen would be remanded in custody until further notice \u2026",
+      "url": "https://en.protothema.gr/2026/12/03/the-techan-ish-saga-the-ruling-and-what-comes-next-the-chatzigiannakis-affair-deepens-hadjiminass-mega-deal-the-bank-of-chania-telis-and-the-shipowner/",
+      "source": "Protothema.gr",
+      "date": "2026-12-03",
+      "image": "https://en.protothema.gr/wp-content/uploads/2024/06/ProtothemaEn.png",
+      "category": "market"
+    },
+    {
+      "title": "Gold, silver stage strong recovery as US liquidity pressure eases",
+      "description": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near \u20b91,27,750 per 10 grams, while silver futures were trading near \u20b91,62,400 per kg",
+      "url": "https://www.business-standard.com/markets/commodities/gold-silver-stage-strong-recovery-as-us-liquidity-pressure-eases-126120300214_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-03",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-10/26/full/1761500637-7972.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "YouTube Paid $415 Million to Secure New Oscars Deal",
+      "description": "The awards show is moving to the Google-owned platform in 2029\nThe post YouTube Paid $415 Million to Secure New Oscars Deal appeared first on TheWrap.",
+      "url": "https://www.thewrap.com/industry-news/awards/youtube-paid-415-million-oscars-deal-2029/",
+      "source": "TheWrap",
+      "date": "2026-12-03",
+      "image": "https://www.thewrap.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-03T121351.768.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "BL Morning Report | Top Business & Market Headlines Today | December 04, 2026",
+      "description": "BL Morning Report: Today's top business and market headlines, from post-quantum cryptography to India\u2019s AI labs, Flipkart leadership, Tata listing plans, and space-grade manufacturing.",
+      "url": "https://www.thehindubusinessline.com/multimedia/video/bl-morning-report-top-business-market-headlines-today-december-04-2026/article71774103.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-03",
+      "image": "https://bl-i.thgim.com/public/multimedia/video/9dotxt/article71774096.ece/alternates/LANDSCAPE_1200/Copy%20of%20BL%20Morning%20report%201920%20x%201080%20px.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+      "description": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "source": "CNBC",
+      "date": "2026-12-03",
+      "image": "https://image.cnbcfm.com/api/v1/image/108563750-1796317024272-gettyimages-2307454543-NVIDIA_SENATE.jpeg?v=1796327671&w=1200&h=675",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
+      "description": "Nvidia CEO Jensen Huang said he didn't know or couldn't remember about once every nine minutes as senators pressed him on chip diversions to China.",
+      "url": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties",
+      "source": "Fox News",
+      "date": "2026-12-03",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/jensen-huang-nvidia-sentae-hearing-1.png",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Disunity Poses Greatest Threat to Peace, Stability",
+      "description": "President of the Republic of the Union of Myanmar Agga Maha Thray Sithu Agga Maha Thiri Thudhamma U Min Aung Hlaing sent a message to the ceremony to mark the",
+      "url": "https://www.gnlm.com.mm/disunity-poses-greatest-threat-to-peace-stability/",
+      "source": "Gnlm.com.mm",
+      "date": "2026-12-03",
+      "image": "https://cdn.digitalagencybangkok.com/file/client-cdn/gnlm/wp-content/uploads/2020/08/State_seal-feature-image.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Commercial Observer\u2019s Breakthrough Awards Mark Achievements Across the Industry",
+      "description": "It was a sunny and beautiful Wednesday morning in Manhattan\u2019s West Chelsea when some of real estate\u2019s best and brightest gathered at RXR\u2019s Starrett-Lehigh Building at 601 West 26th Street for Commercial Observer\u2019s annual Breakthrough Awards Breakfast. Now in \u2026",
+      "url": "https://commercialobserver.com/2026/12/commercial-observer-breakthrough-awards-real-estate/",
+      "source": "Commercial Observer",
+      "date": "2026-12-03",
+      "image": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/12/CO_Awards_120226-84-WEB.jpg?quality=80",
+      "category": "geopolitics"
+    },
+    {
+      "title": "AI\u2019s Thirst for Water Is Becoming a Threat to Its Expansion",
+      "description": "The AI boom depends on land availability and electricity and water supply so much that it has become an election issue amid community resistance against massive data centers. Access to the grid to power computers and water to cool systems has become a key con\u2026",
+      "url": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html",
+      "source": "OilPrice.com",
+      "date": "2026-12-03",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x900/2026-12-03_te1waisiuo.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "How PinkPantheress Channeled a Bratz Aesthetic to Craft \u2018Stateside + Zara Larsson\u2019: \u2018It Was a Joint Slay\u2019",
+      "description": "Oscar Scheller can pinpoint exactly when PinkPantheress texted him with a \u201cfunky request\u201d to remix her track \u201cStateside.\u201d The producer, who has worked on nearly all of the pop singer\u2019s projects since her 2021 debut, flips through their text messages back to M\u2026",
+      "url": "https://variety.com/2026/music/news/pinkpantheress-channeled-bratz-stateside-zara-larsson-1236958224/",
+      "source": "Variety",
+      "date": "2026-12-03",
+      "image": "https://variety.com/wp-content/uploads/2026/11/PinkPantheress-Zara-Larsson-Hitmakers.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+      "description": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump\u2019s intervention.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+      "source": "Al Jazeera English",
+      "date": "2026-12-03",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307466324-1796326065.jpg?resize=1920%2C1440",
+      "category": "market"
+    },
+    {
+      "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+      "description": "A California judge has sided with the state in its race discrimination case against Tesla. In a tentative decision, Judge Peter Borkon found that discrimination against Black workers, including in pay and promotions, was \u201cstandard operating procedure\u201d at the \u2026",
+      "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+      "source": "Electrek",
+      "date": "2026-12-03",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2020/04/tesla-fremont-1200.jpg?quality=82&strip=all",
+      "category": "market"
+    },
+    {
+      "title": "Uncrustables, security clearances and no wedding ring: The biggest revelations from Jensen Huang\u2019s Capitol Hill grilling",
+      "description": "Under oath, Nvidia\u2019s CEO said no one in government has questioned him about chip smuggling\u2014and that he never told his own board about his affairs.",
+      "url": "https://fortune.com/2026/12/03/jensen-huang-senate-hearing-biggest-revelations-nvidia-alice-huang/",
+      "source": "Fortune",
+      "date": "2026-12-03",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307472245-e1796325506567.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Congress' Permitting Bill Adds to a General Rollback of Federal Housing Regulations",
+      "description": "Recent legislation, court decisions, and regulatory rule making are reducing the federal burden on new home construction.",
+      "url": "https://reason.com/2026/12/03/congress-permitting-bill-adds-to-a-general-rollback-of-federal-housing-regulations/",
+      "source": "Reason",
+      "date": "2026-12-03",
+      "image": "https://reason.com/wp-content/uploads/2026/12/12.02.26-v2-1200x675.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Voters Say the Rich Get 'Special Treatment.' Why Not End Corporate Welfare?",
+      "description": "The perception explains why so many people assume billionaires don't deserve their fortunes. Punishing them won't change the injustice that people sense but rarely name.",
+      "url": "https://reason.com/2026/12/03/voters-say-the-rich-get-special-treatment-why-not-end-corporate-welfare/",
+      "source": "Reason",
+      "date": "2026-12-03",
+      "image": "https://reason.com/wp-content/uploads/2026/12/corporate-welfare-1200x675.jpg",
+      "category": "market"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-05-15",
+      "week": "2026-W20",
+      "gold_10g": 140736.5,
+      "silver_kg": 243170.57,
+      "platinum_g": 6206.5,
+      "gold_usd_oz": 4568.35,
+      "silver_usd_oz": 78.93,
+      "platinum_usd_oz": 2014.65
+    },
+    {
+      "date": "2026-06-07",
+      "week": "2026-W23",
+      "gold_10g": 132593.54,
+      "silver_kg": 207602.87,
+      "platinum_g": 5449.55,
+      "gold_usd_oz": 4328.87,
+      "silver_usd_oz": 67.78,
+      "platinum_usd_oz": 1779.15
+    },
+    {
+      "date": "2026-06-09",
+      "week": "2026-W24",
+      "gold_10g": 133318.07,
+      "silver_kg": 210317.38,
+      "platinum_g": 5419.88,
+      "gold_usd_oz": 4331.37,
+      "silver_usd_oz": 68.33,
+      "platinum_usd_oz": 1760.87
+    },
+    {
+      "date": "2026-07-05",
+      "week": "2026-W27",
+      "gold_10g": 127936.35,
+      "silver_kg": 191162.72,
+      "platinum_g": 5033.18,
+      "gold_usd_oz": 4175.01,
+      "silver_usd_oz": 62.38,
+      "platinum_usd_oz": 1642.5
+    },
+    {
+      "date": "2026-07-09",
+      "week": "2026-W28",
+      "gold_10g": 126264.96,
+      "silver_kg": 181656.12,
+      "platinum_g": 4961.56,
+      "gold_usd_oz": 4107.77,
+      "silver_usd_oz": 59.1,
+      "platinum_usd_oz": 1614.14
+    },
+    {
+      "date": "2026-08-02",
+      "week": "2026-W31",
+      "gold_10g": 124137.93,
+      "silver_kg": 176726.94,
+      "platinum_g": 5060.13,
+      "gold_usd_oz": 4043.21,
+      "silver_usd_oz": 57.56,
+      "platinum_usd_oz": 1648.1
+    },
+    {
+      "date": "2026-08-09",
+      "week": "2026-W32",
+      "gold_10g": 132963.64,
+      "silver_kg": 194759.63,
+      "platinum_g": 5359.45,
+      "gold_usd_oz": 4341.91,
+      "silver_usd_oz": 63.6,
+      "platinum_usd_oz": 1750.12
+    },
+    {
+      "date": "2026-09-06",
+      "week": "2026-W36",
+      "gold_10g": 134616.17,
+      "silver_kg": 201167.03,
+      "platinum_g": 5540.25,
+      "gold_usd_oz": 4430.18,
+      "silver_usd_oz": 66.2,
+      "platinum_usd_oz": 1823.28
+    },
+    {
+      "date": "2026-09-09",
+      "week": "2026-W37",
+      "gold_10g": 134261.82,
+      "silver_kg": 203128.02,
+      "platinum_g": 5662.91,
+      "gold_usd_oz": 4403.59,
+      "silver_usd_oz": 66.62,
+      "platinum_usd_oz": 1857.35
+    },
+    {
+      "date": "2026-10-04",
+      "week": "2026-W40",
+      "gold_10g": 128317.21,
+      "silver_kg": 187028.65,
+      "platinum_g": 5271.44,
+      "gold_usd_oz": 4142.33,
+      "silver_usd_oz": 60.38,
+      "platinum_usd_oz": 1701.72
+    },
+    {
+      "date": "2026-10-09",
+      "week": "2026-W41",
+      "gold_10g": 130198.6,
+      "silver_kg": 187649.77,
+      "platinum_g": 5237.36,
+      "gold_usd_oz": 4179.89,
+      "silver_usd_oz": 60.24,
+      "platinum_usd_oz": 1681.4
+    },
+    {
+      "date": "2026-11-01",
+      "week": "2026-W44",
+      "gold_10g": 118437.13,
+      "silver_kg": 150153.09,
+      "platinum_g": 4387.55,
+      "gold_usd_oz": 3875.65,
+      "silver_usd_oz": 49.13,
+      "platinum_usd_oz": 1435.75
+    },
+    {
+      "date": "2026-11-08",
+      "week": "2026-W45",
+      "gold_10g": 123202.59,
+      "silver_kg": 157176.22,
+      "platinum_g": 4656.78,
+      "gold_usd_oz": 4071.67,
+      "silver_usd_oz": 51.94,
+      "platinum_usd_oz": 1539
+    },
+    {
+      "date": "2026-11-09",
+      "week": "2026-W46",
+      "gold_10g": 124312.48,
+      "silver_kg": 159630.43,
+      "platinum_g": 4690.45,
+      "gold_usd_oz": 4110.88,
+      "silver_usd_oz": 52.79,
+      "platinum_usd_oz": 1551.08
+    },
+    {
+      "date": "2026-12-04",
+      "week": "2026-W49",
+      "gold_10g": 113213.29,
+      "silver_kg": 138115.21,
+      "platinum_g": 4132.82,
+      "gold_usd_oz": 3782.76,
+      "silver_usd_oz": 46.15,
+      "platinum_usd_oz": 1380.88
+    }
+  ],
+  "timestamp": "2026-12-05T02:36:42.228194+05:30",
+  "run_info": {
+    "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
+    "timezone": "Asia/Kolkata",
+    "source": "GoldAPI"
+  }
+}
