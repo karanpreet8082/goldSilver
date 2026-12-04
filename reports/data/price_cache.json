@@ -1,24 +1,24 @@
 {
   "prices": {
     "gold": {
-      "price_per_gram_inr": 11252.25,
-      "price_usd_oz": 3759.68,
-      "change_percent": 0.69,
-      "change_value_usd": 25.78,
-      "price_per_10g_inr": 112522.54
+      "price_per_gram_inr": 11321.33,
+      "price_usd_oz": 3782.76,
+      "change_percent": 1.31,
+      "change_value_usd": 48.86,
+      "price_per_10g_inr": 113213.29
     },
     "silver": {
-      "price_per_gram_inr": 137.95,
-      "price_usd_oz": 46.09,
-      "change_percent": 0.37,
-      "change_value_usd": 0.17,
-      "price_per_kg_inr": 137950.61
+      "price_per_gram_inr": 138.12,
+      "price_usd_oz": 46.15,
+      "change_percent": 0.49,
+      "change_value_usd": 0.23,
+      "price_per_kg_inr": 138115.21
     },
     "platinum": {
-      "price_per_gram_inr": 4101.5,
-      "price_usd_oz": 1370.42,
-      "change_percent": 0.31,
-      "change_value_usd": 4.27
+      "price_per_gram_inr": 4132.82,
+      "price_usd_oz": 1380.88,
+      "change_percent": 1.08,
+      "change_value_usd": 14.73
     },
     "currencies": {
       "USD_INR": 93.0889,
@@ -30,9 +30,9 @@
       "CAD_INR": 65.2569,
       "SGD_INR": 71.9222
     },
-    "gold_silver_ratio": 81.57,
-    "timestamp": "2026-12-04T18:13:37.629906",
+    "gold_silver_ratio": 81.97,
+    "timestamp": "2026-12-04T21:06:37.716704",
     "source": "GoldAPI"
   },
-  "timestamp": "2026-12-04T18:13:37.630674"
+  "timestamp": "2026-12-04T21:06:37.717492"
 }
