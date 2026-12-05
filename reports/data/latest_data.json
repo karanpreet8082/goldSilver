@@ -31,7 +31,7 @@
       "SGD_INR": 71.8506
     },
     "gold_silver_ratio": 81.89,
-    "timestamp": "2026-12-05T15:50:45.480630",
+    "timestamp": "2026-12-05T18:16:57.164541",
     "source": "GoldAPI"
   },
   "currencies": {
@@ -54,7 +54,7 @@
         "hold": 50
       },
       "summary": "Gold is showing negative signals. Strong daily gain of 1.6%. Technical indicators show bearish trend. Recommendation: HOLD with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-05T15:50:51.073425",
+      "timestamp": "2026-12-05T18:17:02.094367",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 29
       },
       "summary": "Silver is showing negative signals. Positive daily movement of 0.9%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-05T15:50:51.155016",
+      "timestamp": "2026-12-05T18:17:02.155717",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 29
       },
       "summary": "Platinum is showing negative signals. Positive daily movement of 0.9%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-05T15:50:51.236533",
+      "timestamp": "2026-12-05T18:17:02.204516",
       "source": "rule-based"
     }
   },
@@ -164,13 +164,49 @@
       "category": "currency"
     },
     {
-      "title": "Gold prices approach 3,800 USD/ounce, silver and platinum simultaneously increase - Laodong.vn",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOX211NWg1RDkwRnEtanZNSm00SlJPa2JCdlJUV1hIdnVJZ1E5Yy0xazJtVlhqdFQ1UUpTSmtVaUlvNlBQYTNfUTRmZjgwZmd3ZDA1TTBDazRYN0gzSFZ5ck12V0JCRkhiNVFvaDA4VV9wUWJvbEJOUmVENUY5blBodi1KNHBuNXVsak03U0N2OTQtZm1SS1Z5S0I1a3Y0SWgwQ3ZSWHpIZDM3VFFKdVVXbw?oc=5\" targe",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX211NWg1RDkwRnEtanZNSm00SlJPa2JCdlJUV1hIdnVJZ1E5Yy0xazJtVlhqdFQ1UUpTSmtVaUlvNlBQYTNfUTRmZjgwZmd3ZDA1TTBDazRYN0gzSFZ5ck12V0JCRkhiNVFvaDA4VV9wUWJvbEJOUmVENUY5blBodi1KNHBuNXVsak03U0N2OTQtZm1SS1Z5S0I1a3Y0SWgwQ3ZSWHpIZDM3VFFKdVVXbw?oc=5",
-      "source": "Google News - Precious Metals",
-      "date": "2026-12-05",
-      "image": "",
-      "category": "currency"
+      "title": "Keralam brothers duped in Rs 26 lakh gold bar deal as crooks flee with cash and cheque",
+      "description": "Kerala brothers cheated of Rs 26 lakh in Bengaluru fake gold bar deal; scammers took Rs 15 lakh cash and Rs 11 lakh cheque, fled; case filed under BNS 318.",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/keralam-brothers-duped-in-rs-26-lakh-gold-bar-deal-as-crooks-flee-with-cash-and-cheque/articleshow/136463230.cms",
+      "source": "The Times of India",
+      "date": "2026-12-04",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136463229/136463229.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "Haryana pitches dedicated industrial zone to German state of Hesse",
+      "description": "Haryana CM Nayab Singh Saini proposes a Haryana-Germany industrial zone to attract Hesse firms, boosting cooperation in manufacturing, auto and e-mobility.",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/haryana-pitches-dedicated-industrial-zone-to-german-state-of-hesse/articleshow/136461600.cms",
+      "source": "The Times of India",
+      "date": "2026-12-04",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136461597/136461597.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Raj adopts Guj\u2019s AI model to improve school learning",
+      "description": "Rajasthan adopts Gujarat\u2019s AI-based Vidya Samiksha Kendra to boost learning and curb dropouts; CS V Srinivas says state targets $350bn economy by 2030.",
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/raj-adopts-gujs-ai-model-to-improve-school-learning/articleshow/136460691.cms",
+      "source": "The Times of India",
+      "date": "2026-12-04",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136460690/136460690.jpg",
+      "category": "market"
+    },
+    {
+      "title": "\u2018Selling Sunset\u2019 Alum Chelsea Lazkani Just Dropped\u2014and Deleted\u2014Some Major Bombshells About Her Former Costars",
+      "description": "Chelsea Lazkani sparked \u2018Selling Sunset\u2019 drama after dropping and deleting alleged bombshells about the show and her former castmates.",
+      "url": "https://www.cosmopolitan.com/entertainment/tv/a74613272/chelsea-lazkani-selling-sunset-deleted-posts-drama/",
+      "source": "Cosmopolitan.com",
+      "date": "2026-12-04",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/67950208-d298-4926-92e7-a2c476f63460.jpeg?crop=0.577xw:0.385xh;0.195xw,0.146xh&resize=1200:*",
+      "category": "market"
+    },
+    {
+      "title": "Edelweiss Altiva SIF NFO: What the new long-short multi-asset fund offers and how it will invest your money",
+      "description": "The strategy is structured as an interval investment fund and comes with Direct and Regular Plans, each with a Growth option and an Income Distribution cum Capital Withdrawal (IDCW) option.",
+      "url": "https://www.livemint.com/money/personal-finance/edelweiss-altiva-sif-nfo-what-the-new-long-short-multi-asset-fund-offers-and-how-it-will-invest-your-money-11796389536215.html",
+      "source": "Livemint",
+      "date": "2026-12-04",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/MF_1796390171409_uGBG_1796390186246_KkGl_97f1c9bb-92e2-4463-8b89-2618765493b3_JpiI.png",
+      "category": "market"
     },
     {
       "title": "Today\u2019s News in a Nutshell",
@@ -198,42 +234,6 @@
       "date": "2026-12-04",
       "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/grace-stella-Energizing-Eye-Masks-COMP-1.png?w=1200",
       "category": "market"
-    },
-    {
-      "title": "Backrooms Director Kane Parsons Scores A Huge Pay Raise As Sequel Plans Move Forward",
-      "description": "Kane Parsons, the YouTuber who exploded onto the scene with Backrooms in 2026, has secured a massive payday for directing an upcoming sequel.",
-      "url": "https://www.slashfilm.com/2336028/backrooms-director-kane-persons-sequel-pay-raise/",
-      "source": "/FILM",
-      "date": "2026-12-04",
-      "image": "https://www.slashfilm.com/img/gallery/backrooms-director-kane-parsons-scores-a-huge-pay-raise-as-sequel-plans-move-forward/l-intro-1796397774.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "75,000 solar panels installed in Kashi, UP tops country: Minister",
-      "description": "UPEX 2026 Varanasi edition opens to boost solar investment in eastern UP; minister says 75,000 panels installed in Kashi and UP leads solar installations.",
-      "url": "https://timesofindia.indiatimes.com/city/varanasi/75000-solar-panels-installed-in-kashi-up-tops-country-minister/articleshow/136457833.cms",
-      "source": "The Times of India",
-      "date": "2026-12-04",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Gold smuggling rises in FY27 as seizures in April-September exceed full FY26",
-      "description": "DRI reports FY27 gold seizures over 387 kg in Apr-Sep, driven by higher duties, price trends, and clever concealment methods.",
-      "url": "https://www.thehindubusinessline.com/economy/gold-smuggling-rises-in-fy27-as-seizures-in-april-september-exceed-full-fy26/article71777253.ece",
-      "source": "BusinessLine",
-      "date": "2026-12-04",
-      "image": "https://bl-i.thgim.com/public/incoming/ti20i7/article71777599.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000044B.jpg",
-      "category": "metals"
-    },
-    {
-      "title": "In the lab: Third base BPO",
-      "description": "What is the best path forward to breakup the logjam at third?",
-      "url": "https://www.crawfishboxes.com/houston-astros-analysis/78625/in-the-lab-third-base-bpo",
-      "source": "The Crawfish Boxes",
-      "date": "2026-12-04",
-      "image": "https://s.yimg.com/lo/mysterio/api/97eea67479cb7670959c8ef3b137488c91d09092ce2ce8a5fe9f9f89b07589ea/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F74d693c06fcfc2b7ce9292029e52b873.jpg",
-      "category": "geopolitics"
     },
     {
       "title": "Green synthesis of silver and zinc oxide nanoparticles using Ganoderma lucidum: A comparative study for photocatalytic dye degradation, metal sensing, and antimicrobial activities",
@@ -308,103 +308,103 @@
       "category": "currency"
     },
     {
-      "title": "Show HN: Tempora-1 \u2013 An open-weight 27B model for semantic video segmentation",
-      "description": "An open 27B vision-language model that cuts video into timestamped JSON events from a plain-language instruction. On all 100 WGO-Bench episodes it scores 0.510 segment F1 and 0.325 end-to-end F1 at about $0.10 per hour of video.",
-      "url": "https://goambient.ai/blog/tempora-1/",
-      "source": "Goambient.ai",
+      "title": "Facts get in the way of climate change doomers \u2014 but they don\u2019t care",
+      "description": "Climate reporting has a one-way valve.",
+      "url": "https://nypost.com/2026/12/04/opinion/facts-get-in-the-way-of-climate-change-doomers-but-they-dont-care/",
+      "source": "New York Post",
       "date": "2026-12-04",
-      "image": "https://goambient.ai/_astro/cover.C1czA-Qt_ZLUgCL.jpg",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/100-acres-zero-percent-contained-150496132.jpg?quality=75&strip=all&w=1200",
       "category": "market"
     },
     {
-      "title": "Countries again delay decision on global fee for shipping emissions",
-      "description": "Governments meeting at the International Maritime Organization have put off a decision on global rules to cut greenhouse gas emissions from shipping",
-      "url": "https://abcnews.com/Business/wireStory/countries-delay-decision-global-fee-shipping-emissions-138666331",
-      "source": "Abcnews.com",
+      "title": "Taylor Swift\u2019s \u2018Ophelia\u2019 Was Fated to Spend 10 Weeks at No. 1, With Help From a Video That Did Boffo in Cinemas and Inspired a Viral Dance Craze",
+      "description": "On paper, even taking kids\u2019 eternal love for Shakespearean tragedy into account, \u201cThe Fate of Ophelia\u201d doesn\u2019t sound like it should be the title of one of this \u2014 or any \u2014 year\u2019s blockbuster smashes. But put the words \u201cTaylor Swift\u201d beside it, and suddenly you\u2026",
+      "url": "https://variety.com/2026/music/news/taylor-swift-fate-ophelia-hitmakers-1236965545/",
+      "source": "Variety",
       "date": "2026-12-04",
-      "image": "https://i.abcnewsfe.com/a/371874ee-090d-4ea5-b5cf-302f10561667/wirestory_460f6d9c433b43f8ccf13e6957cc416a_16x9.jpg?w=1600",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Taylor-Swift-Hitmakers.jpg",
       "category": "market"
     },
     {
-      "title": "Why Trump\u2019s \u2018biggest oil deal\u2019 ever with Venezuela is hitting Canada\u2019s bottom line",
-      "description": "Both Alberta and Venezuela produce heavy crude. Here's why U.S. President Donald Trump's \"biggest oil deal\" is leading some analysts to believe Canada faces a complicated and potentially costly road ahead.",
-      "url": "https://www.cbc.ca/news/canada/calgary/trump-venezuela-united-states-jackie-forrest-arc-energy-9.7447209",
-      "source": "CBC News",
+      "title": "The Shadow Over Moldova",
+      "description": "The writer and journalist Paula Erizanu\u2019s most recent book, It Is Both Heaven and Hell Here, gathers some three dozen autobiographical accounts by her Moldovan compatriots. Reading the collection\u2014the winner of this year\u2019s PEN Romania award\u2014feels like like eav\u2026",
+      "url": "https://www.nybooks.com/online/2026/12/04/the-shadow-over-moldova/",
+      "source": "The New York Review of Books",
       "date": "2026-12-04",
-      "image": "https://i.cbc.ca/ais/fdcc4a44-c1bc-4cab-b869-4fee6dc70dea,1796399983435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C499%2C5759%2C3239%29%3B",
-      "category": "market"
-    },
-    {
-      "title": "Tom Brady Reacts To Viral Impersonation Of Wild Eagles-Cowboys Finish",
-      "description": "FOX Sports' Tom Brady reacted to a viral impersonation of his screaming call to the end of the Eagles-Cowboys Thanksgiving thriller.",
-      "url": "https://www.foxsports.com/stories/nfl/tom-brady-impersonation-reaction-eagles-cowboys-finish",
-      "source": "Fox Sports",
-      "date": "2026-12-04",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/26brady-ask-tom-week-12-d-1.png?ve=1&tl=1",
-      "category": "market"
-    },
-    {
-      "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
-      "description": "The Mercedes chief acknowledges criticism of Cadillac team may have been too harsh",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/",
-      "source": "Motorsport.com",
-      "date": "2026-12-04",
-      "image": "https://s.yimg.com/lo/mysterio/api/940da6fb9791f65bf5529414029ddbbe22a613f78826289bf4b58d76d64e9668/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F910720d6f00b1df0b764071e791b542c.jpg_up.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Singapore, Malaysia should build on 'close and enduring' ties amid global uncertainty: PM Wong",
-      "description": "Prime Minister Lawrence Wong said he and Malaysian Prime Minister Anwar Ibrahim were committed to deepening ties between their countries, ahead of Saturday's leaders' retreat in Ipoh.",
-      "url": "https://www.channelnewsasia.com/singapore/pm-wong-anwar-ipoh-singapore-malaysia-retreat-6605516",
-      "source": "CNA",
-      "date": "2026-12-04",
-      "image": "https://dam.mediacorp.sg/image/upload/s--DrjsNi5o--/c_crop,h_1125,w_1999,x_1,y_106/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/04/mddi_02_0.jpg?itok=e_GwHTE7",
+      "image": "https://www.nybooks.com/wp-content/uploads/2026/12/Judah202612_4.jpeg",
       "category": "geopolitics"
     },
     {
-      "title": "ner-redaction added to PyPI",
-      "description": "Corporate entity (ORG) NER feature extraction and auditable GDPR/DSAR text redaction utilities.",
-      "url": "https://pypi.org/project/ner-redaction/",
-      "source": "Pypi.org",
+      "title": "Zack Snyder's 300 Prequel Set at Netflix; Spring 2027 Production Start",
+      "description": "It was September 2024 when we last checked in on how things were looking\u00a0for a prequel series to\u00a0Zack Snyder's\u00a02006 film 300, starring Gerard Butler\u00a0and\u00a0Lena Headey. \"We're just getting ready to dive in and get to work on it. It's super fun, I love the world.\u2026",
+      "url": "https://bleedingcool.com/tv/zack-snyders-300-prequel-set-at-netflix-spring-2027-production-start/",
+      "source": "Bleeding Cool News",
+      "date": "2026-12-04",
+      "image": "https://bleedingcool.com/wp-content/uploads/2024/05/leonidas-1200x675.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Options Announces Integration of PrivateMind and AtlasVision to Deliver AI-Powered Operational Insight and Bespoke Reporting",
+      "description": "LONDON & TORONTO & HONG KONG -- Options Technology (Options), the leading provider of trading infrastructure solutions to global financial",
+      "url": "https://biztoc.com/x/cb4be7a48e1fcfe6",
+      "source": "Biztoc.com",
+      "date": "2026-12-04",
+      "image": "https://cdn.biztoc.com/cb4be7a48e1fcfe6_s.webp",
+      "category": "market"
+    },
+    {
+      "title": "Chris Hemsworth \u201cAttacked\u201d At Event By Same Crazed Fan Who Rushed Ariana Grande Last Year",
+      "description": "Chris Hemsworth found himself at the center of a frightening security scare after a notorious celebrity gatecrasher suddenly charged at him during an event in Australia.",
+      "url": "https://www.boredpanda.com/chris-hemsworth-attacked-by-fan/",
+      "source": "Boredpanda.com",
+      "date": "2026-12-04",
+      "image": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/cover_image_6b12f02a7aef2.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Protect honest traders, go after money launderers: Finance minister Sitharaman to DRI",
+      "description": "Finance minister Nirmala Sitharaman has instructed the Directorate of Revenue Intelligence to protect legitimate businesses and combat evasion. She emphasized the need for comprehensive investigations to reveal masterminds behind illicit trade activities. The\u2026",
+      "url": "https://m.economictimes.com/news/economy/finance/protect-honest-traders-go-after-money-launderers-finance-minister-sitharaman-to-dri/articleshow/136462682.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-04",
+      "image": "https://img.etimg.com/thumb/msid-136462681,resizemode-4,width-1200,height-900,imgsize-1906429,overlay-economictimes/articleshow.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Youngkin\u2019s school choice blitz hits new heights, eyeing suburban moms\u2014and maybe 2028",
+      "description": "WASHINGTON \u2014 Former Virginia Gov. Glenn Youngkin is taking his push for school choice programs nationwide \u2014 and keeping his political profile warm ahead of a potential 2028 presidential bid. Youngkin, who rocketed to Republican Party stardom with his 2021 ele\u2026",
+      "url": "https://nypost.com/2026/12/04/us-news/glenn-youngkin-expands-national-school-choice-ad-blitz-amid-2028-presidential-speculation/",
+      "source": "New York Post",
+      "date": "2026-12-04",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42364872.jpg?quality=75&strip=all&w=1200",
+      "category": "geopolitics"
+    },
+    {
+      "title": "\u2018Success sequence\u2019: Intact families linked to lower poverty, better outcomes for Texas children",
+      "description": "More married parents in community result in 'less violent crime'",
+      "url": "https://www.wnd.com/2026/12/success-sequence-intact-families-linked-lower-poverty-better/",
+      "source": "Wnd.com",
+      "date": "2026-12-04",
+      "image": "https://www.wnd.com/wp-content/uploads/2024/12/wedding-cake-unsplash-1200x630.jpg",
+      "category": "market"
+    },
+    {
+      "title": "\u2018It\u2019s not even close\u2019: Al Harrington says Donald Trump has been the best president ever for cannabis reform",
+      "description": "Al Harrington spent 16 seasons in the NBA, but since retiring, he has become one of the most prominent former athletes in the cannabis industry. He has long pushed for federal legalization, and he has seen some progress on that front over the last year. Now, \u2026",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3bfc5dd3-1cae-4899-a7bf-2a185062a062",
+      "source": "Yahoo Entertainment",
       "date": "2026-12-04",
       "image": null,
-      "category": "market"
-    },
-    {
-      "title": "Nvidia \"core strategic partner\" has links to Chinese military",
-      "description": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
-      "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
-      "source": "CBS News",
-      "date": "2026-12-04",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/0ba192c5-3294-47a1-9a88-6c505a4cffcb/thumbnail/1200x630/1e3a89b2f58832245c6757775848f1ec/gettyimages-2266559253.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Bill Gates calls for Congress to establish a cross-agency body with mandate, resources, and authority to direct and coordinate AI policy; says: Create a \u2026",
-      "description": "Bill Gates has proposed that the US Congress establish a central authority for coordinating artificial intelligence policy across agencies. He outlined a seven-point agenda aimed at addressing potential risks associated with AI technology. The Microsoft co-fo\u2026",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-calls-for-congress-to-establish-a-cross-agency-body-with-mandate-resources-and-authority-to-direct-and-coordinate-ai-policy-says-create-a-/articleshow/136459183.cms",
-      "source": "The Times of India",
-      "date": "2026-12-04",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136459239/136459239.jpg",
-      "category": "market"
-    },
-    {
-      "title": "November Jobs Report Shows Wage Growth at 3%, the Slowest Since 2021",
-      "description": "US payrolls fell 6,000 in November and wage growth slowed to 3.0%, the weakest since May 2021, days before the Fed's December 8-9 meeting.",
-      "url": "https://www.dcforecasts.com/bitcoin-news/november-jobs-report-wage-growth-3-percent/",
-      "source": "Dcforecasts.com",
-      "date": "2026-12-04",
-      "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/november-jobs-report-wage-growth-3-percent.webp",
       "category": "central_bank"
     },
     {
-      "title": "US Education Department scraps guidance documents for trans and intersex students",
-      "description": "The rollback includes a 2021 intersex support resource, trans-focused back-to-school guidance and a Title IX notice linked to the Bostock ruling.\nThe post US Education Department scraps guidance documents for trans and intersex students appeared first on Pink\u2026",
-      "url": "https://www.thepinknews.com/2026/12/04/education-department-trans-guidance-2026/",
-      "source": "Thepinknews.com",
+      "title": "The surprising 'healthy' foods that could soon be classified alongside junk food... from zero-sugar yogurts to protein shakes",
+      "description": "The Food and Drug Administration has proposed the first-ever federal definition of ultra-processed foods, which could include healthy favorites like yogurt and sparkling water.",
+      "url": "https://www.dailymail.com/health/article-16345575/fda-ultra-processed-food-definition.html",
+      "source": "Dailymail.com",
       "date": "2026-12-04",
-      "image": "https://www.thepinknews.com/wp-content/uploads/2026/12/recap-GettyImages-2226497011.jpg",
-      "category": "market"
+      "image": "https://i.dailymail.com/1s/2026/12/04/17/112906769-0-US_Department_of_Agriculture_Brooke_Rollins_left_and_Department_-a-27_1796406331471.jpg",
+      "category": "central_bank"
     }
   ],
   "history": [
@@ -559,7 +559,7 @@
       "platinum_usd_oz": 1379.15
     }
   ],
-  "timestamp": "2026-12-05T21:20:51.246431+05:30",
+  "timestamp": "2026-12-05T23:47:02.217739+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
