@@ -1,0 +1,568 @@
+{
+  "prices": {
+    "gold": {
+      "price_per_gram_inr": 11360.7,
+      "price_usd_oz": 3795.53,
+      "change_percent": 1.65,
+      "change_value_usd": 61.63,
+      "price_per_10g_inr": 113606.98
+    },
+    "silver": {
+      "price_per_gram_inr": 138.73,
+      "price_usd_oz": 46.35,
+      "change_percent": 0.93,
+      "change_value_usd": 0.42,
+      "price_per_kg_inr": 138726.15
+    },
+    "platinum": {
+      "price_per_gram_inr": 4128.04,
+      "price_usd_oz": 1379.15,
+      "change_percent": 0.95,
+      "change_value_usd": 13
+    },
+    "currencies": {
+      "USD_INR": 93.0982,
+      "EUR_INR": 100.7665,
+      "GBP_INR": 120.7813,
+      "JPY_INR": 0.5792,
+      "CHF_INR": 109.2189,
+      "AUD_INR": 61.277,
+      "CAD_INR": 65.4285,
+      "SGD_INR": 71.8739
+    },
+    "gold_silver_ratio": 81.89,
+    "timestamp": "2026-12-06T15:51:38.614700",
+    "source": "GoldAPI"
+  },
+  "currencies": {
+    "USD_INR": 93.0982,
+    "EUR_INR": 100.7665,
+    "GBP_INR": 120.7813,
+    "JPY_INR": 0.5792,
+    "CHF_INR": 109.2189,
+    "AUD_INR": 61.277,
+    "CAD_INR": 65.4285,
+    "SGD_INR": 71.8739
+  },
+  "analysis": {
+    "gold": {
+      "metal": "gold",
+      "recommendation": "HOLD",
+      "confidence": {
+        "buy": 25,
+        "sell": 25,
+        "hold": 50
+      },
+      "summary": "Gold is showing negative signals. Strong daily gain of 1.6%. Technical indicators show bearish trend. Recommendation: HOLD with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-06T15:51:43.799750",
+      "source": "rule-based"
+    },
+    "silver": {
+      "metal": "silver",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 15,
+        "sell": 56,
+        "hold": 29
+      },
+      "summary": "Silver is showing negative signals. Positive daily movement of 0.9%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-06T15:51:43.857278",
+      "source": "rule-based"
+    },
+    "platinum": {
+      "metal": "platinum",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 15,
+        "sell": 56,
+        "hold": 29
+      },
+      "summary": "Platinum is showing negative signals. Positive daily movement of 0.9%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-06T15:51:43.917735",
+      "source": "rule-based"
+    }
+  },
+  "technical": {
+    "gold": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -4.1% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 113606.98,
+      "resistance": 134616.17,
+      "current_price": 113606.98,
+      "ma_short": 119889.79,
+      "ma_long": 126521.32,
+      "trend_score": -3.5
+    },
+    "silver": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -7.6% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 138726.15,
+      "resistance": 203128.02,
+      "current_price": 138726.15,
+      "ma_short": 151421.47,
+      "ma_long": 177413.73,
+      "trend_score": -3.5
+    },
+    "platinum": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -5.9% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 4128.04,
+      "resistance": 5662.91,
+      "current_price": 4128.04,
+      "ma_short": 4465.7,
+      "ma_long": 4999.09,
+      "trend_score": -3.5
+    }
+  },
+  "news": [
+    {
+      "title": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on \u2018stable footing\u2019, says MD Ajay Singh",
+      "description": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downturn to soaring aviation fuel prices and geopolitical unrest. To counteract these",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+      "source": "Economic Times Markets",
+      "date": "2026-12-06",
+      "image": "",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
+      "description": "Bitcoin plunged below $42,000 amid a broader crypto selloff driven by concerns over AI and quantum computing threats to digital asset security. Weak risk appetite, heavy liquidations and declining ETF demand added to the pressure, while analysts warned of further uncertainty.",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms",
+      "source": "Economic Times Markets",
+      "date": "2026-12-06",
+      "image": "",
+      "category": "geopolitics"
+    },
+    {
+      "title": "4 Reasons Precious Metals May Have Found Their Floor - Seeking Alpha",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNZHVNdkRYWFZpbzlQbWlHNXNiM1RrTjc1QVVhYklUMS1RR0RhRXRqdS1yQlcwU1BBanYyWVh3WVVBdUZiYUVZZXFOZ1kxTGZiaUhXcHFvVGJRMTh6YkdOSjA4QjVxR2VFb0pZWGVSdHotcFQ1RS03bU9EVG8zZTcwaUVqUWZMUHhKeHJxMFdkNVlrWTloWndmZg?oc=5\" target=\"_blank\">4 Reasons Precious Me",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZHVNdkRYWFZpbzlQbWlHNXNiM1RrTjc1QVVhYklUMS1RR0RhRXRqdS1yQlcwU1BBanYyWVh3WVVBdUZiYUVZZXFOZ1kxTGZiaUhXcHFvVGJRMTh6YkdOSjA4QjVxR2VFb0pZWGVSdHotcFQ1RS03bU9EVG8zZTcwaUVqUWZMUHhKeHJxMFdkNVlrWTloWndmZg?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2026-12-06",
+      "image": "",
+      "category": "metals"
+    },
+    {
+      "title": "CM: Bihar to be fastest-developing state in 5 yrs",
+      "description": "Bihar CM Samrat Choudhary says state aims to become India\u2019s fastest-developing in 5 years, target 1 crore entrepreneurs, boost industry at Yuva Utsav 2026.",
+      "url": "https://timesofindia.indiatimes.com/city/patna/cm-bihar-to-be-fastest-developing-state-in-5-yrs/articleshow/136484855.cms",
+      "source": "The Times of India",
+      "date": "2026-12-05",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136484853/136484853.jpg",
+      "category": "market"
+    },
+    {
+      "title": "One victim, two scams: Bengaluru man loses Rs 46 lakh in forex, fake govt AI investment scheme",
+      "description": "Bengaluru man duped of Rs 46.3 lakh in forex trading and fake govt AI investment schemes via Telegram and deepfake ads; scammers demanded Rs 92 lakh \u201ctax\u201d to withdraw profits.",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/one-victim-two-scams-bengaluru-man-loses-rs-46-lakh-in-forex-fake-govt-ai-investment-scheme/articleshow/136484500.cms",
+      "source": "The Times of India",
+      "date": "2026-12-05",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136484498/136484498.jpg",
+      "category": "currency"
+    },
+    {
+      "title": "Hostages taken in deadly Pakistan mine attack",
+      "description": "Separatist militants have attacked Barrick Mining's huge Reko Diq copper-gold mine project in southwestern Pakistan, killing five people and taking dozens of hostages, including some foreigners, authorities have said.",
+      "url": "https://www.rte.ie/news/world/2026/1205/1601817-hostages-pakistan-attack/",
+      "source": "RTE",
+      "date": "2026-12-05",
+      "image": "https://www.rte.ie/images/002575b2-1600.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Cheap Seafood Is Usually Something to Avoid. But in This Case, You\u2019ll Want to Make an Exception.",
+      "description": "This is the real raw story.",
+      "url": "https://slate.com/life/2026/12/sushi-near-me-omakase-restaurants.html",
+      "source": "Slate Magazine",
+      "date": "2026-12-05",
+      "image": "https://compote.slate.com/images/a3197963-20e8-4f1a-b7a6-8ca5f178e4cd.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1200",
+      "category": "market"
+    },
+    {
+      "title": "RBI rate hike to squeeze home, car buyers with higher EMIs",
+      "description": "RBI hikes repo rate 50 bps to 6%, likely raising home and auto loan EMIs and squeezing credit-dependent buyers amid inflation concerns.",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/rbi-rate-hike-to-squeeze-home-car-buyers-with-higher-emis/articleshow/136483949.cms",
+      "source": "The Times of India",
+      "date": "2026-12-05",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136483948/136483948.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "How Pakistan mine attack is a major setback for Shehbaz, Munir & Trump's ambitions",
+      "description": "The militant attack on Pakistan's strategically important Reko Diq copper-gold mine has dealt a major blow to use its critical mineral wealth to attract",
+      "url": "https://timesofindia.indiatimes.com/world/pakistan/how-pakistan-mine-attack-is-a-major-setback-for-shehbaz-munir-trumps-ambitions/articleshow/136483642.cms",
+      "source": "The Times of India",
+      "date": "2026-12-05",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136483710/136483710.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Militants kill 5 and take hostages at Canadian company Barrick's Pakistan gold mine, officials say",
+      "description": "Separatist militants in southwest Pakistan attacked Canadian company Barrick Mining's Reko Diq copper-gold mine project in and took dozens of hostages, including foreign nationals, authorities said on Saturday, the latest setback to the South Asian nation's p\u2026",
+      "url": "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456",
+      "source": "CBC News",
+      "date": "2026-12-05",
+      "image": "https://i.cbc.ca/ais/fcfe1c13-206a-4c58-823c-ae3ddc18fae4,1796474346196/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C4500%2C2531%29%3B",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+      "description": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "source": "CNBC",
+      "date": "2026-12-05",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564970-1796416248594-gettyimages-2308125660-1r1_4332_npawjxit.jpeg?v=1796416295&w=1200&h=675",
+      "category": "central_bank"
+    },
+    {
+      "title": "Band, baaja, bill: How someone else's big fat wedding is giving your wallet main-character trauma",
+      "description": "As India ushers in a vibrant wedding season, expectations soar with approximately 52 lakh weddings on the horizon. This boom is poised to drive up prices for essential goods and services such as food and transportation, creating ripples across various sectors\u2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/band-baaja-bill-how-someone-elses-big-fat-wedding-is-giving-your-wallet-main-character-trauma/articleshow/136477190.cms",
+      "source": "The Times of India",
+      "date": "2026-12-05",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136477757/136477757.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
+      "description": "How much gold and silver should you hold in your investment portfolio? Experts explain suitable precious metal allocations, the importance of diversification and why investors should review existing assets, financial goals and risk appetite before making fres\u2026",
+      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-allocation-how-much-should-investors-hold-in-precious-metals-experts-explain-the-ideal-portfolio-mix-11796460615101.html",
+      "source": "Livemint",
+      "date": "2026-12-05",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/ec62a9fe-1704-4473-b02b-7e96518e66ad_1796460843901_tg5u_1796460849093_jzvG_b64e3292-7f72-4aef-b5f1-10ed69bd9e7c_BGyz.png",
+      "category": "supply_demand"
+    },
+    {
+      "title": "BofA cuts 2027 gold and silver forecasts",
+      "description": "Bank of America has lowered its gold and silver price forecasts for 2027 while raising its estimates for 2028, citing uncertainty over U.S. interest rates and weaker industrial demand for silver.",
+      "url": "https://www.hurriyetdailynews.com/bofa-cuts-2027-gold-and-silver-forecasts-230183",
+      "source": "Hurriyet Daily News",
+      "date": "2026-12-05",
+      "image": "https://image.hurimg.com/i/hurriyet/75/650x400/6b13ccdf9a7be0d9c9fa751e.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Economic Digest: A Snapshot of Nepal\u2019s Business News",
+      "description": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal\u2019s latest economic and policy developments present a mixed picture of progress, reform efforts and\u2026",
+      "url": "https://english.khabarhub.com/2026/05/578020/",
+      "source": "Khabarhub.com",
+      "date": "2026-12-05",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/Economic-Digest.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Graveyards of the superyachts: After a \u00a338million Russian vessel was found languishing in a London dock, the Mail tracked down a whole fleet of oligarchs' gin palaces impounded all over Europe - and it's costing taxpayers a fortune to keep them afloat",
+      "description": "The Phi is one of a benighted fleet of 20 Russian superyachts, with a combined value of around $4.3 billion, impounded after Vladimir Putin invaded Ukraine in February 2022.",
+      "url": "https://www.dailymail.com/news/article-16346119/Graveyards-superyachts-Russian-London-Mail-oligarch-impounded.html",
+      "source": "Dailymail.com",
+      "date": "2026-12-05",
+      "image": "https://i.dailymail.com/1s/2026/12/04/18/112910171-0-image-m-99_1796410752168.jpg",
+      "category": "currency"
+    },
+    {
+      "title": "erstream added to PyPI",
+      "description": "Tiled single- and multi-GPU execution of long-range machine-learning interatomic potentials with learned charges",
+      "url": "https://pypi.org/project/erstream/",
+      "source": "Pypi.org",
+      "date": "2026-12-05",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "CME vs. Mastercard: Which Financial Stock Is a Better Buy for 2027?",
+      "description": "Investors seeking financial infrastructure plays often weigh the merits of derivatives giant CME Group (NASDAQ:CME) against global payments leader Mastercard (NYSE:MA). Determining which is the better buy requires looking at their 2027 prospects.\nCME Group pr\u2026",
+      "url": "https://biztoc.com/x/13960d5cebb51a00",
+      "source": "Biztoc.com",
+      "date": "2026-12-05",
+      "image": "https://cdn.biztoc.com/13960d5cebb51a00_s.webp",
+      "category": "supply_demand"
+    },
+    {
+      "title": "India Confirms Bids For FIH Junior And Senior World Cups",
+      "description": "Hockey India has announced its intention to bid for the upcoming FIH Junior Men's and Women's World Cups in 2027 and 2029, as well as the 2030 Senior Men's and Women's World Cups. Re-elected secretary general Bhola Nath Singh confirmed the four bids, expressi\u2026",
+      "url": "https://www.rediff.com/sports/report/india-to-bid-for-junior-and-senior-hockey-world-cups/20261205.htm",
+      "source": "Rediff.com",
+      "date": "2026-12-05",
+      "image": "https://im.rediff.com/1600-900/sports/2023/feb/02hockey.jpg",
+      "category": "market"
+    },
+    {
+      "title": "se-bibliography added to PyPI",
+      "description": "Structural exploration, analysis, visualization and publication of scholarly bibliography collections.",
+      "url": "https://pypi.org/project/se-bibliography/",
+      "source": "Pypi.org",
+      "date": "2026-12-05",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "Prayagraj airport expansion boosts tourism, jobs in UP",
+      "description": "Prayagraj Civil Airport expansion boosts UP tourism and jobs, raising capacity, flights and facilities; Maha Kumbh 2025 drove record passenger traffic.",
+      "url": "https://timesofindia.indiatimes.com/city/allahabad/prayagraj-airport-expansion-boosts-tourism-jobs-in-up/articleshow/136484620.cms",
+      "source": "The Times of India",
+      "date": "2026-12-05",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136484619/136484619.jpg",
+      "category": "market"
+    },
+    {
+      "title": "AI-driven market crash could impact global growth",
+      "description": "The Organisation for Economic Co-operation and Development (OECD) has warned that the global economy is facing growing risks due to an artificial intelligence (AI)-related stock market crash and the consequences of the Middle East war.\r\n<!--gossip-below-artic\u2026",
+      "url": "https://english.gossiplankanews.com/2026/12/ai-driven-market-crash-could-impact.html",
+      "source": "Gossiplankanews.com",
+      "date": "2026-12-05",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_v7vVXHr0QM7thSVvlfHG8E2UxR4RAFmcpLsK5KjAGupa15BiUhFVeUtYQEkNi8aHbqcGwKbvFipSyw0fUdZN80DQU_0C3omygHn3pQnVWPGyAYUKPkA7MRhVz-9Jo9QUibesolRgsjlEPz9zmDG6oyx00XxTc7NS09RA=w1200-h675-p-k-no-nu",
+      "category": "geopolitics"
+    },
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "description": "The primary target of the attack, which the government publicly disclosed on Monday, was an online trade portal called NEXCOL operated by Global Affairs Canada.",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "Ctvnews.ca",
+      "date": "2026-12-05",
+      "image": "https://bellmediainc-bnn-bloomberg-prod.web.arc-cdn.net/resizer/v2/https%3A%2F%2Farc-goldfish-bellmediainc-thumbnails.s3.amazonaws.com%2F12-02-2026%2Ft_3295409a76c942cbaf42e0fccaa5b9ea_name_trinh_scaled.jpg?auth=134e4b47ae2f2209f04d1b10f6b44eb15be98ed89fa2c81f44a5889670c96bc1&width=576&height=324&smart=true&quality=80",
+      "category": "market"
+    },
+    {
+      "title": "Commercial Vehicle - November 2026",
+      "description": "From a low-profile, functionality-first aspect the Indian Commercial Vehicle industry has made startling progress to become the cynosure of many a global major's eyes. However this success story has seldom received the attention it deserves.Commercial Vehicle\u2026",
+      "url": "https://post.rlsbb.cc/commercial-vehicle-november-2026/",
+      "source": "Rlsbb.cc",
+      "date": "2026-12-05",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "Today\u2019s News in a Nutshell",
+      "description": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Cabinet recommends ordinances on investment, infrastructure and governance The government has decided t\u2026",
+      "url": "https://english.khabarhub.com/2026/05/578107/",
+      "source": "Khabarhub.com",
+      "date": "2026-12-05",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Local signboard rules good enough in Sabah, says LDP",
+      "description": "The party's vice-president, Sim Fui, says guidelines for business premises signboards issued by the federal housing and local government ministry in 2018 are applicable only in Peninsular Malaysia.",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/local-signboard-rules-good-enough-in-sabah-says-ldp",
+      "source": "Free Malaysia Today",
+      "date": "2026-12-05",
+      "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/12/544922db-e40e-43c3-a1ce-5af4acc1e411-Liberal-Democratic-Party-vice-president-Sim-Fui-resave-51226-.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Donald Trump Jr.-Linked Company Gets $35Million Government Payment After Missing Spending Target",
+      "description": "The Commerce Department paid Vulcan Elements $35 million in September 2026",
+      "url": "https://radaronline.com/p/donald-trump-jr-linked-company-gets-35million-government-payment-after-missing-spending-target/",
+      "source": "Radaronline.com",
+      "date": "2026-12-05",
+      "image": "https://media.radaronline.com/brand-img/tvSJvDIS3/0x0/vulcan-elements-received-35-million-after-waiver-of-federal-spending-requirement-1796416836245.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Beijing\u2019s robot dog crackdown should be a wake-up call for America",
+      "description": "Chip-for-tat policy",
+      "url": "https://nypost.com/2026/12/05/opinion/beijings-robot-dog-crackdown-should-be-a-wake-up-call-for-america/",
+      "source": "New York Post",
+      "date": "2026-12-05",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/06PS.OPED3_.C.TA_-1.jpg?quality=75&strip=all&w=1200",
+      "category": "market"
+    },
+    {
+      "title": "Alcohol Was Found in 38% of Tested U.S. Suicide Deaths, yet Federal Prevention Efforts Rarely Target Drinking",
+      "description": "CDC data found alcohol in 38.4% of tested U.S. suicide deaths in 2023. Experts say prevention efforts should address drinking alongside mental health treatment and crisis care.",
+      "url": "https://www.medicaldaily.com/alcohol-detected-us-suicide-deaths-cdc-data-482056",
+      "source": "Medical Daily",
+      "date": "2026-12-05",
+      "image": "https://d.medicaldaily.com/en/full/489465/alcohol-was-found-38-tested-us-suicide-deaths.jpg?w=1600&h=900&q=88&f=57152bef63f0eef804bf7478fa6aa0a4",
+      "category": "central_bank"
+    },
+    {
+      "title": "OpenAI Faces UN Human Rights Complaint Over Growing Climate Footprint",
+      "description": "Lawyers are challenging OpenAI\u2019s climate accountability as rising demand for AI data centers drives up electricity use and greenhouse gas emissions.",
+      "url": "https://www.kqed.org/news/12112419/openai-faces-un-human-rights-complaint-over-growing-climate-footprint",
+      "source": "KQED",
+      "date": "2026-12-05",
+      "image": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/OpenAIGetty-f37ee337.jpg",
+      "category": "supply_demand"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-05-15",
+      "week": "2026-W20",
+      "gold_10g": 140736.5,
+      "silver_kg": 243170.57,
+      "platinum_g": 6206.5,
+      "gold_usd_oz": 4568.35,
+      "silver_usd_oz": 78.93,
+      "platinum_usd_oz": 2014.65
+    },
+    {
+      "date": "2026-06-07",
+      "week": "2026-W23",
+      "gold_10g": 132593.54,
+      "silver_kg": 207602.87,
+      "platinum_g": 5449.55,
+      "gold_usd_oz": 4328.87,
+      "silver_usd_oz": 67.78,
+      "platinum_usd_oz": 1779.15
+    },
+    {
+      "date": "2026-06-09",
+      "week": "2026-W24",
+      "gold_10g": 133318.07,
+      "silver_kg": 210317.38,
+      "platinum_g": 5419.88,
+      "gold_usd_oz": 4331.37,
+      "silver_usd_oz": 68.33,
+      "platinum_usd_oz": 1760.87
+    },
+    {
+      "date": "2026-07-05",
+      "week": "2026-W27",
+      "gold_10g": 127936.35,
+      "silver_kg": 191162.72,
+      "platinum_g": 5033.18,
+      "gold_usd_oz": 4175.01,
+      "silver_usd_oz": 62.38,
+      "platinum_usd_oz": 1642.5
+    },
+    {
+      "date": "2026-07-09",
+      "week": "2026-W28",
+      "gold_10g": 126264.96,
+      "silver_kg": 181656.12,
+      "platinum_g": 4961.56,
+      "gold_usd_oz": 4107.77,
+      "silver_usd_oz": 59.1,
+      "platinum_usd_oz": 1614.14
+    },
+    {
+      "date": "2026-08-02",
+      "week": "2026-W31",
+      "gold_10g": 124137.93,
+      "silver_kg": 176726.94,
+      "platinum_g": 5060.13,
+      "gold_usd_oz": 4043.21,
+      "silver_usd_oz": 57.56,
+      "platinum_usd_oz": 1648.1
+    },
+    {
+      "date": "2026-08-09",
+      "week": "2026-W32",
+      "gold_10g": 132963.64,
+      "silver_kg": 194759.63,
+      "platinum_g": 5359.45,
+      "gold_usd_oz": 4341.91,
+      "silver_usd_oz": 63.6,
+      "platinum_usd_oz": 1750.12
+    },
+    {
+      "date": "2026-09-06",
+      "week": "2026-W36",
+      "gold_10g": 134616.17,
+      "silver_kg": 201167.03,
+      "platinum_g": 5540.25,
+      "gold_usd_oz": 4430.18,
+      "silver_usd_oz": 66.2,
+      "platinum_usd_oz": 1823.28
+    },
+    {
+      "date": "2026-09-09",
+      "week": "2026-W37",
+      "gold_10g": 134261.82,
+      "silver_kg": 203128.02,
+      "platinum_g": 5662.91,
+      "gold_usd_oz": 4403.59,
+      "silver_usd_oz": 66.62,
+      "platinum_usd_oz": 1857.35
+    },
+    {
+      "date": "2026-10-04",
+      "week": "2026-W40",
+      "gold_10g": 128317.21,
+      "silver_kg": 187028.65,
+      "platinum_g": 5271.44,
+      "gold_usd_oz": 4142.33,
+      "silver_usd_oz": 60.38,
+      "platinum_usd_oz": 1701.72
+    },
+    {
+      "date": "2026-10-09",
+      "week": "2026-W41",
+      "gold_10g": 130198.6,
+      "silver_kg": 187649.77,
+      "platinum_g": 5237.36,
+      "gold_usd_oz": 4179.89,
+      "silver_usd_oz": 60.24,
+      "platinum_usd_oz": 1681.4
+    },
+    {
+      "date": "2026-11-01",
+      "week": "2026-W44",
+      "gold_10g": 118437.13,
+      "silver_kg": 150153.09,
+      "platinum_g": 4387.55,
+      "gold_usd_oz": 3875.65,
+      "silver_usd_oz": 49.13,
+      "platinum_usd_oz": 1435.75
+    },
+    {
+      "date": "2026-11-08",
+      "week": "2026-W45",
+      "gold_10g": 123202.59,
+      "silver_kg": 157176.22,
+      "platinum_g": 4656.78,
+      "gold_usd_oz": 4071.67,
+      "silver_usd_oz": 51.94,
+      "platinum_usd_oz": 1539
+    },
+    {
+      "date": "2026-11-09",
+      "week": "2026-W46",
+      "gold_10g": 124312.48,
+      "silver_kg": 159630.43,
+      "platinum_g": 4690.45,
+      "gold_usd_oz": 4110.88,
+      "silver_usd_oz": 52.79,
+      "platinum_usd_oz": 1551.08
+    },
+    {
+      "date": "2026-12-06",
+      "week": "2026-W49",
+      "gold_10g": 113606.98,
+      "silver_kg": 138726.15,
+      "platinum_g": 4128.04,
+      "gold_usd_oz": 3795.53,
+      "silver_usd_oz": 46.35,
+      "platinum_usd_oz": 1379.15
+    }
+  ],
+  "timestamp": "2026-12-06T21:21:43.926329+05:30",
+  "run_info": {
+    "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
+    "timezone": "Asia/Kolkata",
+    "source": "GoldAPI"
+  }
+}
