@@ -1,24 +1,24 @@
 {
   "prices": {
     "gold": {
-      "price_per_gram_inr": 11288.8,
-      "price_usd_oz": 3769.12,
-      "change_percent": -0.7,
-      "change_value_usd": -26.41,
-      "price_per_10g_inr": 112887.95
+      "price_per_gram_inr": 11335.46,
+      "price_usd_oz": 3784.7,
+      "change_percent": 0.09,
+      "change_value_usd": 3.51,
+      "price_per_10g_inr": 113354.58
     },
     "silver": {
-      "price_per_gram_inr": 134.91,
-      "price_usd_oz": 45.04,
-      "change_percent": -2.81,
-      "change_value_usd": -1.3,
-      "price_per_kg_inr": 134908.64
+      "price_per_gram_inr": 136.1,
+      "price_usd_oz": 45.44,
+      "change_percent": 0.29,
+      "change_value_usd": 0.13,
+      "price_per_kg_inr": 136103.67
     },
     "platinum": {
-      "price_per_gram_inr": 4095.54,
-      "price_usd_oz": 1367.42,
-      "change_percent": -0.85,
-      "change_value_usd": -11.73
+      "price_per_gram_inr": 4129.13,
+      "price_usd_oz": 1378.64,
+      "change_percent": 0.13,
+      "change_value_usd": 1.73
     },
     "currencies": {
       "USD_INR": 93.1573,
@@ -30,8 +30,8 @@
       "CAD_INR": 65.4654,
       "SGD_INR": 71.9028
     },
-    "gold_silver_ratio": 83.68,
-    "timestamp": "2026-12-07T20:00:12.921232",
+    "gold_silver_ratio": 83.29,
+    "timestamp": "2026-12-07T23:07:45.924196",
     "source": "GoldAPI"
   },
   "currencies": {
@@ -49,36 +49,36 @@
       "metal": "gold",
       "recommendation": "SELL",
       "confidence": {
-        "buy": 10,
-        "sell": 65,
-        "hold": 25
+        "buy": 15,
+        "sell": 56,
+        "hold": 29
       },
-      "summary": "Gold is showing negative signals. Slight decline of -0.7%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-07T20:00:19.370569",
+      "summary": "Gold is showing negative signals. Positive daily movement of 0.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-07T23:07:49.276386",
       "source": "rule-based"
     },
     "silver": {
       "metal": "silver",
       "recommendation": "SELL",
       "confidence": {
-        "buy": 10,
-        "sell": 65,
-        "hold": 25
+        "buy": 15,
+        "sell": 56,
+        "hold": 29
       },
-      "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-07T20:00:19.454915",
+      "summary": "Silver is showing negative signals. Positive daily movement of 0.3%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-07T23:07:49.330665",
       "source": "rule-based"
     },
     "platinum": {
       "metal": "platinum",
       "recommendation": "SELL",
       "confidence": {
-        "buy": 10,
-        "sell": 65,
-        "hold": 25
+        "buy": 15,
+        "sell": 56,
+        "hold": 29
       },
-      "summary": "Platinum is showing negative signals. Slight decline of -0.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-07T20:00:19.523157",
+      "summary": "Platinum is showing negative signals. Positive daily movement of 0.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-07T23:07:49.385093",
       "source": "rule-based"
     }
   },
@@ -90,14 +90,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -8.4% in 4 weeks",
+        "Weak momentum: -8.0% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 112887.95,
+      "support": 113354.58,
       "resistance": 134616.17,
-      "current_price": 112887.95,
-      "ma_short": 118502.5,
-      "ma_long": 125267.29,
+      "current_price": 113354.58,
+      "ma_short": 118619.16,
+      "ma_long": 125306.17,
       "trend_score": -3.5
     },
     "silver": {
@@ -107,14 +107,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -14.2% in 4 weeks",
+        "Weak momentum: -13.4% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 134908.64,
+      "support": 136103.67,
       "resistance": 203128.02,
-      "current_price": 134908.64,
-      "ma_short": 147610.36,
-      "ma_long": 172725.89,
+      "current_price": 136103.67,
+      "ma_short": 147909.12,
+      "ma_long": 172825.48,
       "trend_score": -3.5
     },
     "platinum": {
@@ -124,14 +124,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -12.1% in 4 weeks",
+        "Weak momentum: -11.3% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 4095.54,
+      "support": 4128.04,
       "resistance": 5662.91,
-      "current_price": 4095.54,
-      "ma_short": 4392.7,
-      "ma_long": 4920.95,
+      "current_price": 4129.13,
+      "ma_short": 4401.1,
+      "ma_long": 4923.75,
       "trend_score": -3.5
     }
   },
@@ -200,13 +200,22 @@
       "category": "metals"
     },
     {
-      "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report - Kitco",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQckhnWkNrdVVCSmpBN2ZKMWYzY0F4LWZfeEg0TEN1ZGo3Mjh5OWxueUp2cHJnYzhyNE5Hbi16S0ppZ2hSY2ZBRUpNZklNT1kxbEIzU25VeHkwT090YWlRMDU3QzB5eEpiVG1JWUFqYVZrdVBUQ3drSGU3R25zQmREdGxHS0xYRXUyNGphTEQ2bWFwc3RYSkowR04tandPMkJGQWpPeXItb1MyWXY3UzlnU3IySUM?oc=5\" ",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckhnWkNrdVVCSmpBN2ZKMWYzY0F4LWZfeEg0TEN1ZGo3Mjh5OWxueUp2cHJnYzhyNE5Hbi16S0ppZ2hSY2ZBRUpNZklNT1kxbEIzU25VeHkwT090YWlRMDU3QzB5eEpiVG1JWUFqYVZrdVBUQ3drSGU3R25zQmREdGxHS0xYRXUyNGphTEQ2bWFwc3RYSkowR04tandPMkJGQWpPeXItb1MyWXY3UzlnU3IySUM?oc=5",
-      "source": "Google News - Precious Metals",
-      "date": "2026-12-07",
-      "image": "",
+      "title": "Santana Minerals shares rally 57% after Bendigo-Ophir gold mine gets draft approval as opposition group considers response",
+      "description": "Santana Minerals has received draft approval for its central Otago gold mine.",
+      "url": "https://www.nzherald.co.nz/business/companies/santana-minerals-shares-rally-57-after-bendigo-ophir-gold-mine-decision-as-opposition-group-considers-response/FKW2ELWM4BD3HEGVJEZR2TD6XY/",
+      "source": "New Zealand Herald",
+      "date": "2026-12-06",
+      "image": "https://www.nzherald.co.nz/resizer/v2/37K75HMB7FM4PN6WLVRGHNEAGE.jpg?auth=68b523bc20e06bbe3ffd85fdab2c0ac270c4027fb1e5442a3209cc2136c63cbb",
       "category": "metals"
+    },
+    {
+      "title": "Steve Shirley swaps aviation engineering for kiwifruit growing in Bay of Plenty",
+      "description": "Former aviation engineer Steve Shirley finds purpose growing kiwifruit in Bay of Plenty.",
+      "url": "https://www.nzherald.co.nz/the-country/news/steve-shirley-swaps-aviation-engineering-for-kiwifruit-growing-in-bay-of-plenty/PLFCYBMCYBGKXLWUNIP62E6AXU/",
+      "source": "New Zealand Herald",
+      "date": "2026-12-06",
+      "image": "https://www.nzherald.co.nz/resizer/v2/F5BD7QJNSJALNKZ2FLFCYQQOEI.jpg?auth=e851c55bd4ca98c6e9d201753ae09ff874ce51b24bcb4a15f106e3db4617fc67",
+      "category": "market"
     },
     {
       "title": "Times Dhandho: Gujarat\u2019s industrial growth faces a water test",
@@ -263,24 +272,6 @@
       "category": "market"
     },
     {
-      "title": "IIT-B prof\u2019s startup looks to predict chip failures before they occur",
-      "description": "IIT Bombay Prof Souvik Mahapatra\u2019s startup Relsym uses AI and physics-based software to predict chip ageing and prevent failures; secures seed funding.",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/iit-b-profs-startup-looks-to-predict-chip-failures-before-they-occur/articleshow/136508261.cms",
-      "source": "The Times of India",
-      "date": "2026-12-06",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136508259/136508259.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Tourism, green energy & more: Sukhu invites Mumbai industrialists to invest",
-      "description": "Himachal CM Sukhu invites Mumbai industrialists to invest in tourism, renewables and IT; cites new facilitation bill, single-window portal and bulk drug park.",
-      "url": "https://timesofindia.indiatimes.com/city/chandigarh/tourism-green-energy-more-sukhu-invites-mumbai-industrialists-to-invest/articleshow/136507973.cms",
-      "source": "The Times of India",
-      "date": "2026-12-06",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-135196230/135196230.jpg",
-      "category": "market"
-    },
-    {
       "title": "Lloyds Foundation director makes global WIM100 list",
       "description": "Lloyds Infinite Foundation director Kirthy Reddy named to 2026 WIM100 list, honored in London for training tribal women for mining jobs in Gadchiroli.",
       "url": "https://timesofindia.indiatimes.com/city/vijayawada/lloyds-foundation-director-makes-global-wim100-list/articleshow/136507894.cms",
@@ -317,94 +308,103 @@
       "category": "central_bank"
     },
     {
-      "title": "Europe Faces Its Toughest Winter Energy Test Since 2022",
-      "description": "A colder-than-normal winter and insufficient storage plans could lead to higher energy bills in Europe this winter as gas prices continue to rise. While the region is expected to avoid shortages, many countries will likely pay higher gas prices. Europe entere\u2026",
-      "url": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
-      "source": "OilPrice.com",
+      "title": "Coronation Group celebrates historic Dangote Refinery listing",
+      "description": "Coronation Group celebrates the Dangote Refinery listing on the NGX Main Board after an IPO that drew N5.85tn in subscriptions and a N65.87tn market value.\n\nRead More: https://punchng.com/coronation-group-celebrates-historic-dangote-refinery-listing/",
+      "url": "https://punchng.com/coronation-group-celebrates-historic-dangote-refinery-listing/",
+      "source": "The Punch",
       "date": "2026-12-06",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x900/2026-12-03_sjtezumdoi.jpg",
-      "category": "currency"
-    },
-    {
-      "title": "Why FuelCell Energy Stock Surged 28.6% This Week",
-      "description": "A sectorwide sympathy rally sparked by reports that SpaceX (NASDAQ:SPCX) plans to procure 4.3 gigawatts of fuel cells for artificial intelligence (AI) data centers sent FuelCell Energy (NASDAQ:FCEL) soaring 28.6% this week, according to data provided by S&P G\u2026",
-      "url": "https://biztoc.com/x/e08659cf48747549",
-      "source": "Biztoc.com",
-      "date": "2026-12-06",
-      "image": "https://cdn.biztoc.com/e08659cf48747549_s.webp",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2025/05/11025450/Coronation-Group-2-900x630.jpeg",
       "category": "market"
     },
     {
-      "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
-      "description": "Builds proactive AI enforcement.",
-      "url": "https://www.itnews.com.au/news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-630916",
-      "source": "iTnews",
+      "title": "Zelenskyy In UK To Bolster Support After Calling Out Trump On Putin",
+      "description": "Ukrainian President Volodymyr Zelenskyy has arrived in Britain to meet with \u2060Prime Minister Andy \u200cBurnham and to participate in a summit on Crimea, the Ukrainian peninsula that was illegally annexed by the Kremlin and which Kyiv has nearly cut off from Russia\u2026",
+      "url": "https://www.rferl.org/a/zelenskyy-crimea-summit-burnham-britain-trump-putin-boss/33914407.html",
+      "source": "Radio Free Europe/ Radio Liberty",
       "date": "2026-12-06",
-      "image": "https://i.nextmedia.com.au/News/meta.jpg",
+      "image": "https://gdb.rferl.org/5ddf86ac-e871-40ad-b6a0-2e926310c2ad_cx0_cy5_cw0_w1200_r1.jpg",
       "category": "market"
     },
     {
-      "title": "Wall Street launches overnight stock trading. Now you can buy and sell 23/5 - but investors face hidden risks",
-      "description": "Starting on Sunday, December 6, major US exchanges including Nasdaq and NYSE Arca will begin rolling out a 23-hour trading schedule, five days a week.",
-      "url": "https://www.dailymail.com/yourmoney/article-16345829/wall-street-overnight-stock-trading-launch.html",
+      "title": "ROBERT HARDMAN: Sadiq Khan's \u00a3430million Musuem of Grievances",
+      "description": "I leave with one word going round in my head: really? Is this really how we want to project our capital to the rest of the country, the rest of the world and future generations.",
+      "url": "https://www.dailymail.com/news/article-16349489/ROBERT-HARDMAN-Sadiq-Khans-430million-Musuem-Grievances.html",
       "source": "Dailymail.com",
       "date": "2026-12-06",
-      "image": "https://i.dailymail.com/1s/2026/12/04/20/112910675-0-image-m-76_1796416592101.jpg",
+      "image": "https://i.dailymail.com/1s/2026/12/06/21/112935777-0-image-m-181_1796591531901.jpg",
       "category": "market"
     },
     {
-      "title": "The price of Jefferson\u2019s bad business decisions",
-      "description": "'Must answer questions and provide full transparency to lawmakers and the public'",
-      "url": "https://www.wnd.com/2026/12/price-jeffersons-bad-business-decisions/",
-      "source": "Wnd.com",
+      "title": "Are Fortescue shares cheap after falling over 30% this year?",
+      "description": "I think investors should look closely at the mining giant's earnings and dividend outlook before buying the dip.\nThe post Are Fortescue shares cheap after falling over 30% this year? appeared first on The Motley Fool Australia.",
+      "url": "https://www.fool.com.au/2026/12/07/are-fortescue-shares-cheap-after-falling-over-30-this-year/",
+      "source": "Motley Fool Australia",
       "date": "2026-12-06",
-      "image": "https://www.wnd.com/wp-content/uploads/2024/06/hospital-beds-empty-pixabay-1200x630.jpg",
-      "category": "market"
+      "image": "https://www.fool.com.au/wp-content/uploads/2026/08/pondering-retiree-16.9-1200x900.jpg",
+      "category": "supply_demand"
     },
     {
-      "title": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
-      "description": "Halter\u2019s virtual fences started on a New Zealand dairy farm. Next comes a test of whether the technology can change the economics of ranching worldwide.",
-      "url": "https://www.livemint.com/companies/thielbacked-2-billion-startup-bets-ai-collars-can-rule-cattle-11796586308289.html",
-      "source": "Livemint",
+      "title": "Inside Florida's most exclusive billionaire enclave: LeBron James as your neighbor, the most Rolls-Royces in the world and a beachfront to rival St Tropez... but sinister whispers echo around its gilded corridors",
+      "description": "The Daily Mail, granted exclusive entry into a ritzy billionaire enclave, found a world where the valets only park Rolls-Royces and Bentleys and even A-list actors are required to pay the going rate.",
+      "url": "https://www.dailymail.com/real-estate/article-16339915/Florida-billionaire-enclave-LeBron-James-neighbor-Acqualina.html",
+      "source": "Dailymail.com",
       "date": "2026-12-06",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/company_4_1733465206851_1733465215415.png",
+      "image": "https://i.dailymail.com/1s/2026/12/04/21/112862437-0-image-m-9_1796420221880.jpg",
       "category": "market"
     },
     {
-      "title": "Talks under way to restart Point Lisas plants",
-      "description": "CHAIRMAN of the National Gas Company of Trinidad and Tobago Ltd (NGC) Gerald Ramdeen, has confirmed that discussions with potential investors interested in restarting mothballed plants at the Point Lisas",
-      "url": "https://trinidadexpress.com/business/local/talks-under-way-to-restart-point-lisas-plants/article_5c026345-eeb9-4756-9fec-48094e7781dc.html",
-      "source": "Trinidad & Tobago Express Newspapers",
+      "title": "3 British Penny Stocks With Up To 29% Earnings Growth",
+      "description": "Round the clock trading is coming to the London Stock Exchange in early 2027, which means UK investors will be able to react to global moves almost as they happen. That greater access can put small, financially healthier penny stocks back on the radar before \u2026",
+      "url": "https://biztoc.com/x/7886f761b865e7df",
+      "source": "Biztoc.com",
       "date": "2026-12-06",
-      "image": "https://bloximages.newyork1.vip.townnews.com/trinidadexpress.com/content/tncms/assets/v3/editorial/4/af/4af640a0-c10d-436f-8d71-09c7acbab437/6b14f9206bf36.image.jpg?crop=732%2C384%2C0%2C63",
+      "image": "https://cdn.biztoc.com/7886f761b865e7df_s.webp",
       "category": "market"
     },
     {
-      "title": "Four-gold Pallister and speedy McEvoy seal brilliant Beijing finale",
-      "description": "Lani Pallister makes swimming history, adding the 200m freestyle title to the 400, 800 and 1,500m crowns on the final day of the world short course titles.",
-      "url": "https://www.abc.net.au/news/2026-12-07/four-gold-pallister-speedy-mcevoy-beijing-short-course/107468526",
+      "title": "AI Giants Pledge Faster Shift to New Encryption Standards",
+      "description": "OpenAI and Anthropic say they will \u201caggressively\u201d speed up their systems\u2019 move to post-quantum cryptography standards. The rival artificial intelligence companies issued a joint statement Saturday (Dec. 5) saying this shift will happen by the end of the first\u2026",
+      "url": "https://www.pymnts.com/cybersecurity/2026/ai-giants-pledge-faster-shift-to-new-encryption-standards/",
+      "source": "pymnts.com",
+      "date": "2026-12-06",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Encryption-OpenAI-Antrhopic-1.jpeg",
+      "category": "market"
+    },
+    {
+      "title": "Historic garden may be home to world's oldest cultivated macadamia tree",
+      "description": "In an incredible colonial garden, south-west of Sydney, a survivor of Brisbane's \"lost\" wild trees could be the world's oldest cultivated macadamia.",
+      "url": "https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590",
       "source": "ABC News (AU)",
       "date": "2026-12-06",
-      "image": "https://live-production.wcms.abc-cdn.net.au/b67496174ff54516b6b463afdeb8cffd?impolicy=wcms_crop_resize&cropH=1731&cropW=3078&xPos=0&yPos=27&width=862&height=485",
-      "category": "metals"
-    },
-    {
-      "title": "Chronic pain shatters teen's football dreams, as experts call for data collection",
-      "description": "Chronic pain affects about one in five children in Australia but advocates say it is not consistently identified or reported in national health datasets, something they say must change.",
-      "url": "https://www.abc.net.au/news/2026-12-07/australia-yet-to-recognise-chronic-pain-in-line-with-who/107417320",
-      "source": "ABC News (AU)",
-      "date": "2026-12-06",
-      "image": "https://live-production.wcms.abc-cdn.net.au/2fef4f0e6e62523e26c62534ea05f445?impolicy=wcms_crop_resize&cropH=775&cropW=1378&xPos=0&yPos=72&width=862&height=485",
+      "image": "https://live-production.wcms.abc-cdn.net.au/c7234746019ce82931c36aee67966009?impolicy=wcms_crop_resize&cropH=2797&cropW=4972&xPos=6&yPos=458&width=862&height=485",
       "category": "market"
     },
     {
-      "title": "The government can buy better NDIS supports for people with disability. Our blueprint shows how",
-      "description": "The government has been largely hands-off with the delivery of NDIS services. But in some cases, being more hands-on could improve quality, innovation and price.",
-      "url": "https://theconversation.com/the-government-can-buy-better-ndis-supports-for-people-with-disability-our-blueprint-shows-how-297399",
-      "source": "The Conversation Africa",
+      "title": "Wall Street is worried the Fed is about to wreck the economy because it\u2019s relying on old data \u2014 \u2018the facts have shifted significantly\u2019",
+      "description": "Raising rates based on backward-looking data will \"slow the very investment that keeps inflation down.\"",
+      "url": "https://fortune.com/2026/12/06/fed-rate-hike-economy-recession-inflation-ai-capex-boom-fomc-meeting/",
+      "source": "Fortune",
       "date": "2026-12-06",
-      "image": "https://images.theconversation.com/files/775797/original/file-20261203-62-i7brbj.jpg?ixlib=rb-4.1.1&rect=0%2C638%2C5472%2C2736&q=45&auto=format&w=1356&h=668&fit=crop",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300053141-e1796597315147.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Who amplified One Nation in Victoria? News24, mostly \u2014 and a vegan \u2018King of All Cookers\u2019",
+      "description": "News24 carried four times as many One Nation stories as any other outlet before the Victorian election. This didn't necessarily translate to the party's policies becoming popular, however.\nThe post Who amplified One Nation in Victoria? News24, mostly \u2014 and a \u2026",
+      "url": "https://www.crikey.com.au/2026/12/07/one-nation-victoria-election-news-24-media-coverage/",
+      "source": "Crikey",
+      "date": "2026-12-06",
+      "image": "https://assets.crikey.com.au/wp-content/uploads/sites/3/2026/12/news24-vic-election_1680x945.jpg?quality=70&w=840",
       "category": "market"
+    },
+    {
+      "title": "Stephen Miller's master plan for advancing Trump's agenda is revealed as he taps into little-known laws to fight back against Democrats",
+      "description": "President Trump's new White House Chief of Staff, Stephen Miller, is tapping into little-known federal laws to strengthen the commander-in-chief's power after the GOP's midterm losses.",
+      "url": "https://www.dailymail.com/news/article-16348889/Stephen-Miller-master-plan-Trump-agenda-power-Democrat-wins.html",
+      "source": "Dailymail.com",
+      "date": "2026-12-06",
+      "image": "https://i.dailymail.com/1s/2026/12/06/21/112936163-0-image-m-9_1796593821460.jpg",
+      "category": "central_bank"
     }
   ],
   "history": [
@@ -561,15 +561,15 @@
     {
       "date": "2026-12-07",
       "week": "2026-W50",
-      "gold_10g": 112887.95,
-      "silver_kg": 134908.64,
-      "platinum_g": 4095.54,
-      "gold_usd_oz": 3769.12,
-      "silver_usd_oz": 45.04,
-      "platinum_usd_oz": 1367.42
+      "gold_10g": 113354.58,
+      "silver_kg": 136103.67,
+      "platinum_g": 4129.13,
+      "gold_usd_oz": 3784.7,
+      "silver_usd_oz": 45.44,
+      "platinum_usd_oz": 1378.64
     }
   ],
-  "timestamp": "2026-12-08T01:30:19.533229+05:30",
+  "timestamp": "2026-12-08T04:37:49.391493+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
