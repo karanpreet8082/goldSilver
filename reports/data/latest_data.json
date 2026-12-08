@@ -1,72 +1,72 @@
 {
   "prices": {
     "gold": {
-      "price_per_gram_inr": 11335.46,
-      "price_usd_oz": 3784.7,
-      "change_percent": 0.09,
-      "change_value_usd": 3.51,
-      "price_per_10g_inr": 113354.58
+      "price_per_gram_inr": 11279.7,
+      "price_usd_oz": 3780.05,
+      "change_percent": -0.03,
+      "change_value_usd": -1.14,
+      "price_per_10g_inr": 112796.98
     },
     "silver": {
-      "price_per_gram_inr": 136.1,
-      "price_usd_oz": 45.44,
-      "change_percent": 0.29,
-      "change_value_usd": 0.13,
-      "price_per_kg_inr": 136103.67
+      "price_per_gram_inr": 136.99,
+      "price_usd_oz": 45.91,
+      "change_percent": 1.31,
+      "change_value_usd": 0.59,
+      "price_per_kg_inr": 136988.51
     },
     "platinum": {
-      "price_per_gram_inr": 4129.13,
-      "price_usd_oz": 1378.64,
-      "change_percent": 0.13,
-      "change_value_usd": 1.73
+      "price_per_gram_inr": 4112.19,
+      "price_usd_oz": 1378.08,
+      "change_percent": 0.08,
+      "change_value_usd": 1.16
     },
     "currencies": {
-      "USD_INR": 93.1573,
-      "EUR_INR": 100.8087,
-      "GBP_INR": 120.9364,
-      "JPY_INR": 0.5796,
-      "CHF_INR": 109.2242,
-      "AUD_INR": 61.3159,
-      "CAD_INR": 65.4654,
-      "SGD_INR": 71.9028
+      "USD_INR": 92.8132,
+      "EUR_INR": 100.851,
+      "GBP_INR": 120.5993,
+      "JPY_INR": 0.5788,
+      "CHF_INR": 108.8718,
+      "AUD_INR": 61.1176,
+      "CAD_INR": 65.1915,
+      "SGD_INR": 71.7868
     },
-    "gold_silver_ratio": 83.29,
-    "timestamp": "2026-12-07T23:07:45.924196",
+    "gold_silver_ratio": 82.34,
+    "timestamp": "2026-12-08T02:28:34.710892",
     "source": "GoldAPI"
   },
   "currencies": {
-    "USD_INR": 93.1573,
-    "EUR_INR": 100.8087,
-    "GBP_INR": 120.9364,
-    "JPY_INR": 0.5796,
-    "CHF_INR": 109.2242,
-    "AUD_INR": 61.3159,
-    "CAD_INR": 65.4654,
-    "SGD_INR": 71.9028
+    "USD_INR": 92.8132,
+    "EUR_INR": 100.851,
+    "GBP_INR": 120.5993,
+    "JPY_INR": 0.5788,
+    "CHF_INR": 108.8718,
+    "AUD_INR": 61.1176,
+    "CAD_INR": 65.1915,
+    "SGD_INR": 71.7868
   },
   "analysis": {
     "gold": {
       "metal": "gold",
       "recommendation": "SELL",
       "confidence": {
-        "buy": 15,
-        "sell": 56,
-        "hold": 29
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
       },
-      "summary": "Gold is showing negative signals. Positive daily movement of 0.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-07T23:07:49.276386",
+      "summary": "Gold is showing negative signals. Slight decline of -0.0%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-08T02:28:38.340067",
       "source": "rule-based"
     },
     "silver": {
       "metal": "silver",
-      "recommendation": "SELL",
+      "recommendation": "HOLD",
       "confidence": {
-        "buy": 15,
-        "sell": 56,
-        "hold": 29
+        "buy": 25,
+        "sell": 25,
+        "hold": 50
       },
-      "summary": "Silver is showing negative signals. Positive daily movement of 0.3%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-07T23:07:49.330665",
+      "summary": "Silver is showing negative signals. Strong daily gain of 1.3%. Technical indicators show bearish trend. Recommendation: HOLD with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-08T02:28:38.396797",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 29
       },
       "summary": "Platinum is showing negative signals. Positive daily movement of 0.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-07T23:07:49.385093",
+      "timestamp": "2026-12-08T02:28:38.450891",
       "source": "rule-based"
     }
   },
@@ -90,14 +90,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -8.0% in 4 weeks",
+        "Weak momentum: -8.4% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 113354.58,
+      "support": 112796.98,
       "resistance": 134616.17,
-      "current_price": 113354.58,
-      "ma_short": 118619.16,
-      "ma_long": 125306.17,
+      "current_price": 112796.98,
+      "ma_short": 118479.76,
+      "ma_long": 125259.71,
       "trend_score": -3.5
     },
     "silver": {
@@ -107,14 +107,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -13.4% in 4 weeks",
+        "Weak momentum: -12.8% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 136103.67,
+      "support": 136988.51,
       "resistance": 203128.02,
-      "current_price": 136103.67,
-      "ma_short": 147909.12,
-      "ma_long": 172825.48,
+      "current_price": 136988.51,
+      "ma_short": 148130.33,
+      "ma_long": 172899.21,
       "trend_score": -3.5
     },
     "platinum": {
@@ -124,53 +124,206 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -11.3% in 4 weeks",
+        "Weak momentum: -11.7% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 4128.04,
+      "support": 4112.19,
       "resistance": 5662.91,
-      "current_price": 4129.13,
-      "ma_short": 4401.1,
-      "ma_long": 4923.75,
+      "current_price": 4112.19,
+      "ma_short": 4396.86,
+      "ma_long": 4922.34,
       "trend_score": -3.5
     }
   },
   "news": [
     {
-      "title": "US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse",
-      "description": "The Nasdaq and S&amp;P 500 faced setbacks as worries over artificial intelligence stunted growth in technology stocks. Tesla's share prices tanked after its merger talks with SpaceX fell apart due to valuation disagreements. Nvidia's struggles further pressured semiconductor stocks, reflecting a dam",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms",
+      "title": "Wall Street extends the trading day, faces test of overnight liquidity",
+      "description": "Wall Street's new venture into 23-hour trading days is set to reshape how investors engage with the market. This revolutionary move enables quicker reactions to breaking news, hinting at a global trend toward continuous trading. While initial results from Asia show high interest in US stocks during ",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-extends-the-trading-day-faces-test-of-overnight-liquidity/articleshow/136545707.cms",
       "source": "Economic Times Markets",
-      "date": "2026-12-07",
-      "image": "",
-      "category": "central_bank"
-    },
-    {
-      "title": "Propstack inks pact with Knight Frank India to provide data on office, warehousing assets",
-      "description": "Propstack has teamed up with Knight Frank India to provide enhanced transaction data on office and warehousing assets. This strategic partnership aims to empower Knight Frank's research and advisory capabilities, facilitating deeper insights into the market landscape. Raja Seetharaman of Propstack n",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/propstack-inks-pact-with-knight-frank-india-to-provide-data-on-office-warehousing-assets/articleshow/136529900.cms",
-      "source": "Economic Times Markets",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "image": "",
       "category": "geopolitics"
     },
     {
-      "title": "India bonds track Treasuries higher, RBI cash infusion bets rise",
-      "description": "The Indian bond market sees a rise in value fueled by decreasing Treasury yields and heightened investor interest. Amid ongoing inflation worries, the Reserve Bank of India adjusted its key policy rate and hinted at future liquidity measures. Opinions are split on the central bank's interest rate pa",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms",
+      "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+      "description": "The Australian dollar is on a downward trajectory as traders await crucial announcements from the Reserve Bank of Australia and the Federal Reserve. A new survey highlights that Australian business conditions are now at their lowest since the pandemic, affecting market sentiment considerably. Specul",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms/articleshow/136545694.cms",
       "source": "Economic Times Markets",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
+      "image": "",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Gold holds steady as investors await Fed decision",
+      "description": "Gold prices experienced a slight stabilization in early Asian trading following a recent surge. Investors are keenly anticipating the Federal Reserve's interest rate decision scheduled for Wednesday. Spot gold remained close to its previous high, while US gold futures also showed minor gains. Recent",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-investors-await-fed-decision/articleshow/136545638.cms",
+      "source": "Economic Times Markets",
+      "date": "2026-12-08",
       "image": "",
       "category": "central_bank"
     },
     {
-      "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-      "description": "The rupee gained 31 paise, reaching 92.72 against the dollar, driven by substantial foreign portfolio investments in local equities during December. The Sensex surged over 681 points, with NSE Nifty also experiencing significant growth. However, rising crude oil prices and a robust dollar limited fu",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms",
+      "title": "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
+      "description": "Asian stocks fell for a third consecutive day as Nvidia's issues raised concerns about the artificial intelligence sector. Wall Street benchmarks also retreated, with Nvidia declining and Tesla dropping significantly after merger talks ended. Economic uncertainty remains high, especially with upcomi",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms",
       "source": "Economic Times Markets",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "image": "",
+      "category": "central_bank"
+    },
+    {
+      "title": "Economic Digest: A Snapshot of Nepal\u2019s Business News",
+      "description": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal\u2019s current economic landscape reflects an ambitious push for infrastructure development alongside \u2026",
+      "url": "https://english.khabarhub.com/2026/07/578243/",
+      "source": "Khabarhub.com",
+      "date": "2026-12-07",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/Economic-Digest.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Canadian company suspends operations at Pakistan mine after militant attack",
+      "description": "Barrick Mining Corporation has suspended all operations at the Reko Diq project in Pakistan's Balochistan province. This decision follows a militant attack that resulted in the deaths of nine individuals, including foreigners. The attack involved a car bomb a\u2026",
+      "url": "https://timesofindia.indiatimes.com/world/pakistan/canadian-company-suspends-operations-at-pakistan-mine-after-militant-attack/articleshow/136512021.cms",
+      "source": "The Times of India",
+      "date": "2026-12-07",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136512047/136512047.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Asia shares edge down, with wary eye on Nvidia",
+      "description": "SYDNEY, Dec 7 : Asian share markets edged lower on Monday as investors kept a wary eye on Nvidia and its essential role in the circular financing of AI, while five central banks meet this week with at least three expected to hike interest rates.The chip compa\u2026",
+      "url": "https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511",
+      "source": "CNA",
+      "date": "2026-12-07",
+      "image": "https://dam.mediacorp.sg/image/upload/s--2S_TLFwm--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-07T011220Z_1_LYNXMPEMB602N_RTROPTP_3_GLOBAL-MARKETS.JPG?itok=NM1kWZmk",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Gold retreats from over two-week high; Fed decision in focus",
+      "description": "Gold prices dipped by 0.8% to $3,759.57 per ounce after recently reaching a two-week peak, reflecting cautious investor sentiment. With the upcoming US Federal Open Market Committee meeting looming, analysts anticipate a 95% likelihood of a 25-basis-point rat\u2026",
+      "url": "https://m.economictimes.com/markets/commodities/news/gold-retreats-from-over-two-week-high-fed-decision-in-focus/articleshow/136512629.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-07",
+      "image": "https://img.etimg.com/thumb/msid-136512661,resizemode-4,width-1200,height-900,imgsize-164864,overlay-etmarkets/articleshow.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Oil Price Today (December 7): Brent crude rises to $93 after 2-day fall amid rising Iran attacks. Where are prices headed?",
+      "description": "Crude oil price : Oil prices increased on Monday after a three-session decline, with Brent crude rising over 1%. The rise followed an unexpected report of job losses in the US for November. Supply conditions in the Middle East showed improvements, supporting \u2026",
+      "url": "https://m.economictimes.com/markets/commodities/news/oil-price-today-december-7-brent-crude-rises-to-93-after-2-day-fall-amid-rising-iran-attacks-where-are-prices-headed/articleshow/136512672.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-07",
+      "image": "https://img.etimg.com/thumb/msid-136512691,resizemode-4,width-1200,height-900,imgsize-89124,overlay-etmarkets/articleshow.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Brent, WTI crude rise slightly as traders weigh supply recovery against Middle East risks",
+      "description": "Oil prices saw a slight upward trend despite ongoing concerns regarding the US economy and the gradual improvement in oil supplies. Brent crude prices climbed to $91.96, while WTI crude reached $83.42 amid rising job losses in the US. The International Energy\u2026",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/brent-wti-crude-rise-slightly-as-traders-weigh-supply-recovery-against-middle-east-risks/articleshow/136512583.cms",
+      "source": "The Times of India",
+      "date": "2026-12-07",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136512643/136512643.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Audi 2026 MLS Cup Playoffs: Conference Final matchups, schedule",
+      "description": "By MLSsoccer staffThe Conference Finals in the Audi 2026 MLS Cup Playoffs are locked in.Both single-elimination matches are set for Saturday, Dec. 12, and the higher seed will host each match.The winn...",
+      "url": "https://www.mlssoccer.com/news/audi-2026-mls-cup-playoffs-conference-final-matchups-schedule",
+      "source": "MLSsoccer.com",
+      "date": "2026-12-07",
+      "image": "https://s.yimg.com/lo/mysterio/api/9ecfd3bd70a20705f4f14029f016c4049d6958b89ba90a535b0c1c96ba7eff7b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmajor_league_soccer_188%2F5114155cb074676c46e4e902703ef2d9.png_up.jpg",
+      "category": "market"
+    },
+    {
+      "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say - Reuters",
+      "description": "<ol><li>EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say\u00a0\u00a0Reuters\r\n</li><li>Prime Minister Carney to welcome Prime Minister of India Narendra Modi to Canada\u00a0\u00a0Prime Minister of Canada\r\n</li><li>PM Carney won\u2019t say if he will attend Indian P\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDlcZDXPv-YfHJ4GyC7SqYGtp1tIcUOvZq8KsrkHL1HoS9Anm7ZXjA8Xl3sdY9U6wl4MiwWML1m5Yk-bxNtuvBZuK4qxvg-",
+      "source": "Google News",
+      "date": "2026-12-07",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "Oyo announces IPO price band for Rs 3,350 crore offer. Check dates, other important details",
+      "description": "The IPO will be entirely a fresh issue of shares amounting to Rs 3,350 crore, without any offer-for-sale component. At the floor price of Rs 12, the issue will comprise up to 279.17 crore equity shares, while at the upper price of Rs 13, the number of shares \u2026",
+      "url": "https://m.economictimes.com/markets/ipos/fpos/oyo-announces-ipo-price-band-for-rs-3350-crore-offer-check-dates-other-important-details/articleshow/136512599.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-07",
+      "image": "https://img.etimg.com/thumb/msid-136512615,resizemode-4,width-1200,height-900,imgsize-145506,overlay-etmarkets/articleshow.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "\u4ec1\u5bf6\u64ec\u53d6\u5f97\u5b8f\u844999.97%\u80a1\u6b0a\u3000\u5206\u5169\u968e\u6bb5\u8655\u5206\u83ef\u5143\u80a1\u6b0a",
+      "description": "\uff08\u4e2d\u592e\u793e\u8a18\u8005\u5433\u5bb6\u8c6a\u53f0\u53177\u65e5\u96fb\uff09\u4ee3\u5de5\u5ee0\u4ec1\u5bf6\u4eca\u5929\u53ec\u958b\u91cd\u5927\u8a0a\u606f\u8a18\u8005\u6703\u5ba3\u5e03\uff0c\u8463\u4e8b\u6703\u6c7a\u8b70\u8abf\u6574\u6295\u8cc7\u67b6\u69cb\uff0c\u5c07\u5411\u95dc\u4fc2\u4eba\u83ef\u5143\u79d1\u6280\u63a7\u80a1\u6536\u8cfc\u5b8f\u8449\u65b0\u6280\u7d0499.97%\u80a1\u6b0a\uff0c\u540c\u6642\u7531\u5168\u8cc7\u5b50\u516c\u53f8Flight Global Holding Inc.\u5206\u5169\u968e\u6bb5\u8655\u5206\u83ef\u5143\u80a1\u6b0a\uff0c\u9810\u671f\u53ef\u964d\u4f4e\u6295\u8cc7\u98a8\u96aa\u4e26\u63d0\u5347\u8cc7\u91d1\u904b\u7528\u5f48\u6027\u3002",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_85ab9922-9423-4fa3-a946-24278eb2e40e",
+      "source": "Yahoo Entertainment",
+      "date": "2026-12-07",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "Round-the-clock trading looms, bringing headaches and opportunities",
+      "description": "Round-the-clock trading for stocks will begin soon, enabling quicker investor reactions to news outside market hours. While some exchanges support this shift, many financial institutions remain skeptical about its practicality. Analysts predict various challe\u2026",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/round-the-clock-trading-looms-bringing-headaches-and-opportunities/articleshow/136512349.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-07",
+      "image": "https://img.etimg.com/thumb/msid-136512471,resizemode-4,width-1200,height-900,imgsize-270066,overlay-etmarkets/articleshow.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Asian equities are priced for disaster: Manishi Raychaudhuri",
+      "description": "Amid the backdrop of rising global interest rates and enduring inflation, Asia's equity markets have experienced heavy selloffs. The heavy reliance on AI investments brings scrutiny to technology valuations, while regulatory challenges around chip exports fur\u2026",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/asian-equities-are-priced-for-disaster-manishi-raychaudhuri/articleshow/136512396.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-07",
+      "image": "https://img.etimg.com/thumb/msid-136512445,resizemode-4,width-1200,height-900,imgsize-189338,overlay-etmarkets/articleshow.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Dollar stands tall as traders turn to the Fed",
+      "description": "The dollar continues to exhibit robust strength, fueled by rising expectations surrounding upcoming Federal Reserve interest rate hikes. Simultaneously, central banks globally are gearing up for critical meetings this week, potentially influencing their own r\u2026",
+      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-stands-tall-as-traders-turn-to-the-fed/articleshow/136512361.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-07",
+      "image": "https://img.etimg.com/thumb/msid-136512391,resizemode-4,width-1200,height-900,imgsize-258988,overlay-etmarkets/articleshow.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "In the battle for attention, the Greens \u2014 and likely now One Nation \u2014 will struggle to hold the press gallery\u2019s focus",
+      "description": "Europe's radical right stays in the headlines because proportional voting gives it leverage. Here, minor parties without a clear route to power quickly fade from view.\nThe post In the battle for attention, the Greens \u2014 and likely now One Nation \u2014 will struggl\u2026",
+      "url": "https://www.crikey.com.au/2026/12/07/the-greens-one-nation-press-gallery-media-focus/",
+      "source": "Crikey",
+      "date": "2026-12-07",
+      "image": "https://assets.crikey.com.au/wp-content/uploads/sites/3/2026/12/sandson.jpg?quality=70&w=840",
       "category": "currency"
+    },
+    {
+      "title": "Gift Nifty indicates a flat opening on Monday",
+      "description": "Emkay sets December 2027 Nifty target at 29,500; FPI inflows moderate in early December after record November buying",
+      "url": "https://www.thehindubusinessline.com/markets/gift-nifty-indicates-a-flat-opening-on-monday/article71785636.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-07",
+      "image": "https://bl-i.thgim.com/public/todays-paper/tp-news/mgjogy/article71784970.ece/alternates/LANDSCAPE_1200/Gen-Z-focused-iGQJGT6IFQ.4.jpg.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Chitwan dairy farmers launch protest demanding milk price hike",
+      "description": "Kathmandu, December 7: The Chitwan District Dairy Producers\u2019 Cooperative Association has launched a protest campaign, demanding an increase in milk prices. Association President Kishor Bagale said the farmers had been compelled to launch the protest after rep\u2026",
+      "url": "https://peoplesreview.com.np/2026/12/07/chitwan-dairy-farmers-launch-protest-demanding-milk-price-hike/",
+      "source": "Peoplesreview.com.np",
+      "date": "2026-12-07",
+      "image": "https://peoplesreview.com.np/wp-content/uploads/2026/12/image-30.png",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Abia PDP candidate promises hydro-power plant, welfare reforms",
+      "description": "Abia PDP governorship candidate Kelechi Anosike promises a hydro-power plant, Umuahia-Ikot Ekpene Road reconstruction and welfare reforms if elected in 202\n\nRead More: https://punchng.com/abia-pdp-candidate-promises-hydro-power-plant-welfare-reforms/",
+      "url": "https://punchng.com/abia-pdp-candidate-promises-hydro-power-plant-welfare-reforms/",
+      "source": "The Punch",
+      "date": "2026-12-07",
+      "image": "https://punchng.com/wp-content/uploads/2026/06/PDP-LOGO_1782487562.webp",
+      "category": "market"
     },
     {
       "title": "Gold and silver prices could rally despite a Fed hike if markets see the end in sight \u2013 Heraeus - Kitco",
@@ -198,6 +351,24 @@
       "date": "2026-12-07",
       "image": "",
       "category": "metals"
+    },
+    {
+      "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report - Kitco",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQckhnWkNrdVVCSmpBN2ZKMWYzY0F4LWZfeEg0TEN1ZGo3Mjh5OWxueUp2cHJnYzhyNE5Hbi16S0ppZ2hSY2ZBRUpNZklNT1kxbEIzU25VeHkwT090YWlRMDU3QzB5eEpiVG1JWUFqYVZrdVBUQ3drSGU3R25zQmREdGxHS0xYRXUyNGphTEQ2bWFwc3RYSkowR04tandPMkJGQWpPeXItb1MyWXY3UzlnU3IySUM?oc=5\" ",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckhnWkNrdVVCSmpBN2ZKMWYzY0F4LWZfeEg0TEN1ZGo3Mjh5OWxueUp2cHJnYzhyNE5Hbi16S0ppZ2hSY2ZBRUpNZklNT1kxbEIzU25VeHkwT090YWlRMDU3QzB5eEpiVG1JWUFqYVZrdVBUQ3drSGU3R25zQmREdGxHS0xYRXUyNGphTEQ2bWFwc3RYSkowR04tandPMkJGQWpPeXItb1MyWXY3UzlnU3IySUM?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2026-12-07",
+      "image": "",
+      "category": "metals"
+    },
+    {
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "description": "We can choose not to do this.",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "source": "Maddo.xxx",
+      "date": "2026-12-06",
+      "image": "https://maddo.xxx/assets/portrait-800.jpg",
+      "category": "market"
     },
     {
       "title": "Santana Minerals shares rally 57% after Bendigo-Ophir gold mine gets draft approval as opposition group considers response",
@@ -234,177 +405,6 @@
       "date": "2026-12-06",
       "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
       "category": "market"
-    },
-    {
-      "title": "Pakistani government 'profoundly sad' after Australian man killed in terror attack",
-      "description": "Army veteran Shane Hudson was killed by militants in a terror attack over the weekend, with the Pakistani prime minister's office vowing a full investigation into the incident.",
-      "url": "https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832",
-      "source": "ABC News (AU)",
-      "date": "2026-12-06",
-      "image": "https://live-production.wcms.abc-cdn.net.au/c777efc56645bcc9e26eb7e43c3e642b?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-      "category": "market"
-    },
-    {
-      "title": "Revanth invites global investors to Telangana, targets $3 trillion economy by 2047",
-      "description": "Revanth Reddy invites global investors to Invest Telangana Global Summit at Bharat Future City, aiming for a $3 trillion economy by 2047 with jobs and innovation.",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/revanth-invites-global-investors-to-telangana-targets-3-trillion-economy-by-2047/articleshow/136508307.cms",
-      "source": "The Times of India",
-      "date": "2026-12-06",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Telangana guns for \u20b96.3 lakh crore investments with 13 new policies in 2027-31",
-      "description": "Telangana to roll out 13 sectoral policies for 2027-31 at Invest Telangana Summit, targeting \u20b96.3 lakh crore investment and 11.4 lakh jobs with incentives.",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-guns-for-6-3-lakh-crore-investments-with-13-new-policies-in-2027-31/articleshow/136508306.cms",
-      "source": "The Times of India",
-      "date": "2026-12-06",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Invest Telangana Global Summit to Kick Off today",
-      "description": "Invest Telangana Global Summit 2026 begins Dec 7 in Hyderabad; CM Revanth Reddy to unveil 13 policies and launch 51 industrial parks, with 3,000+ delegates.",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/invest-telangana-global-summit-to-kick-off-today/articleshow/136508305.cms",
-      "source": "The Times of India",
-      "date": "2026-12-06",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136508304/136508304.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Lloyds Foundation director makes global WIM100 list",
-      "description": "Lloyds Infinite Foundation director Kirthy Reddy named to 2026 WIM100 list, honored in London for training tribal women for mining jobs in Gadchiroli.",
-      "url": "https://timesofindia.indiatimes.com/city/vijayawada/lloyds-foundation-director-makes-global-wim100-list/articleshow/136507894.cms",
-      "source": "The Times of India",
-      "date": "2026-12-06",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136507893/136507893.jpg",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Gold Price In Pakistan Surges By Rs14,500 Per Tola",
-      "description": "Gold prices in Pakistan surge by Rs14,500 to Rs401,936 per tola, while silver reaches Rs5,108 amid a strong global market rally.",
-      "url": "https://newsguru.pk/business/gold-price-in-pakistan-surges-by-rs14500-per-tola/",
-      "source": "Newsguru.pk",
-      "date": "2026-12-06",
-      "image": "https://newsguru.pk/wp-content/uploads/2026/12/Gold-21.png",
-      "category": "metals"
-    },
-    {
-      "title": "4 Reasons Precious Metals May Have Found Their Floor",
-      "description": "By Erik Norland\nAfter staging a spectacular rally in 2025 and early 2026, precious metals prices have fallen sharply. Between late January and early December, gold prices fell by 33% while silver fell 62% and platinum down 55%. The reason for their decline: d\u2026",
-      "url": "https://biztoc.com/x/eda4066c4411a61e",
-      "source": "Biztoc.com",
-      "date": "2026-12-06",
-      "image": "https://cdn.biztoc.com/eda4066c4411a61e_s.webp",
-      "category": "platinum"
-    },
-    {
-      "title": "US rate hike fear hits gold, silver prices",
-      "description": "Mirroring global market trend, precious metal prices settled lower in the domestic markets too with the fall accentuated by the strengthening of the Rupee versus the US Dollar",
-      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/us-rate-hike-fear-hits-gold-silver-prices/article71783399.ece",
-      "source": "BusinessLine",
-      "date": "2026-12-06",
-      "image": "https://bl-i.thgim.com/public/todays-paper/tp-others/m307vw/article71782096.ece/alternates/LANDSCAPE_1200/Bullion-Cues_-RGMTGT2GLL.5.jpg.jpg",
-      "category": "central_bank"
-    },
-    {
-      "title": "Coronation Group celebrates historic Dangote Refinery listing",
-      "description": "Coronation Group celebrates the Dangote Refinery listing on the NGX Main Board after an IPO that drew N5.85tn in subscriptions and a N65.87tn market value.\n\nRead More: https://punchng.com/coronation-group-celebrates-historic-dangote-refinery-listing/",
-      "url": "https://punchng.com/coronation-group-celebrates-historic-dangote-refinery-listing/",
-      "source": "The Punch",
-      "date": "2026-12-06",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2025/05/11025450/Coronation-Group-2-900x630.jpeg",
-      "category": "market"
-    },
-    {
-      "title": "Zelenskyy In UK To Bolster Support After Calling Out Trump On Putin",
-      "description": "Ukrainian President Volodymyr Zelenskyy has arrived in Britain to meet with \u2060Prime Minister Andy \u200cBurnham and to participate in a summit on Crimea, the Ukrainian peninsula that was illegally annexed by the Kremlin and which Kyiv has nearly cut off from Russia\u2026",
-      "url": "https://www.rferl.org/a/zelenskyy-crimea-summit-burnham-britain-trump-putin-boss/33914407.html",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "date": "2026-12-06",
-      "image": "https://gdb.rferl.org/5ddf86ac-e871-40ad-b6a0-2e926310c2ad_cx0_cy5_cw0_w1200_r1.jpg",
-      "category": "market"
-    },
-    {
-      "title": "ROBERT HARDMAN: Sadiq Khan's \u00a3430million Musuem of Grievances",
-      "description": "I leave with one word going round in my head: really? Is this really how we want to project our capital to the rest of the country, the rest of the world and future generations.",
-      "url": "https://www.dailymail.com/news/article-16349489/ROBERT-HARDMAN-Sadiq-Khans-430million-Musuem-Grievances.html",
-      "source": "Dailymail.com",
-      "date": "2026-12-06",
-      "image": "https://i.dailymail.com/1s/2026/12/06/21/112935777-0-image-m-181_1796591531901.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Are Fortescue shares cheap after falling over 30% this year?",
-      "description": "I think investors should look closely at the mining giant's earnings and dividend outlook before buying the dip.\nThe post Are Fortescue shares cheap after falling over 30% this year? appeared first on The Motley Fool Australia.",
-      "url": "https://www.fool.com.au/2026/12/07/are-fortescue-shares-cheap-after-falling-over-30-this-year/",
-      "source": "Motley Fool Australia",
-      "date": "2026-12-06",
-      "image": "https://www.fool.com.au/wp-content/uploads/2026/08/pondering-retiree-16.9-1200x900.jpg",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Inside Florida's most exclusive billionaire enclave: LeBron James as your neighbor, the most Rolls-Royces in the world and a beachfront to rival St Tropez... but sinister whispers echo around its gilded corridors",
-      "description": "The Daily Mail, granted exclusive entry into a ritzy billionaire enclave, found a world where the valets only park Rolls-Royces and Bentleys and even A-list actors are required to pay the going rate.",
-      "url": "https://www.dailymail.com/real-estate/article-16339915/Florida-billionaire-enclave-LeBron-James-neighbor-Acqualina.html",
-      "source": "Dailymail.com",
-      "date": "2026-12-06",
-      "image": "https://i.dailymail.com/1s/2026/12/04/21/112862437-0-image-m-9_1796420221880.jpg",
-      "category": "market"
-    },
-    {
-      "title": "3 British Penny Stocks With Up To 29% Earnings Growth",
-      "description": "Round the clock trading is coming to the London Stock Exchange in early 2027, which means UK investors will be able to react to global moves almost as they happen. That greater access can put small, financially healthier penny stocks back on the radar before \u2026",
-      "url": "https://biztoc.com/x/7886f761b865e7df",
-      "source": "Biztoc.com",
-      "date": "2026-12-06",
-      "image": "https://cdn.biztoc.com/7886f761b865e7df_s.webp",
-      "category": "market"
-    },
-    {
-      "title": "AI Giants Pledge Faster Shift to New Encryption Standards",
-      "description": "OpenAI and Anthropic say they will \u201caggressively\u201d speed up their systems\u2019 move to post-quantum cryptography standards. The rival artificial intelligence companies issued a joint statement Saturday (Dec. 5) saying this shift will happen by the end of the first\u2026",
-      "url": "https://www.pymnts.com/cybersecurity/2026/ai-giants-pledge-faster-shift-to-new-encryption-standards/",
-      "source": "pymnts.com",
-      "date": "2026-12-06",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Encryption-OpenAI-Antrhopic-1.jpeg",
-      "category": "market"
-    },
-    {
-      "title": "Historic garden may be home to world's oldest cultivated macadamia tree",
-      "description": "In an incredible colonial garden, south-west of Sydney, a survivor of Brisbane's \"lost\" wild trees could be the world's oldest cultivated macadamia.",
-      "url": "https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590",
-      "source": "ABC News (AU)",
-      "date": "2026-12-06",
-      "image": "https://live-production.wcms.abc-cdn.net.au/c7234746019ce82931c36aee67966009?impolicy=wcms_crop_resize&cropH=2797&cropW=4972&xPos=6&yPos=458&width=862&height=485",
-      "category": "market"
-    },
-    {
-      "title": "Wall Street is worried the Fed is about to wreck the economy because it\u2019s relying on old data \u2014 \u2018the facts have shifted significantly\u2019",
-      "description": "Raising rates based on backward-looking data will \"slow the very investment that keeps inflation down.\"",
-      "url": "https://fortune.com/2026/12/06/fed-rate-hike-economy-recession-inflation-ai-capex-boom-fomc-meeting/",
-      "source": "Fortune",
-      "date": "2026-12-06",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300053141-e1796597315147.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Who amplified One Nation in Victoria? News24, mostly \u2014 and a vegan \u2018King of All Cookers\u2019",
-      "description": "News24 carried four times as many One Nation stories as any other outlet before the Victorian election. This didn't necessarily translate to the party's policies becoming popular, however.\nThe post Who amplified One Nation in Victoria? News24, mostly \u2014 and a \u2026",
-      "url": "https://www.crikey.com.au/2026/12/07/one-nation-victoria-election-news-24-media-coverage/",
-      "source": "Crikey",
-      "date": "2026-12-06",
-      "image": "https://assets.crikey.com.au/wp-content/uploads/sites/3/2026/12/news24-vic-election_1680x945.jpg?quality=70&w=840",
-      "category": "market"
-    },
-    {
-      "title": "Stephen Miller's master plan for advancing Trump's agenda is revealed as he taps into little-known laws to fight back against Democrats",
-      "description": "President Trump's new White House Chief of Staff, Stephen Miller, is tapping into little-known federal laws to strengthen the commander-in-chief's power after the GOP's midterm losses.",
-      "url": "https://www.dailymail.com/news/article-16348889/Stephen-Miller-master-plan-Trump-agenda-power-Democrat-wins.html",
-      "source": "Dailymail.com",
-      "date": "2026-12-06",
-      "image": "https://i.dailymail.com/1s/2026/12/06/21/112936163-0-image-m-9_1796593821460.jpg",
-      "category": "central_bank"
     }
   ],
   "history": [
@@ -559,17 +559,17 @@
       "platinum_usd_oz": 1379.15
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "week": "2026-W50",
-      "gold_10g": 113354.58,
-      "silver_kg": 136103.67,
-      "platinum_g": 4129.13,
-      "gold_usd_oz": 3784.7,
-      "silver_usd_oz": 45.44,
-      "platinum_usd_oz": 1378.64
+      "gold_10g": 112796.98,
+      "silver_kg": 136988.51,
+      "platinum_g": 4112.19,
+      "gold_usd_oz": 3780.05,
+      "silver_usd_oz": 45.91,
+      "platinum_usd_oz": 1378.08
     }
   ],
-  "timestamp": "2026-12-08T04:37:49.391493+05:30",
+  "timestamp": "2026-12-08T07:58:38.463309+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
