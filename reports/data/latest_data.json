@@ -1,24 +1,24 @@
 {
   "prices": {
     "gold": {
-      "price_per_gram_inr": 11249.01,
-      "price_usd_oz": 3769.76,
-      "change_percent": -0.3,
-      "change_value_usd": -11.43,
-      "price_per_10g_inr": 112490.07
+      "price_per_gram_inr": 11214.84,
+      "price_usd_oz": 3758.31,
+      "change_percent": -0.61,
+      "change_value_usd": -22.88,
+      "price_per_10g_inr": 112148.4
     },
     "silver": {
-      "price_per_gram_inr": 134.91,
-      "price_usd_oz": 45.21,
-      "change_percent": -0.22,
-      "change_value_usd": -0.1,
-      "price_per_kg_inr": 134914.62
+      "price_per_gram_inr": 134.55,
+      "price_usd_oz": 45.09,
+      "change_percent": -0.49,
+      "change_value_usd": -0.22,
+      "price_per_kg_inr": 134550.57
     },
     "platinum": {
-      "price_per_gram_inr": 4020.39,
-      "price_usd_oz": 1347.31,
-      "change_percent": -2.15,
-      "change_value_usd": -29.6
+      "price_per_gram_inr": 4023.15,
+      "price_usd_oz": 1348.23,
+      "change_percent": -2.08,
+      "change_value_usd": -28.68
     },
     "currencies": {
       "USD_INR": 92.8132,
@@ -30,8 +30,8 @@
       "CAD_INR": 65.1915,
       "SGD_INR": 71.7868
     },
-    "gold_silver_ratio": 83.38,
-    "timestamp": "2026-12-08T18:54:06.421493",
+    "gold_silver_ratio": 83.35,
+    "timestamp": "2026-12-08T21:29:52.780547",
     "source": "GoldAPI"
   },
   "currencies": {
@@ -53,8 +53,8 @@
         "sell": 65,
         "hold": 25
       },
-      "summary": "Gold is showing negative signals. Slight decline of -0.3%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-08T18:54:12.156868",
+      "summary": "Gold is showing negative signals. Slight decline of -0.6%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-08T21:29:57.598841",
       "source": "rule-based"
     },
     "silver": {
@@ -65,8 +65,8 @@
         "sell": 65,
         "hold": 25
       },
-      "summary": "Silver is showing negative signals. Slight decline of -0.2%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-08T18:54:12.227101",
+      "summary": "Silver is showing negative signals. Slight decline of -0.5%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-08T21:29:57.647289",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-08T18:54:12.305683",
+      "timestamp": "2026-12-08T21:29:57.707478",
       "source": "rule-based"
     }
   },
@@ -90,14 +90,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -8.7% in 4 weeks",
+        "Weak momentum: -9.0% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 112490.07,
+      "support": 112148.4,
       "resistance": 134616.17,
-      "current_price": 112490.07,
-      "ma_short": 118403.03,
-      "ma_long": 125234.13,
+      "current_price": 112148.4,
+      "ma_short": 118317.61,
+      "ma_long": 125205.66,
       "trend_score": -3.5
     },
     "silver": {
@@ -107,14 +107,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -14.2% in 4 weeks",
+        "Weak momentum: -14.4% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 134914.62,
+      "support": 134550.57,
       "resistance": 203128.02,
-      "current_price": 134914.62,
-      "ma_short": 147611.86,
-      "ma_long": 172726.39,
+      "current_price": 134550.57,
+      "ma_short": 147520.84,
+      "ma_long": 172696.05,
       "trend_score": -3.5
     },
     "platinum": {
@@ -124,14 +124,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -13.7% in 4 weeks",
+        "Weak momentum: -13.6% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
-      "support": 4020.39,
+      "support": 4023.15,
       "resistance": 5662.91,
-      "current_price": 4020.39,
-      "ma_short": 4373.91,
-      "ma_long": 4914.69,
+      "current_price": 4023.15,
+      "ma_short": 4374.61,
+      "ma_long": 4914.92,
       "trend_score": -3.5
     }
   },
@@ -182,6 +182,60 @@
       "category": "metals"
     },
     {
+      "title": "State legislature approves 132nd constitutional amendment",
+      "description": "Bihar legislature ratifies 132nd Constitutional Amendment on women\u2019s reservation and delimitation; seats may rise to 365 in Assembly and 60 in Lok Sabha.",
+      "url": "https://timesofindia.indiatimes.com/city/patna/state-legislature-approves-132nd-constitutional-amendment/articleshow/136537871.cms",
+      "source": "The Times of India",
+      "date": "2026-12-07",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136537868/136537868.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Maha govt allocates Rs 25,000cr for drought relief, tables supplementary demands of Rs 91,118cr",
+      "description": "Maharashtra tables Rs 91,118cr supplementary demands, including Rs 25,000cr for drought relief; Rs 18,500cr paid to 21 lakh farmers; Nashik Kumbh gets Rs 10,000cr.",
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/maha-govt-allocates-rs-25000cr-for-drought-relief-tables-supplementary-demands-of-rs-91118cr/articleshow/136541205.cms",
+      "source": "The Times of India",
+      "date": "2026-12-07",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136541202/136541202.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Taxmen must earn trust, not just revenue: Om Birla",
+      "description": "Om Birla urges IRS trainees to build taxpayer trust with fair, transparent, tech-enabled tax administration; be tough on evaders, allow error corrections.",
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/taxmen-must-earn-trust-not-just-revenue-om-birla/articleshow/136541183.cms",
+      "source": "The Times of India",
+      "date": "2026-12-07",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136541182/136541182.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Bengal makes industry use of agricultural land easier, retains safeguards for 12 categories of land, including water bodies, wetlands and forests",
+      "description": "West Bengal passes 2026 land reforms bill easing agricultural land conversion via post-intimation; DM approval stays for protected lands like wetlands, forests, barga.",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/bengal-makes-industry-use-of-agricultural-land-easier-retains-safeguards-for-12-categories-of-land-including-water-bodies-wetlands-and-forests/articleshow/136541175.cms",
+      "source": "The Times of India",
+      "date": "2026-12-07",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136541174/136541174.jpg",
+      "category": "market"
+    },
+    {
+      "title": "T aims to rival global economic hubs, to host Davos-style summit in June 2027",
+      "description": "Telangana CM Revanth Reddy announces Global Economic Forum in Hyderabad on June 7\u20139, 2027; targets $1T economy by 2034 and $3T by 2047.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/t-aims-to-rival-global-economic-hubs-to-host-davos-style-summit-in-june-2027/articleshow/136540814.cms",
+      "source": "The Times of India",
+      "date": "2026-12-07",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540813/136540813.jpg",
+      "category": "market"
+    },
+    {
+      "title": "On national security, it\u2019s Team India above party lines: Rajnath",
+      "description": "Rajnath Singh urges unity on national security, says \u201cTeam India\u201d above politics, touts Hyderabad/Telangana as defence-aerospace hub, invites global partnerships.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/on-national-security-its-team-india-above-party-lines-rajnath/articleshow/136540772.cms",
+      "source": "The Times of India",
+      "date": "2026-12-07",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540771/136540771.jpg",
+      "category": "market"
+    },
+    {
       "title": "Investing in Telangana is investing in India\u2019s future: Kishan Reddy",
       "description": "Centre backs Telangana with Rs 80,000 crore rail projects, high-speed corridors and new airports, Kishan Reddy says at Invest Telangana Global Summit 2026.",
       "url": "https://timesofindia.indiatimes.com/city/hyderabad/investing-in-telangana-is-investing-in-indias-future-kishan-reddy/articleshow/136540367.cms",
@@ -200,58 +254,13 @@
       "category": "market"
     },
     {
-      "title": "Punjab economy running on borrowed money, AAP model unsustainable: Chidambaram",
-      "description": "P Chidambaram says AAP is running Punjab on debt: Rs 4.17 lakh cr, 45.2% of GSDP; high deficits, low investment and power cuts raise concerns.",
-      "url": "https://timesofindia.indiatimes.com/city/chandigarh/punjab-economy-running-on-borrowed-money-aap-model-unsustainable-chidambaram/articleshow/136540352.cms",
-      "source": "The Times of India",
+      "title": "Precious Metals Face a 2027 Crossroads | Presented by CME Group",
+      "description": "After opening 2026 at record highs, precious metals have surrendered much of their gains as rising US interest rates and a stronger dollar weigh on prices. But central bank gold buying, fiscal concerns and resilient industrial demand could provide support. Ca\u2026",
+      "url": "https://biztoc.com/x/b2f6a8d16ad7fbf3",
+      "source": "Biztoc.com",
       "date": "2026-12-07",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540351/136540351.jpg",
-      "category": "market"
-    },
-    {
-      "title": "T on course to become global economic powerhouse: Bhatti",
-      "description": "Telangana targets $1 trillion economy by 2034 and $3 trillion by 2047; Bhatti says state nears $200B GDP and drives investment, innovation and industry growth.",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/t-on-course-to-become-global-economic-powerhouse-bhatti/articleshow/136540348.cms",
-      "source": "The Times of India",
-      "date": "2026-12-07",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540346/136540346.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Singareni bags 2nd coal block with 219 million tonnes of reserves",
-      "description": "Singareni Collieries wins Sravanapalli opencast coal block in Telangana with 219 MT reserves, 4 MT annual capacity, 21-year life and 1,200 jobs.",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/singareni-bags-2nd-coal-block-with-219-million-tonnes-of-reserves/articleshow/136539987.cms",
-      "source": "The Times of India",
-      "date": "2026-12-07",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136539987/136539987.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Two Barmer traders duped of \u20b975L in investment fraud",
-      "description": "Barmer traders allege \u20b975 lakh investment fraud; Kotwali police register cheating and conspiracy case, probing accused and tracing money trail.",
-      "url": "https://timesofindia.indiatimes.com/city/jaipur/two-barmer-traders-duped-of-75l-in-investment-fraud/articleshow/136539672.cms",
-      "source": "The Times of India",
-      "date": "2026-12-07",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Prepare for pain if Trump's man pulls trigger on interest rates",
-      "description": "Those with mortgages will watch the Reserve Bank closely today but it's an upcoming decision by the US Federal Reserve that will affect whether Australians have a happy economic new year.",
-      "url": "https://www.abc.net.au/news/2026-12-08/verrender-column/107470308",
-      "source": "ABC News (AU)",
-      "date": "2026-12-07",
-      "image": "https://live-production.wcms.abc-cdn.net.au/37843213105d8a7f2d26f89e7a7c3e99?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=0&width=862&height=485",
+      "image": "https://cdn.biztoc.com/b2f6a8d16ad7fbf3_s.webp",
       "category": "central_bank"
-    },
-    {
-      "title": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor",
-      "description": "Uttar Pradesh sheds \u2018Bimaru\u2019 tag with better roads, defence manufacturing and startups, says investor Kanwal Rekhi; urges cutting red tape to attract entrepreneurs.",
-      "url": "https://timesofindia.indiatimes.com/city/kanpur/up-has-shed-bimaru-tag-but-must-do-more-to-attract-entrepreneurs-silicon-valley-investor/articleshow/136538664.cms",
-      "source": "The Times of India",
-      "date": "2026-12-07",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538663/136538663.jpg",
-      "category": "market"
     },
     {
       "title": "Customs mop-up may exceed FY27 target by Rs 10,000 crore",
@@ -317,94 +326,85 @@
       "category": "geopolitics"
     },
     {
-      "title": "Terrain sets sights on WA gold production after bumper year",
-      "description": "Terrain Minerals is gearing up for a major 2027 exploration and development push at its Smokebush gold-silver project after landing a maiden resource and backing from billionaire Ian Gandel.",
-      "url": "https://thewest.com.au/business/bulls-n-bears/terrain-sets-sights-on-wa-gold-production-after-bumper-year-c-23264973",
-      "source": "The West Australian",
-      "date": "2026-12-07",
-      "image": "https://images.thewest.com.au/publication/C-23264973/556d7005b97265da31a96fad9e15103614d9205d-16x9-x0y91w1440h810.jpg?imwidth=1200",
-      "category": "supply_demand"
-    },
-    {
-      "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations - Reuters",
-      "description": "<ol><li>More than 100 states sign declaration to uphold rules of war amid rising global violations\u00a0\u00a0Reuters\r\n</li><li>World facing \u2018full-scale assault\u2019 on humanitarian law warns UN chief\u00a0\u00a0Al Jazeera\r\n</li><li>Israel skips Jordan's conference on humanity in wa\u2026",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGRCZ0Njc3JnUWEtZWpocng0SllVSG1CaVdoS2NnUXpUSlJReUtkVUl1NEYwTjFZajMxYW01U0h3RVktajQxUEpkSnJkQ1RZMklZRmZ5UlFlUEg3dmp4YUFGWFNTQi1iS3JjSlFkNHl2Z0NTbFpCZEpQSUFOSUdfdE04THBtRENiQ0kyS3ZlLUl2MFdIcDRuQjNQZUg2U0xqMVR1cUl0bWRtRk5qczdUbzN0bEQyZ2FaRUpWVUJPNHVuUQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBfmCxNOidjxcirYgH3bNC2IDAjERezrSvMUbXN666KnQb6oCWWC1sHVQO1LRDvcHjZWtMrTUvlx-4ZNVm_RsF8C2CvP84x",
+      "title": "Porter pilots to open strike centre in Mississauga as talks stall, union says - Pax News",
+      "description": "<ol><li>Porter pilots to open strike centre in Mississauga as talks stall, union says\u00a0\u00a0Pax News\r\n</li><li>PAL Airlines, pilots reach tentative deal to avert potential strike\u00a0\u00a0CBC\r\n</li><li>PAL Airlines reaches tentative agreement with pilots, heading off poss\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMipwFBVV95cUxPS2pjMGF5OWFoMlJhMEhLV29aVWpzYUpEMm13T1R4R2luRzVycXU2RlN5VHA4SmhEUWtmWjFTLVMyTzRldlc2OFlJeDBLdHlvcnpnV29ka1JtRXJrczdXNzNiaWpoNWpGSlZNeVpYUk5LN3FBeEY5b3Y4NlcwMHloZm1LRXJIZi1xOFk5Wmo0TjdzbFRGQmYzX0tERHJNdFdpUkIwdHgyUQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDeLIxqLbz7cXnpHR7G-xb_F1Q981iFp7xSP9MGRUHsIAo2XyB6hZEmn38t28QALtL-zWfeFBow-u_6pgdK1mGJtYucGtpF",
       "source": "Google News",
       "date": "2026-12-07",
       "image": null,
-      "category": "geopolitics"
-    },
-    {
-      "title": "Healthcare stocks emerge as a hedge against AI volatility, but rising valuations pose a challenge",
-      "description": "Healthcare stocks are outperforming technology shares as investors shift money away from AI-linked trades and seek portfolio diversification. Strong earnings expectations, medical innovation and AI-driven drug discovery are adding to the sector's appeal. Howe\u2026",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/healthcare-stocks-emerge-as-a-hedge-against-ai-volatility-but-rising-valuations-pose-a-challenge/articleshow/136539801.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-07",
-      "image": "https://img.etimg.com/thumb/msid-136539877,resizemode-4,width-1200,height-900,imgsize-149084,overlay-etmarkets/articleshow.jpg",
       "category": "market"
     },
     {
-      "title": "Teacher suspended over Udhayanidhi b\u2019day bash at school",
-      "description": "Teacher at govt school near Thanjavur suspended after allowing DMK members to distribute welfare items during school hours for Udhayanidhi Stalin\u2019s birthday.",
-      "url": "https://timesofindia.indiatimes.com/city/trichy/teacher-suspended-over-udhayanidhi-bday-bash-at-school/articleshow/136540397.cms",
-      "source": "The Times of India",
+      "title": "The AI workplace revolution: Why identity, not skills, could define leadership in 2027",
+      "description": "As businesses prepare for 2027, a leading leadership expert argues that successful adaptation to artificial intelligence depends on more than technical training. The real challenge is helping employees develop a new sense of professional identity.\nThe post Th\u2026",
+      "url": "https://www.digitaljournal.com/article/the-ai-workplace-revolution-why-identity-not-skills-could-define-leadership-in-2027/",
+      "source": "Digital Journal",
       "date": "2026-12-07",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136540394/136540394.jpg",
+      "image": "https://www.digitaljournal.com/wp-content/uploads/2022/08/Untitleddesign29QB17.png",
       "category": "market"
     },
     {
-      "title": "Troy Aikman\u2019s ESPN Exit Threatens Cowboys\u2019 Grip on Top NFL TV Jobs",
-      "description": "From Don Meredith to Tony Romo, the Cowboys have dominated NFL TV.",
-      "url": "https://frontofficesports.com/article/troy-aikman-espn-exit-cowboys-grip-nfl-tv-jobs/",
-      "source": "Frontofficesports.com",
-      "date": "2026-12-07",
-      "image": "https://s.yimg.com/lo/mysterio/api/3554795740a98dc43cd8d846607c357246ab5763774c7ff5a14a373c8c89e71f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffront_office_sports_190%2F40b60adf4f36fb058757591842d3b50f.jpg_up.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Class 10 girl found dead in hostel for hearing impaired",
-      "description": "Class 10 girl found dead at hearing-impaired girls\u2019 hostel in Chhattisgarh\u2019s Dhamtari; police probe suspected suicide and review hostel supervision.",
-      "url": "https://timesofindia.indiatimes.com/city/raipur/class-10-girl-found-dead-in-hostel-for-hearing-impaired/articleshow/136540371.cms",
-      "source": "The Times of India",
-      "date": "2026-12-07",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Wall Street now has 23-hour stock trading. Here's how it works",
-      "description": "Wall Street is now officially pulling overnighters.\nAs of Sunday, investors can now trade for 23 hours on the Nasdaq, the New York Stock Exchange Arca platform and a handful of other exchanges five days a week. The new schedule, referred to as \"23/5 trading,\"\u2026",
-      "url": "https://biztoc.com/x/2735091c6251e0bd",
+      "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
+      "description": "On December 1, World Semiconductor Trade Statistics projected that global chip sales would grow 44.1% in 2027 to approximately $2.6 trillion. Memory and logic chips are expected to lead that expansion as spending on AI infrastructure continues to support dema\u2026",
+      "url": "https://biztoc.com/x/79b3bd042e09b3f3",
       "source": "Biztoc.com",
       "date": "2026-12-07",
-      "image": "https://cdn.biztoc.com/2735091c6251e0bd_s.webp",
+      "image": "https://cdn.biztoc.com/79b3bd042e09b3f3_s.webp",
       "category": "market"
     },
     {
-      "title": "Vendors That Pay Us | LeadChange Group",
-      "description": "Every company whose products we review and that pays LeadChange Group for anything: what it pays for, since when, and its score then and now.",
-      "url": "https://leadchangegroup.com/vendor-relationships/",
-      "source": "Leadchangegroup.com",
+      "title": "Nexstar Brings CW Network First Profitable Quarter as It Reconfigures Around Sports",
+      "description": "\"Sports is not necessarily cheap, but by the same token, it has given us an entree to expand the viewing pie,\" Perry A. Sook, chairman and CEO of Nexstar, says\nThe post Nexstar Brings CW Network First Profitable Quarter as It Reconfigures Around Sports appear\u2026",
+      "url": "https://www.thewrap.com/industry-news/business/nexstar-cw-network-first-profitable-quarter-sports/",
+      "source": "TheWrap",
       "date": "2026-12-07",
-      "image": "https://leadchangegroup.com/brand/og-default.png",
+      "image": "https://www.thewrap.com/wp-content/uploads/2026/12/NexstarSook.jpg",
       "category": "market"
     },
     {
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "description": "Chancellor Kamar Samuels says the nation's largest district is seeking alternative search engines after Google refuses to remove AI features from school devices.",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-      "source": "Thecityreporter.nyc",
+      "title": "Carney won\u2019t say whether he will join Modi rally in Toronto - The Globe and Mail",
+      "description": "<ol><li>Carney won\u2019t say whether he will join Modi rally in Toronto\u00a0\u00a0The Globe and Mail\r\n</li><li>Canada\u2019s \u2018re-engagement\u2019 with India has \u2018made progress\u2019 on security: Carney\u00a0\u00a0Global News\r\n</li><li>Prime Minister Carney to welcome Prime Minister of India Naren\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitAFBVV95cUxPRUJ5c2hGRl9JSkZTOS1uc2dzbE5xMEIxRzRoVmFzWmt4eGM5UTdCNV85aWJfZHdCRjNpWC1mcFRHOWRSa3ZjeUhoVWc5bktjRjFmazIybTdSTVFsaXFTbGZhaDBkUDNLZlRGQ1Y1V0t3bkh6QmVYVXJFcGs0Y1hwOTdsRVFCQTBhaUh4NWQ4eWtBT2tHYnpZampwU0h1RjQ4aGxqTDItQmVwT2VhLWswWUZHNHU?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDQ7QREIdeM8NFU2QohQfYll1BVU26B48mFjOcP8tgBX99S-q5nOkjf1DydDFPZ4Spo0cSn14KbZ_5l7sbcTUNFODOKKKr-",
+      "source": "Google News",
       "date": "2026-12-07",
-      "image": "https://i0.wp.com/www.thecityreporter.nyc/wp-content/uploads/2026/01/012326_snow_prep_presser-3.jpg?fit=2048%2C1365&ssl=1",
+      "image": null,
       "category": "market"
     },
     {
-      "title": "The U.S. economy is running hot, and it\u2019s not all due to AI. The unprecedented $2 trillion federal deficit\u00a0is quietly supercharging growth too",
-      "description": "\u201cFiscal policy is stimulating an economy that arguably doesn\u2019t need it.\u201d",
-      "url": "https://fortune.com/2026/12/07/us-economic-growth-gdp-drivers-ai-buildout-federal-budget-deficit-mediare-social-security/",
-      "source": "Fortune",
+      "title": "Customer Insights Tools: Hearing What Customers Ask Before They Contact You",
+      "description": "Before a customer writes to support, they search. They type \u201ccan I skip a week of meal kit delivery\u201d or \u201cwhy was I charged twice\u201d into Google, scan a Reddit thread, maybe ask ChatGPT, and only then, if nothing helped, open a ticket. Customer insights tools he\u2026",
+      "url": "https://addicted2success.com/business-advice/customer-insights-tools/",
+      "source": "Addicted2success.com",
       "date": "2026-12-07",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2249627215-e1796655917729.jpg",
+      "image": "https://addicted2success.com/wp-content/uploads/2026/12/customer-insights-tools-1000x600.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Congress Needs to Pass Farm Bill",
+      "description": "Leaders of agricultural organizations joined their voices with American Farm Bureau Federation President Zippy Duvall, Senate Agriculture Committee Chair John Boozman, and House Agriculture Committee Chair GT Thompson in calling on Congress to finally pass a \u2026",
+      "url": "https://agwired.com/2026/12/07/congress-needs-to-pass-farm-bill/",
+      "source": "AgWired",
+      "date": "2026-12-07",
+      "image": "http://agwired.com/wp-content/uploads/2016/09/AW-agwired-alpha-full-color.png",
       "category": "central_bank"
+    },
+    {
+      "title": "How to Avoid Spinal Injections in Colorado Springs: Alternatives to Epidural Steroid and Cortisone Shots",
+      "description": "Alternatives to epidural steroid and cortisone shots, when injections may be appropriate, and how Balance Chiropractic in Colorado Springs measures care.",
+      "url": "https://krdo.com/health/healthy-colorado/chiropractic/2026/12/07/how-to-avoid-spinal-injections-in-colorado-springs-alternatives-to-epidural-steroid-and-cortisone-shots/",
+      "source": "KRDO",
+      "date": "2026-12-07",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/94538-Blance-Chiropractic_Healthy-Colorado-logo.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Trump Administration Cites New Permitting Law In Golf Course Case",
+      "description": "The Bipartisan American Affordability and Jobs Act has its star turn in a lawsuit over a Trump vanity project.",
+      "url": "https://www.huffpost.com/entry/trump-administration-cites-new-permitting-law-in-golf-course-case_n_6b1709dee4b011ad73a4cc59",
+      "source": "HuffPost",
+      "date": "2026-12-07",
+      "image": "https://img.huffingtonpost.com/asset/6b16de44160000db16ba2781.jpeg?cache=no35p9C9CP&ops=1778_1000",
+      "category": "market"
     }
   ],
   "history": [
@@ -561,15 +561,15 @@
     {
       "date": "2026-12-08",
       "week": "2026-W50",
-      "gold_10g": 112490.07,
-      "silver_kg": 134914.62,
-      "platinum_g": 4020.39,
-      "gold_usd_oz": 3769.76,
-      "silver_usd_oz": 45.21,
-      "platinum_usd_oz": 1347.31
+      "gold_10g": 112148.4,
+      "silver_kg": 134550.57,
+      "platinum_g": 4023.15,
+      "gold_usd_oz": 3758.31,
+      "silver_usd_oz": 45.09,
+      "platinum_usd_oz": 1348.23
     }
   ],
-  "timestamp": "2026-12-09T00:24:12.314166+05:30",
+  "timestamp": "2026-12-09T02:59:57.719838+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
