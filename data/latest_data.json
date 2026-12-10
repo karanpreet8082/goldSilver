@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-10T18:39:57.945043",
+      "timestamp": "2026-12-10T23:16:20.491944",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-10T18:39:58.117727",
+      "timestamp": "2026-12-10T23:16:20.562782",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-10T18:39:58.180182",
+      "timestamp": "2026-12-10T23:16:20.637930",
       "source": "rule-based"
     }
   },
@@ -146,13 +146,22 @@
       "category": "currency"
     },
     {
-      "title": "WisdomTree launches Europe\u2019s first precious metals UCITS ETF - ETF Stream",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjByTC1LdEs2blY4aHFpcEstVG5FbTE2b1hkRHlIRmEtUk13ZV9hZHBOYTNLcDhOUXY1aDVMWXdadVhsUThVaUlWWE51N0RWSDN2LVdmcW1WSTNaS1Y0aUZBUnVDQVMzTW5oVlNlU0N0bGNHckVwNFdPbVVyUm9vR201WTBscHBvS00wcEJra2YwTXhmcXJmNmZ3NA?oc=5\" target=\"_blank\">WisdomTree launch",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjByTC1LdEs2blY4aHFpcEstVG5FbTE2b1hkRHlIRmEtUk13ZV9hZHBOYTNLcDhOUXY1aDVMWXdadVhsUThVaUlWWE51N0RWSDN2LVdmcW1WSTNaS1Y0aUZBUnVDQVMzTW5oVlNlU0N0bGNHckVwNFdPbVVyUm9vR201WTBscHBvS00wcEJra2YwTXhmcXJmNmZ3NA?oc=5",
+      "title": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report - Kitco",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMnlLYU51X1NSZnJoQ2Nnak9VWFQ4QktxQzFIVUN2aDNGRVZKY05DNmYwcUU3a2Q1NFlBNk95R0dCaEdJRlJRdXVOaVE5N1NDWHlIbXpCaTdEUjRPbnBCUFowQ0dpVDVtR1Vpd2xQSlJJM2RsNVBzSmNxekNiR2YxY09oMFJ2OG9UbzJseVA5WU5PU0hHUndkbjczWHdMajdZeG9saXdiX0ZOTGxXSUlWdWo1ZDJxcnJxSz",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMnlLYU51X1NSZnJoQ2Nnak9VWFQ4QktxQzFIVUN2aDNGRVZKY05DNmYwcUU3a2Q1NFlBNk95R0dCaEdJRlJRdXVOaVE5N1NDWHlIbXpCaTdEUjRPbnBCUFowQ0dpVDVtR1Vpd2xQSlJJM2RsNVBzSmNxekNiR2YxY09oMFJ2OG9UbzJseVA5WU5PU0hHUndkbjczWHdMajdZeG9saXdiX0ZOTGxXSUlWdWo1ZDJxcnJxSzh3?oc=5",
       "source": "Google News - Precious Metals",
       "date": "2026-12-10",
       "image": "",
-      "category": "currency"
+      "category": "central_bank"
+    },
+    {
+      "title": "WisdomTree launches precious metals ETF - Portfolio Adviser",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFB6ODNZazJLTjZQb0x0UVBMVHp6dDVOXzNoWXh3bWRCT1QwNnh5dkItRFFybTdZTERFTHBWdnduZXpNdnlyM0l2Rm1wZDZiYXBQUE5hNFNNZjhaQ0dFNWhEbEowY1c0bWl3b3dkTEhQclFZdzZQS1hmNzRn?oc=5\" target=\"_blank\">WisdomTree launches precious metals ETF</a>&nbsp;&nbsp;<font co",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6ODNZazJLTjZQb0x0UVBMVHp6dDVOXzNoWXh3bWRCT1QwNnh5dkItRFFybTdZTERFTHBWdnduZXpNdnlyM0l2Rm1wZDZiYXBQUE5hNFNNZjhaQ0dFNWhEbEowY1c0bWl3b3dkTEhQclFZdzZQS1hmNzRn?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2026-12-10",
+      "image": "",
+      "category": "metals"
     },
     {
       "title": "Gold (XAUUSD), Silver, Platinum Forecast \u2013 Gold Gains Ground As Traders Prepare For Fed Decision - FXEmpire",
@@ -164,76 +173,85 @@
       "category": "central_bank"
     },
     {
-      "title": "78% of MoUs signed at 10 VGGS have materialised: Govt",
-      "description": "Gujarat says 78.3% of VGGS MoUs since 2003 have materialised or are underway; 11th summit in Gandhinagar next month to seek new investment.",
-      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/78-of-mous-signed-at-10-vggs-have-materialised-govt/articleshow/136603398.cms",
-      "source": "The Times of India",
+      "title": "Patel bought risky chip stock fund the day Trump paused tariffs",
+      "description": "Patel's previously unreported trade of a triple-leveraged fund paid off when shares more than tripled.",
+      "url": "https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/",
+      "source": "CBS News",
       "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136603369/136603369.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Himanta courts investors in Japan with semiconductor pitch",
-      "description": "Assam CM Himanta Biswa Sarma pitches Assam as a semiconductor hub in Japan; Tata Electronics signs MoUs at SEMICON Japan to boost Jagiroad OSAT plant.",
-      "url": "https://timesofindia.indiatimes.com/city/guwahati/himanta-courts-investors-in-japan-with-semiconductor-pitch/articleshow/136603261.cms",
-      "source": "The Times of India",
-      "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136603260/136603260.jpg",
-      "category": "market"
-    },
-    {
-      "title": "GTA 6 Wasn't the Only Masterpiece This Year: The 22 Best Video Games of 2026",
-      "description": "Whether they dominated the headlines or flew under the radar, these are the video games we couldn\u2019t stop playing this year.\nEvery year, a wide variety of excellent video games worth celebrating cross our paths, and 2026 was no different. However, alongside th\u2026",
-      "url": "https://uk.pcmag.com/games/168881/best-video-games-2026",
-      "source": "PCMag.com",
-      "date": "2026-12-09",
-      "image": "https://sm.pcmag.com/pcmag_uk/news/g/gta-6-wasn/gta-6-wasnt-the-only-masterpiece-this-year-the-22-best-video_ehh8.jpg",
-      "category": "market"
-    },
-    {
-      "title": "FIRST, IIT-K signs MoU with CortexSpark Ventures to support startups driven by scientific research",
-      "description": "IIT Kanpur\u2019s FIRST-SIIC signs 2-year MoU with CortexSpark Ventures to mentor 10\u201312 deep-tech startups and invest in 4\u20136 research-led firms.",
-      "url": "https://timesofindia.indiatimes.com/city/kanpur/first-iit-k-signs-mou-with-cortexspark-ventures-to-support-startups-driven-by-scientific-research/articleshow/136601823.cms",
-      "source": "The Times of India",
-      "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136601822/136601822.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Raj to host biz leaders at Pravasi Rajasthani Divas today",
-      "description": "Rajasthan hosts 2nd Pravasi Rajasthani Divas at JECC with 10,500+ registrations; global diaspora and top business leaders to discuss investments.",
-      "url": "https://timesofindia.indiatimes.com/city/jaipur/raj-to-host-biz-leaders-at-pravasi-rajasthani-divas-today/articleshow/136601816.cms",
-      "source": "The Times of India",
-      "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136601804/136601804.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Opposition questions short assembly session, govt defends decision",
-      "description": "Rajasthan Assembly session ends Dec 11: LoP Tikaram Jully questions brief sitting; govt says Congress declined extension; debate on delimitation, state issues urged.",
-      "url": "https://timesofindia.indiatimes.com/city/jaipur/opposition-questions-short-assembly-session-govt-defends-decision/articleshow/136601803.cms",
-      "source": "The Times of India",
-      "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136601784/136601784.jpg",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/09/ddc3867a-0651-45f2-9fe4-972e682e1112/thumbnail/1200x630g1/d288a227fb0b590da4174f3731ef7f86/gettyimages-2272944535.jpg",
       "category": "geopolitics"
     },
     {
-      "title": "UP govt approves BIDA Master Plan for industrial city",
-      "description": "UP govt approves BIDA Master Plan 2045 to build a 62,599-acre Bundelkhand industrial city with roads, rail-air links, power, water and jobs.",
-      "url": "https://timesofindia.indiatimes.com/city/kanpur/up-govt-approves-bida-master-plan-for-industrial-city/articleshow/136601680.cms",
-      "source": "The Times of India",
+      "title": "Modi\u2019s Canada Detour Reflects Diplomatic U-Turn",
+      "description": "The Indian leader\u2019s stopover en route to the G-20 would have been unthinkable a few years ago.",
+      "url": "https://foreignpolicy.com/2026/12/09/modi-canada-visit-carney-g20-diplomacy-trade/",
+      "source": "Foreign Policy",
       "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136601679/136601679.jpg",
+      "image": "https://foreignpolicy.com/wp-content/uploads/2026/12/india-modi-carney-GettyImages-2263808064.jpg?resize=1200,1200",
       "category": "market"
     },
     {
-      "title": "CM Naidu sets July deadline to resolve all land disputes",
-      "description": "CM Chandrababu Naidu sets July 2027 deadline to resolve all Andhra Pradesh land disputes; announces \u20b91 lakh crore Rayalaseema horticulture push.",
-      "url": "https://timesofindia.indiatimes.com/city/vijayawada/cm-naidu-sets-july-deadline-to-resolve-all-land-disputes/articleshow/136601485.cms",
+      "title": "BHP shares: Buy, hold or sell? Here's the verdict from 19 experts",
+      "description": "Let\u2019s dig into how appealing the mining giant is. \nThe post BHP shares: Buy, hold or sell? Here's the verdict from 19 experts appeared first on The Motley Fool Australia.",
+      "url": "https://www.fool.com.au/2026/12/10/bhp-shares-buy-hold-or-sell-heres-the-verdict-from-19-experts/",
+      "source": "Motley Fool Australia",
+      "date": "2026-12-09",
+      "image": "https://www.fool.com.au/wp-content/uploads/2026/08/mine-vehicle-16.9-1200x900.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Princess Diana\u2019s \u2018revenge dress\u2019 sold for $64,000 in 1997. It just fetched $5.8 million at auction\u2014making it the ultimate alternative asset",
+      "description": "The black silk dress Diana wore in 1994 sold for almost 20 times Sotheby's high estimate. It's the latest trophy in a record-setting year for collectibles bought by the ultra-wealthy.",
+      "url": "https://fortune.com/2026/12/09/how-much-did-princess-diana-revenge-dress-sell-for-at-auction-alternative-assets/",
+      "source": "Fortune",
+      "date": "2026-12-09",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307296808-e1796852522529.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Charlotte, North Carolina, has ambitious plans to reduce car dependency",
+      "description": "This article\u00a0by Sarah Wesseler first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\u00a0\nCharlotte, North Carolina, has expanded by almost a quarter-million \u2026",
+      "url": "https://skepticalscience.com/charlotte-ambitious-plans-reduce-cars.html",
+      "source": "Skepticalscience.com",
+      "date": "2026-12-09",
+      "image": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Tinubu\u2019s reforms put Nigeria on path to prosperity \u2014 Minister",
+      "description": "Information Minister Mohammed Idris says Tinubu\u2019s reforms have set Nigeria on an irreversible path to prosperity, citing economic growth and lower inflatio\n\nRead More: https://punchng.com/tinubus-reforms-put-nigeria-on-path-to-prosperity-minister/",
+      "url": "https://punchng.com/tinubus-reforms-put-nigeria-on-path-to-prosperity-minister/",
+      "source": "The Punch",
+      "date": "2026-12-09",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2026/09/29202005/Tinubu_1790709605-1200x630.webp",
+      "category": "market"
+    },
+    {
+      "title": "German tech company Siemens makes $665M deal for Manitoba Hydro software",
+      "description": "A major multinational tech company is acquiring the operations behind a Manitoba Hydro grid simulation software in a deal worth $665 million for the Crown corporation.",
+      "url": "https://www.cbc.ca/news/canada/manitoba/siemens-hydro-pscad-agreement-grid-software-9.7454755",
+      "source": "CBC News",
+      "date": "2026-12-09",
+      "image": "https://i.cbc.ca/ais/1.5378572,1706908913000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4236%2C2382%29%3B",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Bihar ready for major economic take-off, CM tells investors",
+      "description": "Bihar CM Samrat Choudhary invites global investors to Feb 2027 conclave; 14 MoUs worth Rs6,600 crore signed; new AI and biofuel policies launched.",
+      "url": "https://timesofindia.indiatimes.com/city/patna/bihar-ready-for-major-economic-take-off-cm-tells-investors/articleshow/136602374.cms",
       "source": "The Times of India",
       "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136601482/136601482.jpg",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136602372/136602372.jpg",
       "category": "market"
+    },
+    {
+      "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report - Kitco",
+      "description": "<ol><li>Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report\u00a0\u00a0Kitco\r\n</li><li>Gold Silver Rate Today Live: Gold prices slip from 3-week high as investors assess Fed rate hike signals\u00a0\u00a0The Times of India\r\n</li><li>Precious metals s\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCuWlCy4DfCsfUfPYmXX5d4E3_Mzjqdu8SbcOcYInNtF-0Lm-lmPHVvSmGLlXaa4rhur97OEqXHxnYg_kgj9mrjZsU-neB2",
+      "source": "Google News",
+      "date": "2026-12-09",
+      "image": null,
+      "category": "central_bank"
     },
     {
       "title": "Gold Objects Made by Colombia\u2019s Muisca People Analyzed",
@@ -263,6 +281,15 @@
       "category": "metals"
     },
     {
+      "title": "An American jeweller began rescuing old factory tools destined for scrap around 2008, and nearly two decades later, his collection grew to over 1.2 million tools",
+      "description": "Kevin Potter has curated an impressive collection of over 1.2 million vintage jewelry-making tools, each echoing the artistry of America's industrial past. Operating his business, Potter USA, he offers jewelry-making dies and presses to enthusiasts. These too\u2026",
+      "url": "https://timesofindia.indiatimes.com/world/us/an-american-jeweler-began-rescuing-old-factory-tools-destined-for-scrap-around-2008-and-nearly-two-decades-later-his-collection-grew-to-over-1-2-million-tools/articleshow/136588951.cms",
+      "source": "The Times of India",
+      "date": "2026-12-09",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136589163/136589163.jpg",
+      "category": "market"
+    },
+    {
       "title": "KunstlerCast 458 \u2014 David McAlvany Calmly Surveys Financial Landscape in Wild Times",
       "description": "Full transcript: tap Transcript under the audio player.",
       "url": "https://www.kunstler.com/p/kunstlercast-458-david-mcalvany-calmly",
@@ -290,120 +317,93 @@
       "category": "market"
     },
     {
-      "title": "Gold, silver prices rebound after weak start ahead of US Fed decision",
-      "description": "Gold futures trade near \u20b91.30 lakh per 10 grams and silver around \u20b91.59 lakh per kg on MCX; investors await the US Fed's interest rate outlook",
-      "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-rebound-after-weak-start-ahead-of-us-fed-decision-126120900235_1.html",
-      "source": "Business Standard",
+      "title": "Sarawak must follow China\u2019s example to command respect, says Sim",
+      "description": "SUPP president draws parallels between China\u2019s rise as a superpower and Sarawak\u2019s growing influence in Malaysia.",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/10/sarawak-must-follow-china-s-example-to-command-respect-says-sim",
+      "source": "Free Malaysia Today",
       "date": "2026-12-09",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-02/02/full/1769999842-9882.jpg",
+      "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/12/ed26d5e5-36ea-4f8d-a078-dfe61ed1f3d3-DR-SIM-KUI-HIANMIN08881.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Stock market today: Live updates",
+      "description": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "date": "2026-12-09",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565659-1796657199004-gettyimages-2308164792-AFP_D9QY3XZ.jpeg?v=1796657236",
       "category": "central_bank"
     },
     {
-      "title": "Investing in 2027: How to allocate \u20b910 lakh across equities, gold, silver",
-      "description": "To balance risk and reward, a 50:50 allocation between equities and quality fixed-income\ninstruments can be a good approach for investors.",
-      "url": "https://www.business-standard.com/finance/personal-finance/investing-in-2027-how-to-allocate-10-lakh-across-equities-gold-silver-126120900157_1.html",
-      "source": "Business Standard",
+      "title": "KGL Unveils Next-Generation AI Alt Text Tool with STM Image Taxonomy-Based Classification",
+      "description": "The post KGL Unveils Next-Generation AI Alt Text Tool with STM Image Taxonomy-Based Classification appeared first on Society for Scholarly Publishing.",
+      "url": "https://www.sspnet.org/kgl-unveils-next-generation-ai-alt-text-tool-with-stm-image-taxonomy-based-classification/",
+      "source": "Sspnet.org",
       "date": "2026-12-09",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/01/full/1796145930-5383.jpg",
+      "image": "https://www.sspnet.org/wp-content/uploads/og-1200x630-news_release_member.png",
+      "category": "market"
+    },
+    {
+      "title": "Jennifer Lopez says her twins 'attacked' her after she told them she was divorcing Ben Affleck: 'sobbing and crying'",
+      "description": "Lopez, 57, welcomed her children with her third husband Marc Anthony, whom she exchanged vows with in 2004 and separated from in 2012.",
+      "url": "https://www.dailymail.com/tvshowbiz/article-16358013/jennifer-lopez-twins-attack-divorce-ben-affleck-sobbing-crying.html",
+      "source": "Dailymail.com",
+      "date": "2026-12-09",
+      "image": "https://i.dailymail.com/1s/2026/12/09/23/108947811-0-image-m-69_1796857251754.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Nearly One in Four People Worldwide Meditate",
+      "description": "A new global analysis of people in more than 140 countries reveals that almost one in four adults have meditated in the past 30 days.",
+      "url": "https://news.gallup.com/poll/717515/nearly-one-four-people-worldwide-meditate.aspx",
+      "source": "Gallup.com",
+      "date": "2026-12-09",
+      "image": "https://imagekit.gallup.com/fusion/POLL/61f294c6-dad8-4c71-a4ea-17fd54b9ea46.jpg",
+      "category": "market"
+    },
+    {
+      "title": "U.S.-Sanctioned Russian Tank Chief Says Burma\u2019s New T-90S Tanks Draw on Lessons From Ukraine",
+      "description": "Russia\u2019s state-owned tank maker Uralvagonzavod has delivered T-90S main battle tanks to Burma\u2019s military junta.\nThe post U.S.-Sanctioned Russian Tank Chief Says Burma\u2019s New T-90S Tanks Draw on Lessons From Ukraine appeared first on The Gateway Pundit.",
+      "url": "https://www.thegatewaypundit.com/2026/12/u-s-sanctioned-russian-tank-chief-says-burmas/",
+      "source": "Thegatewaypundit.com",
+      "date": "2026-12-09",
+      "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/t-90m-1200x630.jpg",
       "category": "geopolitics"
     },
     {
-      "title": "Palakkad Police arrest man for alleged sexual assault of Class 10 girl",
-      "description": "Palakkad police arrested 25-year-old Sharat Kumar for alleged sexual assault of a Class 10 girl in Sholayur near Attappadi; victim hospitalised.",
-      "url": "https://timesofindia.indiatimes.com/city/kochi/palakkad-police-arrest-man-for-alleged-sexual-assault-of-class-10-girl/articleshow/136603434.cms",
-      "source": "The Times of India",
+      "title": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
+      "description": "The United States is reportedly seeking help from commodity traders to boost the outflow of crude from the Middle East amid continuing tanker attacks in the Strait of Hormuz. The report comes from Bloomberg and cites an unnamed Department of Energy official, \u2026",
+      "url": "https://oilprice.com/Energy/Crude-Oil/US-Turns-to-Oil-Traders-to-Keep-Middle-East-Crude-Flowing.html",
+      "source": "OilPrice.com",
       "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136603432/136603432.jpg",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x900/2026-12-09_8yke5gbr0r.jpg",
       "category": "market"
     },
     {
-      "title": "Nilgai calf killed in live-wire trap in Balrampur, three held with meat",
-      "description": "Nilgai calf electrocuted in live-wire trap in Balrampur, Chhattisgarh; forest staff seized meat and wire, arrested three, booked under Wildlife Act.",
-      "url": "https://timesofindia.indiatimes.com/city/raipur/nilgai-calf-killed-in-live-wire-trap-in-balrampur-three-held-with-meat/articleshow/136603414.cms",
-      "source": "The Times of India",
+      "title": "The Fed gears up for a longer fight against inflation",
+      "description": "Even with gas prices falling last month, overall inflation continues to dog consumers \u2014 and will for the next few years, according to the Federal Reserve.",
+      "url": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
+      "source": "NBC News",
       "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136603414/136603414.jpg",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261207-holiday-shopping-ew-531p-7a00c4.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Ebonyi, Niger govs present N872bn, N874bn budgets",
+      "description": "Governors Francis Nwifuru and Mohammed Bago present N871.78bn and N873.66bn 2027 budgets for Ebonyi and Niger, with most spending set for capital projects.\n\nRead More: https://punchng.com/ebonyi-niger-govs-present-n872bn-n874bn-budgets/",
+      "url": "https://punchng.com/ebonyi-niger-govs-present-n872bn-n874bn-budgets/",
+      "source": "The Punch",
+      "date": "2026-12-09",
+      "image": "https://punchng.com/wp-content/uploads/2026/08/Mohammed-Bago_1786075819.webp",
       "category": "market"
     },
     {
-      "title": "83 school students leave hostel at midnight over teacher shortage",
-      "description": "83 Class VIII\u2013IX Eklavya Residential School students in Jamshedpur left hostel at midnight to protest teacher shortage in key subjects; later escorted back.",
-      "url": "https://timesofindia.indiatimes.com/city/ranchi/83-school-students-leave-hostel-at-midnight-over-teacher-shortage/articleshow/136603400.cms",
-      "source": "The Times of India",
+      "title": "Corruption enables terrorism, undermines democracy \u2013 AGF",
+      "description": "AGF Lateef Fagbemi says corruption fuels terrorism and kidnapping, and warns vote buying ahead of the 2027 elections threatens Nigeria\u2019s democracy.\n\nRead More: https://punchng.com/corruption-enables-terrorism-undermines-democracy-agf/",
+      "url": "https://punchng.com/corruption-enables-terrorism-undermines-democracy-agf/",
+      "source": "The Punch",
       "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136603400/136603400.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Cough syrup racket: Four get 20 years, Rs 2 lakh fine each",
-      "description": "Raipur NDPS court jails four for 20 years, fines Rs 2 lakh each for possessing 120 bottles (12,000ml) of codeine cough syrup seized in 2025.",
-      "url": "https://timesofindia.indiatimes.com/city/raipur/cough-syrup-racket-four-get-20-years-rs-2-lakh-fine-each/articleshow/136603394.cms",
-      "source": "The Times of India",
-      "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-135937798/135937798.jpg",
-      "category": "market"
-    },
-    {
-      "title": "234 vendors relocated to ease traffic congestion in Chanakyapuri",
-      "description": "AMC relocates 234 street vendors in Ahmedabad\u2019s Chanakyapuri to an alternate site, aiming to cut internal road traffic congestion by 60\u201370%.",
-      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/234-vendors-relocated-to-ease-traffic-congestion-in-chanakyapuri/articleshow/136603383.cms",
-      "source": "The Times of India",
-      "date": "2026-12-09",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136603378/136603378.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Nexon Nominates Daehyun Kang as President and CEO",
-      "description": "Veteran Studio Executive and Strategist to Lead Technology Transformation and Global Growth Initiatives Junghun Lee Remains as a Board Director to Support...",
-      "url": "https://www.animenewsnetwork.com/press-release/2026-12-09/nexon-nominates-daehyun-kang-as-president-and-ceo/.244634",
-      "source": "Anime News Network",
-      "date": "2026-12-09",
-      "image": null,
-      "category": "market"
-    },
-    {
-      "title": "Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back",
-      "description": "AI-FINANCE-APOLLO",
-      "url": "https://www.livemint.com/companies/apollo-ceo-warns-of-some-risks-to-ai-ecosystem-if-nvidia-steps-back-11796841387644.html",
-      "source": "Livemint",
-      "date": "2026-12-09",
-      "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/company_2_1733465085102_1733465089141.png",
-      "category": "geopolitics"
-    },
-    {
-      "title": "SpaceX Derides AT&T's 'Flagging Satellite Investments' With AST SpaceMobile",
-      "description": "SpaceX blasts AT&T in an FCC filing after the carrier objected to the company's deal to buy a slice of 800MHz radio waves for Starlink Mobile.\nSpaceX is ridiculing AT&T and its partner AST SpaceMobile, describing the carrier as a legacy \u201cincumbent\u201d trying to \u2026",
-      "url": "https://uk.pcmag.com/wireless-carriers/168978/spacex-derides-atts-flagging-satellite-investments-with-ast-spacemobile",
-      "source": "PCMag.com",
-      "date": "2026-12-09",
-      "image": "https://sm.pcmag.com/pcmag_uk/news/s/spacex-der/spacex-derides-atts-flagging-satellite-investments-with-ast_9u4u.jpg",
-      "category": "market"
-    },
-    {
-      "title": "As Government Shutdown Looms, Republicans Scramble to Pass Their Priorities",
-      "description": "Divisions within the Republican Party are apparent as Congress jockeys over what to jam into the funding megabill.",
-      "url": "https://truthout.org/articles/as-government-shutdown-looms-republicans-scramble-to-pass-their-priorities/",
-      "source": "Truthout",
-      "date": "2026-12-09",
-      "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2308442789-2400x1350.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Nursing Professor\u2019s Potential Deportation Could Hinge on Supreme Court Case",
-      "description": "Prof. Ann Lawani has been held at an immigration detention center in Louisiana for months.",
-      "url": "https://www.kqed.org/news/12113251/nursing-professors-potential-deportation-could-hinge-on-supreme-court-case",
-      "source": "KQED",
-      "date": "2026-12-09",
-      "image": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/20261202_SCOTUS3rdCountry_GC-18-KQED_1-4e1fa11c.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Trump is using a children's privacy payout to build a monument to himself",
-      "description": "Article URL: https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement\nComments URL: https://news.ycombinator.com/item?id=50826329\nPoints: 13\n# Comments: 3",
-      "url": "https://www.publicnotice.co/p/trump-arch-funding-tiktok-settlement",
-      "source": "Publicnotice.co",
-      "date": "2026-12-09",
-      "image": "https://substackcdn.com/image/fetch/$s_!y6I-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f6dbfb6-467a-458e-bd1e-43ed2fa3c1ec_5304x3536.jpeg",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2025/11/26011334/Lateef-Fagbemi-1200x630.jpg",
       "category": "geopolitics"
     }
   ],
@@ -569,7 +569,7 @@
       "platinum_usd_oz": 1366.36
     }
   ],
-  "timestamp": "2026-12-11T00:09:58.192672+05:30",
+  "timestamp": "2026-12-11T04:46:20.650806+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
