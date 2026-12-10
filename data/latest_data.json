@@ -1,84 +1,84 @@
 {
   "prices": {
     "gold": {
-      "price_per_gram_inr": 11418.7,
-      "price_usd_oz": 3832.3,
-      "change_percent": 1.94,
-      "change_value_usd": 72.88,
-      "price_per_10g_inr": 114186.95
+      "price_per_gram_inr": 11361.88,
+      "price_usd_oz": 3814.79,
+      "change_percent": -0.47,
+      "change_value_usd": -18.11,
+      "price_per_10g_inr": 113618.77
     },
     "silver": {
-      "price_per_gram_inr": 139.87,
-      "price_usd_oz": 46.94,
-      "change_percent": 4.09,
-      "change_value_usd": 1.84,
-      "price_per_kg_inr": 139869.74
+      "price_per_gram_inr": 139.3,
+      "price_usd_oz": 46.77,
+      "change_percent": -0.49,
+      "change_value_usd": -0.23,
+      "price_per_kg_inr": 139301.6
     },
     "platinum": {
-      "price_per_gram_inr": 4162.11,
-      "price_usd_oz": 1396.87,
-      "change_percent": 3.27,
-      "change_value_usd": 44.22
+      "price_per_gram_inr": 4135.77,
+      "price_usd_oz": 1388.6,
+      "change_percent": -0.56,
+      "change_value_usd": -7.78
     },
     "currencies": {
-      "USD_INR": 92.6759,
-      "EUR_INR": 100.6581,
-      "GBP_INR": 120.5305,
-      "JPY_INR": 0.5768,
-      "CHF_INR": 108.3295,
-      "AUD_INR": 60.9269,
-      "CAD_INR": 65.0312,
-      "SGD_INR": 71.6696
+      "USD_INR": 92.6379,
+      "EUR_INR": 100.792,
+      "GBP_INR": 120.8268,
+      "JPY_INR": 0.575,
+      "CHF_INR": 108.4372,
+      "AUD_INR": 61.0947,
+      "CAD_INR": 64.8816,
+      "SGD_INR": 71.6734
     },
-    "gold_silver_ratio": 81.64,
-    "timestamp": "2026-12-09T21:28:49.267578",
+    "gold_silver_ratio": 81.56,
+    "timestamp": "2026-12-10T00:15:40.080362",
     "source": "GoldAPI"
   },
   "currencies": {
-    "USD_INR": 92.6759,
-    "EUR_INR": 100.6581,
-    "GBP_INR": 120.5305,
-    "JPY_INR": 0.5768,
-    "CHF_INR": 108.3295,
-    "AUD_INR": 60.9269,
-    "CAD_INR": 65.0312,
-    "SGD_INR": 71.6696
+    "USD_INR": 92.6379,
+    "EUR_INR": 100.792,
+    "GBP_INR": 120.8268,
+    "JPY_INR": 0.575,
+    "CHF_INR": 108.4372,
+    "AUD_INR": 61.0947,
+    "CAD_INR": 64.8816,
+    "SGD_INR": 71.6734
   },
   "analysis": {
     "gold": {
       "metal": "gold",
-      "recommendation": "HOLD",
+      "recommendation": "SELL",
       "confidence": {
-        "buy": 25,
-        "sell": 25,
-        "hold": 50
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
       },
-      "summary": "Gold is showing negative signals. Strong daily gain of 1.9%. Technical indicators show bearish trend. Recommendation: HOLD with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-09T21:28:53.286918",
+      "summary": "Gold is showing negative signals. Slight decline of -0.5%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-10T00:15:47.059266",
       "source": "rule-based"
     },
     "silver": {
       "metal": "silver",
-      "recommendation": "HOLD",
+      "recommendation": "SELL",
       "confidence": {
-        "buy": 25,
-        "sell": 25,
-        "hold": 50
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
       },
-      "summary": "Silver is showing negative signals. Strong daily gain of 4.1%. Technical indicators show bearish trend. Recommendation: HOLD with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-09T21:28:53.350899",
+      "summary": "Silver is showing negative signals. Slight decline of -0.5%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-10T00:15:47.123676",
       "source": "rule-based"
     },
     "platinum": {
       "metal": "platinum",
-      "recommendation": "HOLD",
+      "recommendation": "SELL",
       "confidence": {
-        "buy": 25,
-        "sell": 25,
-        "hold": 50
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
       },
-      "summary": "Platinum is showing negative signals. Strong daily gain of 3.3%. Technical indicators show bearish trend. Recommendation: HOLD with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-09T21:28:53.407768",
+      "summary": "Platinum is showing negative signals. Slight decline of -0.6%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-10T00:15:47.179548",
       "source": "rule-based"
     }
   },
@@ -90,14 +90,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -7.3% in 4 weeks",
+        "Weak momentum: -7.8% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
       "support": 113606.98,
       "resistance": 134616.17,
-      "current_price": 114186.95,
-      "ma_short": 118827.25,
-      "ma_long": 125375.54,
+      "current_price": 113618.77,
+      "ma_short": 118685.21,
+      "ma_long": 125328.19,
       "trend_score": -3.5
     },
     "silver": {
@@ -107,14 +107,14 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -11.0% in 4 weeks",
+        "Weak momentum: -11.4% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
       "support": 138726.15,
       "resistance": 203128.02,
-      "current_price": 139869.74,
-      "ma_short": 148850.64,
-      "ma_long": 173139.32,
+      "current_price": 139301.6,
+      "ma_short": 148708.6,
+      "ma_long": 173091.97,
       "trend_score": -3.5
     },
     "platinum": {
@@ -124,18 +124,144 @@
         "Price below 4-week moving average (bearish)",
         "Price below 12-week moving average (bearish)",
         "Short-term MA below long-term MA (downtrend)",
-        "Weak momentum: -10.6% in 4 weeks",
+        "Weak momentum: -11.2% in 4 weeks",
         "Near support \u2014 potential buy zone"
       ],
       "support": 4128.04,
       "resistance": 5662.91,
-      "current_price": 4162.11,
-      "ma_short": 4409.35,
-      "ma_long": 4926.5,
+      "current_price": 4135.77,
+      "ma_short": 4402.76,
+      "ma_long": 4924.31,
       "trend_score": -3.5
     }
   },
   "news": [
+    {
+      "title": "Gold (XAUUSD), Silver, Platinum Forecast \u2013 Gold Gains Ground As Traders Prepare For Fed Decision - FXEmpire",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGdCU0dHOGtzVDZQaFRhSEpLVmM4TWhxYklnR1JyMnYxS2U1T0g4NFlUWWxzaGhMS0xSTkhNMEJvb0JqemZjakN4VUo2WXdUeVZXNFhLR3BZdzZNTXRSbVFBT29pWGVNRnh1OGQ3V0FwUHF2MGNxTVBHSlNtdDgyVkJPM3JOcmJfSWs1V3J0RVUwQjNQaFNPOUQ3eUxudkE1SEFhRHpCc2FxazVXODZXWTd1Zm91bUl2bF",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGdCU0dHOGtzVDZQaFRhSEpLVmM4TWhxYklnR1JyMnYxS2U1T0g4NFlUWWxzaGhMS0xSTkhNMEJvb0JqemZjakN4VUo2WXdUeVZXNFhLR3BZdzZNTXRSbVFBT29pWGVNRnh1OGQ3V0FwUHF2MGNxTVBHSlNtdDgyVkJPM3JOcmJfSWs1V3J0RVUwQjNQaFNPOUQ3eUxudkE1SEFhRHpCc2FxazVXODZXWTd1Zm91bUl2bFU3WjdDdEhXbHR2MW5xMzhSM0dNOElSbU1fNVZPUXc?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2026-12-10",
+      "image": "",
+      "category": "central_bank"
+    },
+    {
+      "title": "Ports, gold and power: Inside the UAE\u2019s expanding role in Africa",
+      "description": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa",
+      "source": "Al Jazeera English",
+      "date": "2026-12-09",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2024/08/AP18092433861455-1723207782.jpg?resize=1920%2C1414",
+      "category": "metals"
+    },
+    {
+      "title": "Draft shipbuilding policy targets small, high-value vessels, green design and local supplier base",
+      "description": "Goa draft shipbuilding policy aims to revive Mandovi-Zuari shipyards, focus on niche green vessels, build MSME supplier base, and seek public feedback in 60 days.",
+      "url": "https://timesofindia.indiatimes.com/city/goa/draft-shipbuilding-policy-targets-small-high-value-vessels-green-design-and-local-supplier-base/articleshow/136571858.cms",
+      "source": "The Times of India",
+      "date": "2026-12-09",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136571856/136571856.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Four Years In, T-Mobile\u2019s Las Vegas GP Presence Is More Unmissable \u2014 and Invisible \u2014 Than Ever",
+      "description": "It\u2019s hard to believe the Las Vegas Grand Prix has only been around since 2023, but between F1\u2019s growing U.S. fanbase (fueled largely by Netflix\u2019s Drive to Survive) and the buzz of a brand-new nighttime street circuit on the Strip, the event set quite the stag\u2026",
+      "url": "https://variety.com/2026/shopping/news/t-mobile-formula-1-las-vegas-grand-prix-2026-5g-partner-1236968407/",
+      "source": "Variety",
+      "date": "2026-12-09",
+      "image": "https://variety.com/wp-content/uploads/2026/12/T-Mobile_LVGP-2026_Club-Magenta_0315.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Retailers have an appetite for cafes. But profits remain elusive",
+      "description": "From Ikea to Shoppers Stop, retailers are adding food to stores to boost customer engagement and merchandise sales. But lower revenue per square foot and operational costs make the economics challenging.",
+      "url": "https://www.livemint.com/industry/retailers-bet-on-food-to-drive-footfall-but-monetising-the-appetite-remains-a-challenge-11796717138611.html",
+      "source": "Livemint",
+      "date": "2026-12-09",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/2-0-1415107970-Ikea--2--0_1679752188608_1796734786567_iGoJ_8791f44d-dea0-4332-a8a7-b91ab5561ff0_3HI3.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Tinubu heads to US for Trump-hosted G20 summit",
+      "description": "Tinubu will depart Abuja on December 9 for the Trump-hosted G20 Leaders\u2019 Summit in Miami, attending as a guest country, the presidency has said.\n\nRead More: https://punchng.com/tinubu-heads-to-us-for-trump-hosted-g20-summit/",
+      "url": "https://punchng.com/tinubu-heads-to-us-for-trump-hosted-g20-summit/",
+      "source": "The Punch",
+      "date": "2026-12-09",
+      "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/03015453/Screenshot-2026-12-03-015007_1796259293.webp",
+      "category": "market"
+    },
+    {
+      "title": "\u2018Oh, sorry, my AI wrote that\u2019: 2 veteran tech CEOs on why you can\u2019t blame AI when it does something unexpected",
+      "description": "Atlassian\u2019s Mike Cannon-Brookes says \u2018my AI wrote that\u2019 is no excuse. Box\u2019s Aaron Levie says agent swarms will change who takes the blame.",
+      "url": "https://fortune.com/2026/12/08/atlassian-mike-cannon-brookes-box-aaron-levie-ai-accountability-saaspocalypse/",
+      "source": "Fortune",
+      "date": "2026-12-09",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/levie-cannon-brookes-brainstorm-ai-2026.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Bessent warns Iran: The next 100 days will be a reckoning for the regime",
+      "description": "US Treasury Secretary Scott Bessent says Iran's revenues have collapsed, warns of intensified economic pressure and vows a devastating response to Iranian attacks.",
+      "url": "https://www.israelnationalnews.com/news/438190",
+      "source": "Israelnationalnews.com",
+      "date": "2026-12-09",
+      "image": "https://2.a7.org/files/pictures/000/1229945.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Navy says aircraft carrier strike groups reported 14 suicides this year",
+      "description": "The U.S. Navy\u2019s nine aircraft carrier strike groups have reported a total of 14 suicides and 124 suicide attempts this year",
+      "url": "https://abcnews.com/Health/wireStory/navy-aircraft-carrier-strike-groups-reported-14-suicides-138769380",
+      "source": "Abcnews.com",
+      "date": "2026-12-09",
+      "image": "https://i.abcnewsfe.com/a/8c23eca2-0c4d-4644-a240-282f7a8c5018/wirestory_cd12a3821fed4ec4f9327f1d9a1e1b26_16x9.jpg?w=1600",
+      "category": "market"
+    },
+    {
+      "title": "General Assembly Adopts Three Texts Concerning Global Ocean Governance",
+      "description": "The General Assembly today adopted three draft resolutions relating to the high seas, marine biological diversity and sustainable fishing, as delegates discussed the role played by the 1982 United Nations Convention on the Law of the Sea in governing global o\u2026",
+      "url": "https://press.un.org/en/2026/ga12815.doc.htm",
+      "source": "UN News",
+      "date": "2026-12-09",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "Colton Herta returns to IndyCar with in one-off entry with Team Penske for the 2027 Indianapolis 500",
+      "description": "Colton Herta returns to IndyCar with Team Penske, driving the No. 22 Menards Chevrolet as a one-off entry in the 111th Indianapolis 500 in May.",
+      "url": "https://www.foxnews.com/outkick-sports/colton-herta-returns-indycar-one-off-entry-team-penske-2027-indianapolis-500",
+      "source": "Fox News",
+      "date": "2026-12-09",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/colton-herta.png",
+      "category": "market"
+    },
+    {
+      "title": "Democratic governor clashes with successor over plans to ditch Trump education tax credit",
+      "description": "Colorado Gov. Jared Polis defended President Donald Trump's Education Freedom Tax Credit as Gov.-elect Phil Weiser threatens to opt out of the federal school choice program.",
+      "url": "https://www.foxnews.com/media/democratic-governor-clashes-successor-over-plans-ditch-trump-education-tax-credit",
+      "source": "Fox News",
+      "date": "2026-12-09",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2024/12/jared-polis.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "GPS\u2019s federal role changes the game for Sarawak DAP, say analysts",
+      "description": "They say Sarawak DAP must offer alternative policies that address the needs of the people while rethinking its approach to GPS, its long-time rival at the state level.",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/09/gps-s-federal-role-changes-the-game-for-sarawak-dap-say-analysts",
+      "source": "Free Malaysia Today",
+      "date": "2026-12-09",
+      "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/11/fc65ff5f-f5fc-4b9e-87b4-6000407a6b5a-Chong-Chieng-Jen-penamaan-calon-prn-sarawak-281126-3.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Automating post-quantum cryptography discovery with scoped remediation",
+      "description": "In this blog:A cryptographically relevant quantum computer does not need to exist yet for organizations to have a post-quantum cryptography (PQC) problem. Sensitive data captured today can potentially be decrypted later. Security operations teams need policy,\u2026",
+      "url": "https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible",
+      "source": "Redhat.com",
+      "date": "2026-12-09",
+      "image": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-infra-pattern-3.png",
+      "category": "market"
+    },
     {
       "title": "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
       "description": "\u200bIndian markets remained volatile ahead of the expected Fed rate hike, with domestic institutional buying cushioning foreign outflows. Technical analysts recommend four stocks for Thursday: Aether Industries, Raymond, Eternal and HCL Technologies, citing bullish breakouts and strengthening momentum.",
@@ -164,18 +290,9 @@
       "category": "geopolitics"
     },
     {
-      "title": "Gold (XAUUSD), Silver, Platinum Forecast \u2013 Gold Gains Ground As Traders Prepare For Fed Decision - FXEmpire",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGdCU0dHOGtzVDZQaFRhSEpLVmM4TWhxYklnR1JyMnYxS2U1T0g4NFlUWWxzaGhMS0xSTkhNMEJvb0JqemZjakN4VUo2WXdUeVZXNFhLR3BZdzZNTXRSbVFBT29pWGVNRnh1OGQ3V0FwUHF2MGNxTVBHSlNtdDgyVkJPM3JOcmJfSWs1V3J0RVUwQjNQaFNPOUQ3eUxudkE1SEFhRHpCc2FxazVXODZXWTd1Zm91bUl2bF",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGdCU0dHOGtzVDZQaFRhSEpLVmM4TWhxYklnR1JyMnYxS2U1T0g4NFlUWWxzaGhMS0xSTkhNMEJvb0JqemZjakN4VUo2WXdUeVZXNFhLR3BZdzZNTXRSbVFBT29pWGVNRnh1OGQ3V0FwUHF2MGNxTVBHSlNtdDgyVkJPM3JOcmJfSWs1V3J0RVUwQjNQaFNPOUQ3eUxudkE1SEFhRHpCc2FxazVXODZXWTd1Zm91bUl2bFU3WjdDdEhXbHR2MW5xMzhSM0dNOElSbU1fNVZPUXc?oc=5",
-      "source": "Google News - Precious Metals",
-      "date": "2026-12-09",
-      "image": "",
-      "category": "central_bank"
-    },
-    {
-      "title": "WisdomTree launches first UCITS ETF combining gold and precious metals - Yahoo! Finance Canada",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOM094TE5FODNtWGRiVFJzd1hQc1BKTHZrWldHZmRpazBtcFM1OEFMNUZlMlJPZ2pHNW92Y1RpdWVTQ3VlN0YwWkpVTXNSakwxeF90TS1UNW8wVnctdVdxSHVvcUdrbV9Yc3kxUHRwM1FJTkNCaTJKNmhmY0hLQVFEeVdpOTdZbzZEa08xZg?oc=5\" target=\"_blank\">WisdomTree launches first UCITS ETF c",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM094TE5FODNtWGRiVFJzd1hQc1BKTHZrWldHZmRpazBtcFM1OEFMNUZlMlJPZ2pHNW92Y1RpdWVTQ3VlN0YwWkpVTXNSakwxeF90TS1UNW8wVnctdVdxSHVvcUdrbV9Yc3kxUHRwM1FJTkNCaTJKNmhmY0hLQVFEeVdpOTdZbzZEa08xZg?oc=5",
+      "title": "WisdomTree launches first UCITS ETF combining gold and precious metals - Yahoo Finance UK",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOWE5VLWNycWNSUnpXdEhHNWRjQzg3MUZVU2lKWGpFQ3FISHBSVFZVRFc2dGk3a2ZNTndjcndCWG9SUjl4c0FGbkdhM0syUVlrVE8zTkZYTUt5a1paSlZaLW1PTzV4cnE0TDdsb0FUTnJkMHg4ZTgwMW5wZWR4ak5aNnBkYVJ3aWplbTdOOA?oc=5\" target=\"_blank\">WisdomTree launches first UCITS ETF c",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWE5VLWNycWNSUnpXdEhHNWRjQzg3MUZVU2lKWGpFQ3FISHBSVFZVRFc2dGk3a2ZNTndjcndCWG9SUjl4c0FGbkdhM0syUVlrVE8zTkZYTUt5a1paSlZaLW1PTzV4cnE0TDdsb0FUTnJkMHg4ZTgwMW5wZWR4ak5aNnBkYVJ3aWplbTdOOA?oc=5",
       "source": "Google News - Precious Metals",
       "date": "2026-12-09",
       "image": "",
@@ -200,76 +317,58 @@
       "category": "geopolitics"
     },
     {
-      "title": "AP looks to turn mineral wealth into \u20b940,000 crore mining powerhouse by 2030\u201331",
-      "description": "Andhra Pradesh targets \u20b940,000 crore APMDC mining revenue by 2030\u201331; Stone Fest 2026 in Visakhapatnam to attract investors for strategic minerals.",
-      "url": "https://timesofindia.indiatimes.com/city/vijayawada/ap-looks-to-turn-mineral-wealth-into-40000-crore-mining-powerhouse-by-203031/articleshow/136570913.cms",
-      "source": "The Times of India",
+      "title": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
+      "description": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
+      "source": "Al Jazeera English",
       "date": "2026-12-08",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136570912/136570912.jpg",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Telangana attracts investments worth \u20b911,536 crore across 34 tourism projects at summit",
-      "description": "Telangana secures \u20b911,536 crore for 34 tourism projects at Invest Telangana Summit 2026, targeting 14,712 jobs; MoUs cover hotels, wellness and eco-tourism.",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-attracts-investments-worth-11536-crore-across-34-tourism-projects-at-summit/articleshow/136570717.cms",
-      "source": "The Times of India",
-      "date": "2026-12-08",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136570717/136570717.jpg",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18648c-1796760716.jpg?resize=1920%2C1440",
       "category": "market"
     },
     {
-      "title": "Markets Are Having a Pop Culture Moment",
-      "description": "Markets in everything, everywhere.\nThe post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense.\n...",
-      "url": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
-      "source": "Awealthofcommonsense.com",
-      "date": "2026-12-08",
-      "image": "https://awealthofcommonsense.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-083032.png",
-      "category": "market"
-    },
-    {
-      "title": "Airport will definitely come up at Hosur, says industries minister",
-      "description": "Tamil Nadu industries minister S Keerthana says Hosur will get an airport; Chennai second airport and expansions at Madurai, Trichy, Tuticorin, Salem planned.",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/airport-will-definitely-come-up-at-hosur-says-industries-minister/articleshow/136570385.cms",
-      "source": "The Times of India",
-      "date": "2026-12-08",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136570384/136570384.jpg",
-      "category": "market"
-    },
-    {
-      "title": "IBIT Loses $120M Even as Bitcoin ETFs Return to Net Inflows",
-      "description": "IBIT stock price prediction hinges on fund demand after BlackRock's ETF lost $120 million while US spot Bitcoin ETFs drew $214 million in net inflows.\nThe post IBIT Loses $120M Even as Bitcoin ETFs Return to Net Inflows appeared first on Bitcoin Foundation.",
-      "url": "https://bitcoinfoundation.org/news/analysis/ibit-loses-120m-even-as-bitcoin-etfs-return-to-net-inflows/",
-      "source": "Bitcoinfoundation.org",
-      "date": "2026-12-08",
-      "image": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/ibit-loses-120m-even-as-bitcoin-etfs-return-to-net-inflows.webp",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Saudi Arabia\u2019s Siemens Deal Is About More Than Just Electricity",
-      "description": "The EUR1.4 billion (USD1.5 billion) deal signed last week between Germany\u2019s Siemens Energy and Saudi Arabia is one of the most important signals in the past few years that the Kingdom has moved decisively back into the West\u2019s sphere of influence, away from th\u2026",
-      "url": "https://oilprice.com/Geopolitics/Middle-East/Saudi-Arabias-Siemens-Deal-Is-About-More-Than-Just-Electricity.html",
-      "source": "OilPrice.com",
-      "date": "2026-12-08",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x900/2026-12-08_xfnpm3itvr.jpg",
-      "category": "currency"
-    },
-    {
-      "title": "Behind Golden Door: The Retreat Those in the Know Swear By",
-      "description": "How a California wellness retreat became a cherished tradition for generations of guests.\nAn invitation to Golden Door often begins with someone insisting you have to go. The California wellness destination inspires the sort of loyalty few places can claim: g\u2026",
-      "url": "https://thechalkboardmag.com/golden-door-wellness-retreat/",
-      "source": "thechalkboardmag.com",
-      "date": "2026-12-08",
-      "image": "https://thechalkboardmag.com/wp-content/uploads/2026/12/Golden-Door-wellness-retrea.webp",
-      "category": "metals"
-    },
-    {
-      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "description": "Tether\u2019s planned investment in Ethena expands their relationship across stablecoin distribution, institutional credit and tokenized gold.",
-      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "description": "GameStop has exited its entire Bitcoin position less than 18 months after its first purchase, selling 3,858 BTC for $328.7 million and settling covered calls.",
+      "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy",
       "source": "Cointelegraph",
       "date": "2026-12-08",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png",
-      "category": "metals"
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BYZMHB4FCTH4X4ZJBGEX15/hi-how-to-buy-bitcoin-gamestop-1280x853.webp",
+      "category": "market"
+    },
+    {
+      "title": "President Trump and Elon Musk Are Circling the Same $16 Trillion MOTHERLODE",
+      "description": "Note: The information provided here or in any related communications is for informational purposes only and should not be considered as financial advice.\nThe post President Trump and Elon Musk Are Circling the Same $16 Trillion MOTHERLODE appeared first on Th\u2026",
+      "url": "https://www.thegatewaypundit.com/2026/12/president-trump-elon-musk-are-circling-same-16-2/",
+      "source": "Thegatewaypundit.com",
+      "date": "2026-12-08",
+      "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/11/oxford-rock-in-glass-1200x630.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Olympic legend Gary Hall Jr warns China could threaten US dominance at LA Olympics in 2028",
+      "description": "Gary Hall Jr. says China's state-backed sports funding dwarfs support for Team USA athletes, warning a loss at Los Angeles 2028 could force a reckoning.",
+      "url": "https://www.foxnews.com/outkick-sports/olympic-legend-gary-hall-jr-warns-china-could-threaten-us-dominance-la-olympics-2028",
+      "source": "Fox News",
+      "date": "2026-12-08",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/team-china-ceremony.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Royal-approved gifts for him and her - including Kate Middleton's favourite handbag and jewellery",
+      "description": "If you're hoping to gift with a touch of royal elegance this festive season, look no further than my guide, featuring exact matches from the Princess of Wales' wardrobe.",
+      "url": "https://www.dailymail.com/news/royals/article-15306015/royal-gift-guide-kate-middleton-favourite-handbag-jewellery.html",
+      "source": "Dailymail.com",
+      "date": "2026-12-08",
+      "image": "https://i.dailymail.co.uk/1s/2026/01/30/14/105968529-0-image-a-83_1769783378485.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "AP allots 200 acres for Rs 47,009 crore data centre in Anakapalli",
+      "description": "Andhra Pradesh allots 200 acres in Anakapalli to Balewadi TechPark for a Rs 47,009 crore, 720 MW hyperscale data centre, creating 2,000 jobs.",
+      "url": "https://timesofindia.indiatimes.com/city/vijayawada/ap-allots-200-acres-for-rs-47009-crore-data-centre-in-anakapalli/articleshow/136571136.cms",
+      "source": "The Times of India",
+      "date": "2026-12-08",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136571134/136571134.jpg",
+      "category": "market"
     },
     {
       "title": "The Christmas Decorations That Defined the 1950s",
@@ -305,105 +404,6 @@
       "source": "Livemint",
       "date": "2026-12-08",
       "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/Gemini_Generated_Image_bwb6fbwb6fbwb6f_17967490393_1796749046881_Lv1H_1796749047070_TAG6_931801c4-2e15-468e-b81f-43d9c7a6d0e9_VKjZ.png",
-      "category": "metals"
-    },
-    {
-      "title": "Crypto\u2019s Deepwater Horizon",
-      "description": "Zero Risk, Total Loss \u2014 and the Run to Hard Assets",
-      "url": "https://dailyreckoning.com/post/cryptos-deepwater-horizon",
-      "source": "Dailyreckoning.com",
-      "date": "2026-12-08",
-      "image": "https://images.ctfassets.net/vha3zb1lo47k/50qElcbp2DoOB5APQvAOXT/71443b8abccf51ad9a487b68567d824c/mr-issue-12-08-26-img-1.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Gold and silver prices are swinging wildly. How should you invest?",
-      "description": "The reversal in gold and silver prices has tested investors\u2019 faith in precious metals. Does the correction signal a loss of their safe-haven appeal, or a reality check after an overheated rally? And how should investors approach them now?",
-      "url": "https://timesofindia.indiatimes.com/toi-plus/wealth/gold-and-silver-prices-are-swinging-wildly-how-should-you-invest/articleshow/136555622.cms",
-      "source": "The Times of India",
-      "date": "2026-12-08",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136555880/136555880.jpg",
-      "category": "metals"
-    },
-    {
-      "title": "Silver outlook 2027: Fed rate signals and a $55 breakout could open the door to a $70 price target for investors broadly",
-      "description": "Silver price outlook for 2027: FXEmpire identifies $50 and $55 as crucial resistance levels, with a decisive breakout potentially opening the way towards $70. Federal Reserve rate signals and industrial demand could influence the recovery.",
-      "url": "https://www.livemint.com/money/personal-finance/silver-outlook-2027-fed-rate-signals-and-a-55-breakout-could-open-the-door-to-a-70-price-target-for-investors-broadly-11796719594641.html",
-      "source": "Livemint",
-      "date": "2026-12-08",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/im-78222517_1760011348404_1796720658185_LtA9_64eb421a-505d-45a4-8e7e-dae61d9ff0a7_mp2f.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Gold subdued as markets await US Fed decision",
-      "description": "Traders price in 95% chance \u200bof 25-bp Fed hike on Wednesday",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-subdued-as-markets-await-us-fed-decision/article71790178.ece",
-      "source": "BusinessLine",
-      "date": "2026-12-08",
-      "image": "https://bl-i.thgim.com/public/incoming/7br2hm/article71790209.ece/alternates/LANDSCAPE_1200/IMG_Gold_bars__wealth_an_2_1_36DT3NB3.jpg",
-      "category": "central_bank"
-    },
-    {
-      "title": "How Amazon Ads Used Human Connection To Unlock Growth",
-      "description": "Marketers often look for growth by finding new audiences. Sometimes the opportunity is already there, hidden by a perception problem. That was the challenge facing Amazon Ads, a winner of Forrester\u2019s B2B North America Summit Return On Integration (ROI) Honors\u2026",
-      "url": "https://www.forrester.com/blogs/how-amazon-ads-used-human-connection-to-unlock-growth/",
-      "source": "Forrester.com",
-      "date": "2026-12-08",
-      "image": "https://go.forrester.com/wp-content/uploads/2026/11/karen-amazon-blog2.png",
-      "category": "market"
-    },
-    {
-      "title": "Luego de casi un mes, la leche en polvo entera cay\u00f3 por debajo de los US$ 4.000",
-      "description": "El evento 123 de Global Dairy Trade Pulse cerr\u00f3 con una nueva baja generalizada en los precios de los productos l\u00e1cteos, donde el retroceso del 5,3% en la leche en polvo entera la llev\u00f3 a perforar nuevamente el piso de los US$ 4.000 por tonelada, un nivel por\u2026",
-      "url": "https://rurales.elpais.com.uy/lecheria/luego-de-casi-un-mes-la-leche-en-polvo-entera-cayo-por-debajo-de-los-us-4-000",
-      "source": "Diario EL PAIS Uruguay",
-      "date": "2026-12-08",
-      "image": "https://imgs.elpais.com.uy/dims4/default/c263fba/2147483647/strip/false/crop/600x450+0+0/resize/1200x900!/quality/90/?url=https%3A%2F%2Fel-pais-uruguay-production-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F49%2F30%2Fa1623eb543cba8d8606a77b0bf62%2Ffonterra-1.jpg",
-      "category": "market"
-    },
-    {
-      "title": "EXCLUSIVE: How Nicholas Hoult Lost Out to Robert Pattinson in Bond Role Battle as Star Turns 37",
-      "description": "As Nicholas Hoult turns 37, RadarOnline.com reveals how the actor lost out on the coveted James Bond role to Robert Pattinson.",
-      "url": "https://radaronline.com/p/nicholas-hoult-lost-james-bond-role-battle-robert-pattinson/",
-      "source": "Radaronline.com",
-      "date": "2026-12-08",
-      "image": "https://media.radaronline.com/brand-img/yFGI2qtvk/0x0/exclusive-how-nicholas-hoult-lost-out-to-robert-pattinson-in-bond-role-battle-as-star-turns-37-1796670470933.jpg",
-      "category": "market"
-    },
-    {
-      "title": "ICE Wants to Deport SF Nursing Professor. Her Fate Could Hinge on Supreme Court Case",
-      "description": "Prof. Ann Lawani has been held at an immigration detention center in Louisiana for months.",
-      "url": "https://www.kqed.org/news/12112740/ice-wants-to-deport-sf-nursing-professor-her-fate-could-hinge-on-supreme-court-case",
-      "source": "KQED",
-      "date": "2026-12-08",
-      "image": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/20261202_SCOTUS3rdCountry_GC-18-KQED_1-4e1fa11c.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-      "description": "Nvidia's credit rating may be the next casualty of the controversy surrounding CEO Jensen Huang.\nS&P Global Ratings put the company's AA rating on CreditWatch with negative implications in late November, on rising management and governance risk, just days aft\u2026",
-      "url": "https://biztoc.com/x/d5f1609440769344",
-      "source": "Biztoc.com",
-      "date": "2026-12-08",
-      "image": "https://cdn.biztoc.com/d5f1609440769344_s.webp",
-      "category": "market"
-    },
-    {
-      "title": "19 JU HoDs, alumni write to VC, demand rollback of no-robe diktat",
-      "description": "Jadavpur University HoDs and alumni urge VC to revoke EC decision replacing the saffron convocation robe with uttariyas, citing statute and heritage concerns.",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/19-ju-hods-alumni-write-to-vc-demand-rollback-of-no-robe-diktat/articleshow/136570908.cms",
-      "source": "The Times of India",
-      "date": "2026-12-08",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136570907/136570907.jpg",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Faking love, autorickshaw driver burgles BCom student\u2019s house in Bengaluru, takes gold, cash worth Rs 44 lakh to clear debts",
-      "description": "Bengaluru auto driver Suresh arrested for burglarizing a BCom student\u2019s home after gaining trust; police recovered gold and cash worth Rs 44.1 lakh.",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/faking-love-autorickshaw-driver-burgles-bcom-students-house-in-bengaluru-takes-gold-cash-worth-rs-44-lakh-to-clear-debts/articleshow/136570898.cms",
-      "source": "The Times of India",
-      "date": "2026-12-08",
-      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136570897/136570897.jpg",
       "category": "metals"
     }
   ],
@@ -559,17 +559,17 @@
       "platinum_usd_oz": 1379.15
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "week": "2026-W50",
-      "gold_10g": 114186.95,
-      "silver_kg": 139869.74,
-      "platinum_g": 4162.11,
-      "gold_usd_oz": 3832.3,
-      "silver_usd_oz": 46.94,
-      "platinum_usd_oz": 1396.87
+      "gold_10g": 113618.77,
+      "silver_kg": 139301.6,
+      "platinum_g": 4135.77,
+      "gold_usd_oz": 3814.79,
+      "silver_usd_oz": 46.77,
+      "platinum_usd_oz": 1388.6
     }
   ],
-  "timestamp": "2026-12-10T02:58:53.420477+05:30",
+  "timestamp": "2026-12-10T05:45:47.191954+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
