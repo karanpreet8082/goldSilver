@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-16T04:28:56.882869",
+      "timestamp": "2026-12-16T06:04:17.778221",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-16T04:28:56.952623",
+      "timestamp": "2026-12-16T06:04:17.837520",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-16T04:28:57.054854",
+      "timestamp": "2026-12-16T06:04:17.895732",
       "source": "rule-based"
     }
   },
@@ -137,31 +137,31 @@
   },
   "news": [
     {
-      "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
-      "description": "",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
+      "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+      "description": "The rupee fell 11 paise to 92.10 against the US dollar in Wednesday trading, after reaching a nine-month high Tuesday on hopes for an India-US interim trade agreement. A stronger dollar and crude prices weighed on the currency, while foreign inflows limited losses. Brent was USD 84.02 a barrel and t",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-in-early-trade/articleshow/136778000.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-16",
       "image": "",
-      "category": "central_bank"
+      "category": "currency"
     },
     {
-      "title": "Dollar holds ground as traders brace for more rate rises",
-      "description": "The dollar stayed high as inflation data reinforced expectations of a January Fed hike. Investors awaited decisions from three central banks in Europe and Japan later this week. Fed futures signaled a hike, while Williams said inflation might take longer to ease. The yen was steady; Australian and N",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-as-traders-brace-for-more-rate-rises/articleshow/136775599.cms",
+      "title": "Data Patterns among 5 companies to raise dividend per share for three straight years",
+      "description": "Five Nifty 500 companies, including Abbott India and Bharti Hexacom, have increased their dividend per share every year from 2024 to 2026, rewarding shareholders with steadily rising payouts.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-16",
       "image": "",
-      "category": "central_bank"
+      "category": "geopolitics"
     },
     {
-      "title": "Gold eases on prospects of further Fed rate hikes",
-      "description": "Gold prices fell on Wednesday as expectations of more Federal Reserve rate increases weakened demand for non-yielding bullion. Spot gold dropped 0.5% to $3,686.46 per ounce, while US futures declined 0.8% to $3,708.20. A firm dollar near a 21-month high and persistent inflation concerns strengthened",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms",
+      "title": "\u200bJefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+      "description": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several ex",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-16",
       "image": "",
-      "category": "central_bank"
+      "category": "currency"
     },
     {
       "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Rebounds As Dollar Retreats From Yearly Highs - FXEmpire",
@@ -171,6 +171,60 @@
       "date": "2026-12-16",
       "image": "",
       "category": "currency"
+    },
+    {
+      "title": "Warnings Mount Over America\u2019s Unprecedented Financial and Infrastructure Bet on Artificial Intelligence",
+      "description": "Growing signs of strain in the artificial-intelligence build-out include slowing construction at some data centers, soaring default risks, rising interest rates and more cautious backers, according to a Dec. 10 report by The Wall Street Journal. A data-center\u2026",
+      "url": "https://www.naturalnews.com/2026-12-15-warnings-mount-over-america-bet-artificial-intelligence.html",
+      "source": "Naturalnews.com",
+      "date": "2026-12-15",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/artificial-intelligence-investment-ai-infrastructure-spending-ai-data-centers-7968-0e156967-original.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3",
+      "description": "Sharp decline in reported gold imports in 7 months of FY27 highlights the efficacy of the government's taxation policy on gold, but the sharp increase in unofficial gold imports masks its weakness",
+      "url": "https://www.business-standard.com/finance/personal-finance/11-gold-duty-hike-backfires-unofficial-imports-estimated-at-6-bn-in-q3-126121500313_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-15",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/23/full/1795412225-6287.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "India\u2019s trade push: Major deals sealed under Modi",
+      "description": "India has implemented trade deals with US, Canada, Britain, New Zealand and Oman. Here are some details of the major agreements sealed under Modi.",
+      "url": "https://www.thehindubusinessline.com/economy/indias-trade-push-major-deals-sealed-under-modi/article71816587.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-15",
+      "image": "https://bl-i.thgim.com/public/incoming/xs4jfe/article71816621.ece/alternates/LANDSCAPE_1200/2025-08-29T062537Z_604750778_RC2TGGAJYC29_RTRMADP_3_JAPAN-INDIA.JPG",
+      "category": "market"
+    },
+    {
+      "title": "Ora Banda Mining Shares Rebound 5% As Investors Return After 1 Million-Ounce Little Gem Maiden Gold Resource",
+      "description": "Ora Banda Mining shares rose nearly 5% on the ASX after falling a day earlier, with investors continuing to assess a new 1 million-ounce resource estimate at Little Gem.",
+      "url": "https://www.ibtimes.com.au/ora-banda-shares-rebound-little-gem-gold-resource-1880514",
+      "source": "Ibtimes.com.au",
+      "date": "2026-12-15",
+      "image": "https://d.ibtimes.com.au/en/full/1896249/ora-banda-mining-shares-slip-378-gold-prices-retreat.jpg?w=1600&h=900&l=49&t=44&q=88&f=e994176a42efa5c44ae658f828839770",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Rupee rises 15 paise to 92.02 against US dollar; India-US trade deal lifts sentiment",
+      "description": "The rupee strengthened 15 paise to 92.02 per dollar in early Tuesday trade, buoyed by inflows, softer crude prices and optimism surrounding the India-US trade agreement. The deal reduced uncertainty after negotiations and may support investment and equity inf\u2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rises-15-paise-to-92-02-against-us-dollar-india-us-trade-deal-lifts-sentiment/articleshow/136746762.cms",
+      "source": "The Times of India",
+      "date": "2026-12-15",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136746781/136746781.jpg",
+      "category": "currency"
+    },
+    {
+      "title": "Australia's central bank offloads half of its gold reserves in preparation for major market disruption",
+      "description": "The Reserve Bank converted the $7.2billion proceeds into foreign currencies,",
+      "url": "https://www.dailymail.com/news/article-16369995/australia-gold-rba-reserve-bank.html",
+      "source": "Dailymail.com",
+      "date": "2026-12-15",
+      "image": "https://i.dailymail.com/1s/2026/12/15/03/113092199-0-image-a-10_1797306954379.jpg",
+      "category": "central_bank"
     },
     {
       "title": "Sensex, Nifty rise as India-US trade deal lifts investor sentiment",
@@ -191,39 +245,57 @@
       "category": "metals"
     },
     {
-      "title": "Statements taken from 16 in Sri Semantan gold investment probe",
-      "description": "Another 11 individuals are expected to be brought to court for remand applications today.",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/15/statements-taken-from-16-in-sri-semantan-gold-investment-probe",
-      "source": "Free Malaysia Today",
+      "title": "Texas Purchases $500 Million In Gold Bars For State Reserve Fund Days Before Comptroller Transitions Office",
+      "description": "Texas bought nearly $500 million in gold bars using money from its rainy day fund, the reserve the state draws on to cover budget shortfalls, according to Bloomberg. Outgoing Comptroller Don Huffines directed the Texas Treasury Safekeeping Trust Co., which ma\u2026",
+      "url": "https://www.naturalnews.com/2026-12-15-texas-purchases-gold-bars-state-reserve-fund.html",
+      "source": "Naturalnews.com",
       "date": "2026-12-15",
-      "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/08/fb643bf5-784c-4bca-9d95-0f3521484ddc-DATUK-RUSDI-MOHD-ISA-bernama-pic-210826.webp",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/texas-gold-purchase-economic-stabilization-fund-texas-bullion-depository-7984-22a8f325-original.jpg",
       "category": "metals"
     },
     {
-      "title": "Asian stocks near 3-week low as Oracle results fail to ease AI concerns",
-      "description": "MSCI's Asia-Pacific index fell 1.4% to its lowest since November 25, while South Korea's Kospi dropped 2.4%; Nvidia's 3.1% decline dragged Wall Street lower overnight",
-      "url": "https://www.business-standard.com/markets/news/asian-stocks-near-3-week-low-as-oracle-results-fail-to-ease-ai-concerns-126121500119_1.html",
-      "source": "Business Standard",
+      "title": "BRICS nations quietly race to stockpile critical supplies as global systems buckle under the weight of Western sanctions, supply chain fragility",
+      "description": "The old world is collapsing, not with a bang but with the silent grinding of supply chains that can no longer deliver grain, medicine, or fuel. Sergei Shoigu, Secretary of the Security Council of Russia, has revealed what many insiders already suspect: the gl\u2026",
+      "url": "https://www.naturalnews.com/2026-12-15-brics-nations-quietly-race-to-stockpile-critical-supplies-as-global-systems-buckle.html",
+      "source": "Naturalnews.com",
       "date": "2026-12-15",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-01/04/full/1767499942-1329.jpg",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/BRICS_heads_of_state_and_government_hold_hands_ahead_of_the_2014_G-20_summit_in_Brisbane_Australia_Agencia_Brasil.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Alcohol-free mouthwash offers a gentler way to maintain fresh breath and optimal oral health",
+      "description": "For decades, the burning sensation of alcohol-based mouthwash has been associated with fresh breath and a clean mouth. However, many consumers looking for a more comfortable oral care experience are increasingly turning to alcohol-free mouthwash. These gentle\u2026",
+      "url": "https://www.naturalnews.com/2026-12-15-no-alcohol-mouthwash-fresh-breath-oral-health.html",
+      "source": "Naturalnews.com",
+      "date": "2026-12-15",
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/Bathroom-Clean-Teeth-Toothbrush-Brushing-Face-Mirror.jpg",
       "category": "market"
     },
     {
-      "title": "Under The Hood: How Tinkering With Classic Cars Rewired Viet Anh Do\u2019s Fighting Mindset",
-      "description": "The Kiwi-Vietnamese's obsession has reshaped his strategy ahead of ONE Fight Night 50 on December 18.",
-      "url": "https://www.onefc.com/features/under-the-hood-how-tinkering-with-classic-cars-rewired-viet-anh-dos-fighting-mindset/",
-      "source": "Onefc.com",
-      "date": "2026-12-15",
-      "image": "https://s.yimg.com/lo/mysterio/api/a04267d613aa9dca4abd3b6ef5d93c662084b2f8dae55bf0aa9a76dee8ca5f00/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fone_championship_articles_385%2Fbe3bc345b3543f9810519c630d4cdfae.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Markets end in red; Sensex falls 143 points, Nifty slips 31 points to 25,901",
-      "description": "Indian shares are likely to open higher after the announcement of the India-US trade agreement lifted investor sentiment. GIFT Nifty indicated a posi",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-15-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136745371.cms",
+      "title": "Gold price prediction today: Where is gold headed? Check December 15, 2026 outlook",
+      "description": "Gold price prediction today: Gold is expected to trade with a bearish bias amid choppy and volatile market conditions, as the US Dollar Index could extend its rally towards 107. The metal may find some support if technology stocks come under pressure. However\u2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-15-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/136747783.cms",
       "source": "The Times of India",
       "date": "2026-12-15",
-      "image": "https://static.toiimg.com/photo/msid-33550531/33550531.jpg",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136747848/136747848.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Gold, silver recover after sharp fall; US inflation data in focus",
+      "description": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near \u20b91,26,300 per 10 gram, while silver futures were trading near \u20b91,49,400 per kg",
+      "url": "https://www.business-standard.com/markets/commodities/gold-silver-recover-after-sharp-fall-us-inflation-data-in-focus-126121500301_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-15",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-04/07/full/1775547627-738.jpeg",
+      "category": "inflation"
+    },
+    {
+      "title": "MFs offload \u20b97,543 cr of HDFC, buy Mahanadi Coalfields, Reliance Industries",
+      "description": "Domestic funds also sold ICICI Bank, Bharti Airtel and SBI, while Reliance Industries and TCS were among their biggest purchases amid a sharp market rally",
+      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-15",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-09/16/full/1758045091-4556.jpg",
       "category": "market"
     },
     {
@@ -245,166 +317,94 @@
       "category": "central_bank"
     },
     {
-      "title": "MFs offload \u20b97,543 cr of HDFC, buy Mahanadi Coalfields, Reliance Industries",
-      "description": "Domestic funds also sold ICICI Bank, Bharti Airtel and SBI, while Reliance Industries and TCS were among their biggest purchases amid a sharp market rally",
-      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html",
-      "source": "Business Standard",
+      "title": "Big Bash's Indian showcase just the beginning as investors circle",
+      "description": "Cricket Australia is hailing Saturday's Big Bash League match between the Melbourne Renegades and the Perth Scorchers in Chenni a success as it attempts to lure Indian investment via privatisation.",
+      "url": "https://www.abc.net.au/news/2026-12-15/big-bash-indian-move-a-success-as-privatisation-looms/107502908",
+      "source": "ABC News (AU)",
       "date": "2026-12-15",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-09/16/full/1758045091-4556.jpg",
+      "image": "https://live-production.wcms.abc-cdn.net.au/1ca83fe22f4ee6585f6f48fd08c1065a?impolicy=wcms_crop_resize&cropH=2512&cropW=4466&xPos=0&yPos=233&width=862&height=485",
       "category": "market"
     },
     {
-      "title": "Gold, copper, nickel: Why commodity prices dipped in 2026, and outlook 2027",
-      "description": "The last 6 months have been more pronounced with lead prices dropping around 5 per cent (till December 14), nickel (down 14 per cent), aluminium (15 per cent), copper (11 per cent), tin (21 per cent).",
-      "url": "https://www.business-standard.com/markets/news/gold-copper-nickel-why-commodity-prices-dipped-in-2026-and-outlook-2027-126121500111_1.html",
-      "source": "Business Standard",
+      "title": "Under the IMF condition, the government is prepared to abolish the Rs. 70 diesel subsidy from January",
+      "description": "An official has stated that the government is planning to abolish the Rs. 70 subsidy provided per liter of diesel starting next month, complying with the condition imposed by the International Monetary Fund (IMF) to maintain cost-reflective pricing.\r\n<!--goss\u2026",
+      "url": "https://english.gossiplankanews.com/2026/12/under-imf-condition-government-is.html",
+      "source": "Gossiplankanews.com",
       "date": "2026-12-15",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-11/26/full/1764172580-5483.jpg",
-      "category": "metals"
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_v17gnC2OabnBSZB5pCE9L1Izw6WXNJVMz42CRBMeCIo7aoCgYOUd2W3-CHiRXhpU1TA28fm4w0XdJfKPhA00ba7T4CusPoTiw-wsPSlfNt7OXYzHFOjx5JA6w8DYT1B3Y_yH4UsIOqWcZ9L_54wrc0Z5zsB6OTnPOCbw=w1200-h675-p-k-no-nu",
+      "category": "central_bank"
     },
     {
-      "title": "Lance Wiggs to remain with Punakaiki Fund after motor neurone disease diagnosis",
-      "description": "Wiggs will progressively relinquish company directorships as his health requires.",
-      "url": "https://www.nzherald.co.nz/business/lance-wiggs-to-remain-with-punakaiki-fund-after-motor-neurone-disease-diagnosis/4IYVRREGCVARFDSZF7AITSEVAQ/",
-      "source": "New Zealand Herald",
-      "date": "2026-12-15",
-      "image": "https://www.nzherald.co.nz/resizer/v2/2U7EB32BQRJFJJ52USTOTYW4LY.jpg?auth=229c2e1e308b88c3024a0730b0d35d7947c64be16a1936728445d9c41f319fb0",
-      "category": "currency"
-    },
-    {
-      "title": "G20 summit exposes global divisions on AI, trade and Ukraine as Trump hosts leaders in Florida",
-      "description": "Global leaders opened the G20 summit in Florida, revealing divisions over artificial intelligence, trade and Ukraine. Chinese President Xi Jinping opposed protectionism, while European leaders urged Russia to end the war in Ukraine. U.S. and Chinese officials\u2026",
-      "url": "https://m.economictimes.com/news/international/world-news/g20-summit-exposes-global-divisions-on-ai-trade-and-ukraine-as-trump-hosts-leaders-in-florida/articleshow/136746190.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-15",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-81600,resizemode-75,msid-136746190/news/international/world-news/g20-summit-exposes-global-divisions-on-ai-trade-and-ukraine-as-trump-hosts-leaders-in-florida.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "India-US trade deal impact: Gokaldas, Avanti, Apex Frozen zoom up to 15%",
-      "description": "Analysts say India's relatively competitive tariff rate would improve its sourcing competitiveness, encouraging US textile retailers to shift incremental orders to India.",
-      "url": "https://www.business-standard.com/markets/news/india-us-trade-deal-impact-gokaldas-avanti-apex-frozen-zoom-up-to-15-126121500225_1.html",
-      "source": "Business Standard",
-      "date": "2026-12-15",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/06/full/1793949532-9782.jpeg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "'IPL is not going anywhere': Former India cricketer reacts to overseas player exodus",
-      "description": "Former India all-rounder Irfan Pathan has backed the IPL amid concerns over overseas players opting for the PSL, insisting the Indian league will continue to grow stronger. Calling the IPL a \u201cshark\u201d among T20 competitions, Pathan highlighted its financial str\u2026",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-is-not-going-anywhere-former-india-cricketer-reacts-to-overseas-player-exodus/articleshow/136746099.cms",
+      "title": "\u2018Who runs the world?\u2019 Ursula von der Leyen\u2019s Beyonc\u00e9 moment with Giorgia Meloni and Japanese PM Sanae Takaichi steals the show at G20",
+      "description": "At the Miami G20 summit, Ursula von der Leyen shared a photo with Giorgia Meloni and Takaichi, pairing the image of the three leaders with a Beyonc\u00e9 song reference. Their meetings covered artificial intelligence, trade tensions, international security and the\u2026",
+      "url": "https://timesofindia.indiatimes.com/etimes/trending/who-runs-the-world-ursula-von-der-leyens-beyonc-moment-with-giorgia-meloni-and-japanese-pm-sanae-takaichi-steals-the-show-at-g20/articleshow/136747865.cms",
       "source": "The Times of India",
       "date": "2026-12-15",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136746216/136746216.jpg",
-      "category": "market"
-    },
-    {
-      "title": "What does the interim India-US trade deal mean for India? 12 key FAQs answered",
-      "description": "India and the United States have formally signed an interim bilateral trade agreement, setting the stage for improved market access for Indian exporters",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/what-does-the-interim-india-us-trade-deal-mean-for-india-12-key-faqs-answered/articleshow/136746102.cms",
-      "source": "The Times of India",
-      "date": "2026-12-15",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136746204/136746204.jpg",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Merry Christmas, Now Train Your Replacement: Leaked Kroger Docs Expose 'Reverse Shadowing' Plan",
-      "description": "Merry Christmas, Now Train Your Replacement: Leaked Kroger Docs Expose 'Reverse Shadowing' Plan\n\n Kroger employees at the grocer's regional accounting center in Nashville are spending the holidays teaching contractors to do their jobs, according to internal d\u2026",
-      "url": "https://www.zerohedge.com/political/merry-christmas-now-train-your-replacement-leaked-kroger-docs-expose-reverse-shadowing",
-      "source": "Zerohedge.com",
-      "date": "2026-12-15",
-      "image": "https://cms-next.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/Beaming%20man%20reaches%20for%20red-bowed%20binder.png?itok=eKZea2Up",
-      "category": "market"
-    },
-    {
-      "title": "RBI faces twin pressure as inflation tops 6%, trade gap hits record",
-      "description": "India's inflation stayed above the RBI's 6 per cent upper tolerance limit for a second month in November, while the record trade deficit added to concerns amid expectations of further rate hikes",
-      "url": "https://www.business-standard.com/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html",
-      "source": "Business Standard",
-      "date": "2026-12-15",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/14/full/1797217212-6904.jpg",
-      "category": "central_bank"
-    },
-    {
-      "title": "US Overhauls H-1B Wage Rules to Raise Minimum Foreign Worker Pay",
-      "description": "The US is replacing its 2005 wage formula next February, raising mandatory pay floors across all four wage levels for H-1B, H-1B1, E-3, EB-2, and EB-3 applicants.\nThe post US Overhauls H-1B Wage Rules to Raise Minimum Foreign Worker Pay appeared first on Trak\u2026",
-      "url": "https://trak.in/stories/us-overhauls-h1b-wage-rules-minimum-foreign-worker-pay/",
-      "source": "Trak.in",
-      "date": "2026-12-15",
-      "image": "https://trak.in/stories/wp-content/uploads/2026/12/images-2026-12-11t122512-621.webp",
-      "category": "market"
-    },
-    {
-      "title": "2026 RAND Wrap-Up: Research That Defined Our Year",
-      "description": "For almost 80 years, RAND has helped leaders make decisions in the face of turmoil, technological change, and deep uncertainty. Here is how we brought clarity and evidence to some of the defining policy challenges of 2026.",
-      "url": "https://www.rand.org/pubs/commentary/2026/12/2026-rand-wrap-up-research-that-defined-our-year.html",
-      "source": "Rand.org",
-      "date": "2026-12-15",
-      "image": "https://www.rand.org/pubs/commentary/2026/12/2026-rand-wrap-up-research-that-defined-our-year/jcr:content/par/teaser.aspectfit.0x280.jpg/1.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Montana Woman Beat a $140,000 Back Surgery Bill After Her Insurer Paid Only $2,800 of the Hospital Charges",
-      "description": "After UnitedHealthcare paid only $2,800 toward Kathy Brown's back surgery, Benefis billed her nearly $140,000. A review found billing concerns, and the balance was ultimately eliminated.",
-      "url": "https://www.medicaldaily.com/montana-woman-back-surgery-bill-insurance-dispute-482393",
-      "source": "Medical Daily",
-      "date": "2026-12-15",
-      "image": "https://d.medicaldaily.com/en/full/489817/montana-woman-wins-fight-over-140000-back-surgery-bill.jpg?w=1600&h=900&q=88&f=2a6498de51d5104bd4ccb480fc4c5323",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136748020/136748020.jpg",
       "category": "geopolitics"
     },
     {
-      "title": "You Can Buy GTA 6\u2019s Snap Gun on Amazon. Just Not in the US.",
-      "description": "GTA has a habit of making you want things you probably hadn't considered five minutes earlier. A sports car? Sure. A waterfront mansion? Obviously. Yasmani's Snap Gun, a little trigger-operated tool for picking locks? Apparently, GTA 6 has me looking those up\u2026",
-      "url": "https://www.yankodesign.com/2026/12/14/you-can-buy-gta-6s-snap-gun-on-amazon-just-not-in-the-us/",
-      "source": "Yanko Design",
+      "title": "Universities warn of \u20ac24m hit as student-visa refusal rates rise",
+      "description": "There's been a steep increase in the rate of visa refusals for international students, according to new data released to RT\u00c9's Prime Time",
+      "url": "https://www.rte.ie/news/primetime/2026/1215/1602910-universities-warn-of-24m-hit-as-student-visa-refusal-rates-rise/",
+      "source": "RTE",
       "date": "2026-12-15",
-      "image": "https://www.yankodesign.com/images/design_news/2026/12/you-can-buy-gta-6s-snap-gun-on-amazon-just-not-in-the-us/gta_snap_gun_1.jpeg",
+      "image": "https://www.rte.ie/images/00258414-1600.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Unhappy G20 family gathers around Trump, leader of the free world and owner of the golf course",
+      "description": "Dignitaries walked a fine line between flattering their host and voicing their concerns for the future",
+      "url": "https://www.irishtimes.com/world/us/2026/12/15/unhappy-g20-family-gathers-around-trump-leader-of-the-free-world-and-owner-of-the-golf-course/",
+      "source": "The Irish Times",
+      "date": "2026-12-15",
+      "image": "https://www.irishtimes.com/resizer/v2/J4AG7PHWDNB2YGKBF4XD3O75WQ.jpg?auth=c6874afbed32fcf0ead3ed8abf30162aa7daba5bb52a92598d812cf791687310&smart=true&width=1600&height=900",
       "category": "market"
     },
     {
-      "title": "Bank of Japan set to hike rates to 31-year high, signal more to come",
-      "description": "TOKYO, Dec 15 : The Bank of Japan is set to raise interest rates to a 31-year high on Friday and stress that financial conditions remain loose, signaling scope for further rate hikes next year to prevent inflation from overshooting its 2 per cent target.The m\u2026",
-      "url": "https://www.channelnewsasia.com/business/bank-japan-set-hike-rates-31-year-high-signal-more-come-6716546",
-      "source": "CNA",
+      "title": "Study Links Microplastics to Altered Immune Response to Allergens in Mouse Model",
+      "description": "Researchers have published findings indicating that polyethylene terephthalate (PET) microplastics can linger in lung tissue and alter immune responses when combined with common allergens, according to a study led by the Medical University of Vienna. The rese\u2026",
+      "url": "https://www.naturalnews.com/2026-12-15-study-links-microplastics-altered-immune-response-allergens.html",
+      "source": "Naturalnews.com",
       "date": "2026-12-15",
-      "image": "https://dam.mediacorp.sg/image/upload/s--YPN4K6Di--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-15T022949Z_1_LYNXNPEMBE06S_RTROPTP_3_JAPAN-BOJ-REPORT.JPG?itok=QTnYnbaW",
-      "category": "central_bank"
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/pet-microplastics-airway-inflammation-ragweed-pollen-8018-88062079-original.jpg",
+      "category": "market"
     },
     {
-      "title": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario",
-      "description": "Politics can move markets because Washington, D.C. sets the rules that shape corporate profits, including taxes, regulation, trade policy, and government spending. That's why investors monitor federal elections closely.\nOn Nov. 3, the Democrats dominated the \u2026",
-      "url": "https://biztoc.com/x/dc925a031e6215bc",
-      "source": "Biztoc.com",
+      "title": "Large study suggests phone bans in schools improve academic results",
+      "description": "Schools with strict bans saw maths and reading scores improve",
+      "url": "https://www.irishtimes.com/ireland/education/2026/12/15/large-study-suggests-phone-bans-in-schools-improve-academic-results/",
+      "source": "The Irish Times",
       "date": "2026-12-15",
-      "image": "https://cdn.biztoc.com/dc925a031e6215bc_s.webp",
-      "category": "central_bank"
+      "image": "https://www.irishtimes.com/resizer/v2/DBIWSWVWCRFSFM2VC26ZUPQK7M.jpg?auth=2945dd2132cdaf7dc83b37d58d771ef6839f7f699fcc27ab5daddfa0a9fb8388&smart=true&width=1600&height=900",
+      "category": "market"
     },
     {
-      "title": "7 Solar Facts Every New Policymaker Needs to Know",
-      "description": "The 2026 midterm elections brought a wave of new state and federal lawmakers who campaigned specifically on addressing the rising cost of electricity. The candidates who championed solar and storage now have an opportunity to use America\u2019s fastest, most affor\u2026",
-      "url": "https://cleantechnica.com/2026/12/14/7-solar-facts-every-new-policymaker-needs-to-know/",
-      "source": "CleanTechnica",
+      "title": "NY City Bans Surveillance Pricing; NY State Could Soon Follow",
+      "description": "New York City has a new law banning businesses from using surveillance, or personalized, pricing to charge different people different prices for the same goods and services. The law prohibits businesses from using algorithms and personal data, including an in\u2026",
+      "url": "https://www.insurancejournal.com/news/east/2026/12/15/895847.htm",
+      "source": "Insurance Journal",
       "date": "2026-12-15",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/US-Solar-Power-Annual-Additions-vs-Other-Sources.png",
-      "category": "central_bank"
+      "image": "https://www.insurancejournal.com/app/uploads/2026/12/customer-relationship-concept-Depositphotos_749954858_L.jpg",
+      "category": "market"
     },
     {
-      "title": "Engineers unlock precious metals from e-waste using liquid metal, light and water - EurekAlert!",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OQWVuSWFfZlRucUZRQ2F2Y25nY05aSUhqeXJSMzNveEtsWk1XUVRreFhXSGQxa2dWLXRmXzFUWkl5XzlNb0hoOXBNWVdtbWl4a09rQi1Ib282cDBt?oc=5\" target=\"_blank\">Engineers unlock precious metals from e-waste using liquid metal, light and water</a>&nbsp;&nbsp;<font ",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OQWVuSWFfZlRucUZRQ2F2Y25nY05aSUhqeXJSMzNveEtsWk1XUVRreFhXSGQxa2dWLXRmXzFUWkl5XzlNb0hoOXBNWVdtbWl4a09rQi1Ib282cDBt?oc=5",
-      "source": "Google News - Precious Metals",
+      "title": "Kevin Warsh\u2019s defiant rate hike: a signal of Trump\u2019s lame-duck presidency",
+      "description": "Fed chair had been handpicked by Trump for one purpose: to reduce interest rates",
+      "url": "https://www.irishtimes.com/business/2026/12/15/kevin-warshs-defiant-rate-hike-a-signal-of-trumps-lame-duck-presidency/",
+      "source": "The Irish Times",
       "date": "2026-12-15",
-      "image": "",
-      "category": "metals"
+      "image": "https://www.irishtimes.com/resizer/v2/V6JAQ5YS6TCBIATAK2OEPVBH6Q.jpg?auth=18bec8d2098b6c84b5120b51f39660790d6c99bf16a6818251479c6060b35245&smart=true&width=1600&height=900",
+      "category": "geopolitics"
     },
     {
-      "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVQ4WFNEUlBWNXhlNGFNa1RxWFJYOEJfcEh1blRGazhGS0pCVUwycnpNOEhpeUFlc1hWUnU2Vm1uRllVRnUtVGJoZnpOanZSME9RcUFiWnd2M1M2amhuQmNWSF9DM19CbTBoS1czMXNlTTYtejQtM2ZFc1NuRGt4MzMzNFVyckhPZmRETlBwWnFIZjFfbGMwU1FKd2IyZC1TOGE4M1ZpaWNzcHlTRzEwdUU4ZG8zWlFVR1",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVQ4WFNEUlBWNXhlNGFNa1RxWFJYOEJfcEh1blRGazhGS0pCVUwycnpNOEhpeUFlc1hWUnU2Vm1uRllVRnUtVGJoZnpOanZSME9RcUFiWnd2M1M2amhuQmNWSF9DM19CbTBoS1czMXNlTTYtejQtM2ZFc1NuRGt4MzMzNFVyckhPZmRETlBwWnFIZjFfbGMwU1FKd2IyZC1TOGE4M1ZpaWNzcHlTRzEwdUU4ZG8zWlFVR1FjUnZybm1IRTJzUXc?oc=5",
-      "source": "Google News - Precious Metals",
+      "title": "Banning Open-Source AI Will Turn America Into a Collapsing Prison State",
+      "description": "The Road To a Collapsing Prison State The United States government\u2019s drive to ban open-source AI models is the latest and most dangerous chapter in a systematic campaign to deny Americans access to the world\u2019s best technology. This is not about safety or nati\u2026",
+      "url": "https://www.naturalnews.com/2026-12-15-banning-open-source-ai-america-prison-state.html",
+      "source": "Naturalnews.com",
       "date": "2026-12-15",
-      "image": "",
-      "category": "currency"
+      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/open-source-ai-ai-regulation-first-amendment-ai-speech-8009-58be23d4-original.jpg",
+      "category": "market"
     }
   ],
   "history": [
@@ -569,7 +569,7 @@
       "platinum_usd_oz": 1366.36
     }
   ],
-  "timestamp": "2026-12-16T09:58:57.062887+05:30",
+  "timestamp": "2026-12-16T11:34:17.906894+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
