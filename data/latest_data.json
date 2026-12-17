@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-17T15:57:14.323124",
+      "timestamp": "2026-12-17T18:00:27.921047",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-17T15:57:14.389212",
+      "timestamp": "2026-12-17T18:00:27.983719",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-17T15:57:14.452666",
+      "timestamp": "2026-12-17T18:00:28.043221",
       "source": "rule-based"
     }
   },
@@ -137,8 +137,17 @@
   },
   "news": [
     {
-      "title": "Why US stocks are rising: Nasdaq, S&amp;P 500 surge 1% at open as chip stocks extend rally",
-      "description": "US stocks opened higher on Thursday as a rally in semiconductor shares extended for a second session following a recent selloff. The Dow Jones, S&amp;P 500 and Nasdaq gained at the opening bell, while investors monitored US Commerce Secretary Howard Lutnick's ongoing testimony before the Senate Bank",
+      "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+      "description": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain. Eurozone activity was slowing, while November inflation reached 3.7%, above the bank's 2% target. Oil p",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
+      "source": "Economic Times Markets",
+      "date": "2026-12-17",
+      "image": "",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip stocks extend rally",
+      "description": "US stocks rallied on Thursday, with the S&amp;P 500 and Nasdaq gaining over 2% as semiconductor shares extended their recovery. Nvidia surged 8.5%, while investors tracked Commerce Secretary Howard Lutnick's Senate testimony on chip exports to China. Moderna jumped on positive cancer vaccine trial r",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-17",
@@ -149,15 +158,6 @@
       "title": "India-EU FTA: Key concessions, safeguards &amp; opportunities for India from the \u2018mother of all trade deals\u2019",
       "description": "India and the European Union signed a landmark free trade agreement, granting preferential access across 97% of India's tariff lines. The deal offers zero tariffs on 91% of Indian exports from Day 1, while opening opportunities across manufacturing, agriculture and services.",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms",
-      "source": "Economic Times Markets",
-      "date": "2026-12-17",
-      "image": "",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
-      "description": "The Bank of England held its benchmark interest rate at 4%, surprising economists who expected another hike. Easing energy prices have reduced inflation concerns amid geopolitical tensions.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-17",
       "image": "",
@@ -180,6 +180,51 @@
       "date": "2026-12-17",
       "image": "",
       "category": "supply_demand"
+    },
+    {
+      "title": "First Majestic Silver Stock Plunges After $2.6 Billion Endeavour Deal Sparks Fears Of Heavy Share Dilution",
+      "description": "First Majestic Silver shares fell nearly 11% after the Canadian miner agreed to acquire Endeavour Silver for about $2.6 billion in an all-stock deal that would significantly increase its share count.",
+      "url": "https://www.ibtimes.com.au/first-majestic-shares-fall-endeavour-silver-deal-1880707",
+      "source": "Ibtimes.com.au",
+      "date": "2026-12-16",
+      "image": "https://d.ibtimes.com.au/en/full/1897709/first-majestic-silver-stock-plunges-after-26-billion-endeavour-deal.jpg?w=1600&h=900&q=88&f=5d426c92cb84703ef540db4429f36f55",
+      "category": "metals"
+    },
+    {
+      "title": "The Trump Family Has Lost an Inconceivable Amount of Money in the Crypto World in 2026",
+      "description": "It's basically safest to assume that any crypto venture associated with Trump in any way is now hovering somewhere near worthless.",
+      "url": "https://www.jezebel.com/trump-family-crypto-losses-2026-eric-trump-donald-trump-jr-american-bitcoin-investors-price-billions-world-liberty-financial",
+      "source": "Jezebel",
+      "date": "2026-12-16",
+      "image": "https://img.pastemagazine.com/wp-content/juploads/2026/07/trump-crypto-main.jpg",
+      "category": "market"
+    },
+    {
+      "title": "\u2018Certified in India\u2019 should become global mark of trust: Sitharaman at CAs global meet in Vizag",
+      "description": "Finance Minister Nirmala Sitharaman urges CAs to make \u201cCertified in India\u201d a global trust mark at ICAI WOFA 2026 in Vizag; Naidu calls CAs custodians of trust.",
+      "url": "https://timesofindia.indiatimes.com/city/vijayawada/certified-in-india-should-become-global-mark-of-trust-sitharaman-at-cas-global-meet-in-vizag/articleshow/136797397.cms",
+      "source": "The Times of India",
+      "date": "2026-12-16",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136797384/136797384.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Yogi is UP\u2019s \u2018guardian of the home\u2019: Rajnath",
+      "description": "Defence Minister Rajnath Singh calls UP CM Yogi Adityanath the state\u2019s \u201cguardian,\u201d praises law and order at event appointing 41,424 home guards.",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/yogi-is-ups-guardian-of-the-home-rajnath/articleshow/136797316.cms",
+      "source": "The Times of India",
+      "date": "2026-12-16",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136797298/136797298.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Labour\u2019s next leader already holds the room. They just haven\u2019t said yes yet \u2013 Kiri Allan",
+      "description": "OPINION: I\u2019ve spent the past week talking with MPs weighing up a run.",
+      "url": "https://www.nzherald.co.nz/nz/labours-next-leader-already-holds-the-room-they-just-havent-said-yes-yet-kiri-allan/premium/QADPWJAZDBEX7PY7T4GTI4E2VE/",
+      "source": "New Zealand Herald",
+      "date": "2026-12-16",
+      "image": "https://www.nzherald.co.nz/resizer/v2/YHNIIEASRRC6LFFLMVFFRO4L7E.jpg?auth=e3395d230d10bf48d9b9258139553e8dc858916c13864363634c3461b085005e",
+      "category": "market"
     },
     {
       "title": "Today\u2019s News in a Nutshell",
@@ -209,49 +254,13 @@
       "category": "market"
     },
     {
-      "title": "Is a \u00a330 deli appliance the biggest ally for Christmas leftovers? Pro cooks swear by 'industry' kit that makes light work of festive meats, bread and cheeses - and it could save you money",
-      "description": "The season of cold cuts is upon us - and could buying a deli-style meat slicer ensure that your leftover Twixmas platters sing?",
-      "url": "https://www.dailymail.com/lifestyle/article-16371697/deli-appliance-meat-slicer-Christmas-leftovers.html",
-      "source": "Dailymail.com",
+      "title": "SEBI tightens rules for gold ETF vaults from January 7: Full insurance, daily valuation, physical checks",
+      "description": "The new rules come amid growing investor interest in precious-metal funds. Gold ETFs attracted inflows of  \u20b99,077 crore in November, a 161% increase from the previous month",
+      "url": "https://www.livemint.com/money/personal-finance/sebi-tightens-rules-for-gold-etf-vaults-from-january-7-full-insurance-daily-valuation-physical-checks-11797440586670.html",
+      "source": "Livemint",
       "date": "2026-12-16",
-      "image": "https://i.dailymail.com/1s/2026/12/16/11/113121791-0-image-m-38_1797419987615.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Militants launch deadly attack in Pakistan days after killing an Australian",
-      "description": "The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.",
-      "url": "https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552",
-      "source": "ABC News (AU)",
-      "date": "2026-12-16",
-      "image": "https://live-production.wcms.abc-cdn.net.au/b274c1f6a031190c9260bde81cd8ae7b?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=340&width=862&height=485",
-      "category": "market"
-    },
-    {
-      "title": "Sphere Enertainment & Universal Orlando Team Up For an Orlando Sphere",
-      "description": "Today Universal Destinations & Experiences and Sphere Entertainment announced an agreement to build a new Sphere Venue on Universal Orlando...",
-      "url": "https://touringplans.com/blog/sphere-enertainment-universal-orlando-team-up-for-an-orlando-sphere/",
-      "source": "Touringplans.com",
-      "date": "2026-12-16",
-      "image": "https://touringplans.com/blog/wp-content/uploads/2026/12/Sphere-at-Universal-Orlando-Rendering-2-980x551-1.jpeg",
-      "category": "market"
-    },
-    {
-      "title": "Gold Bug Peter Schiff Sees Bitcoin Crashing to $25K by Year-End, Warns of Looming ETF Investor Bloodbath",
-      "description": "Peter Schiff warns Bitcoin could hit $25,000 by year-end, a 42.7% drop that he says could hurt spot ETF investors and trigger forced loan liquidations.",
-      "url": "https://zycrypto.com/peter-schiff-bitcoin-25k-year-end-etf-investors/",
-      "source": "ZyCrypto",
-      "date": "2026-12-16",
-      "image": "https://zycrypto.com/wp-content/uploads/2026/12/gold-bug-peter-schiff-sees-bitcoin-crashing-to-25k-0iki9l.webp",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High",
-      "description": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High\n\n US futures are higher as AI stocks stage yet another overnight rebound, this time on speculation about Anthropic's next model and upbeat analyst commentary\u2026",
-      "url": "https://www.zerohedge.com/markets/futures-rise-again-anthropic-buzz-ignoring-nyts-latest-jensen-hit-dollar-hits-20-month-high",
-      "source": "Zerohedge.com",
-      "date": "2026-12-16",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms-next.zerohedge.com/sites/default/files/2026-12/trader%20looking%2015_0.jpg",
-      "category": "currency"
+      "image": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/goldvault_1797441700504_uE8O_1797441726999_4zd6_7207aaf6-ffb2-400c-b5eb-1356343374f5_n16z.jpg",
+      "category": "metals"
     },
     {
       "title": "Gold, silver down 2% as dollar rises",
@@ -260,6 +269,15 @@
       "source": "Biztoc.com",
       "date": "2026-12-16",
       "image": "https://cdn.biztoc.com/808ae13f7c0b980d_s.webp",
+      "category": "currency"
+    },
+    {
+      "title": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High",
+      "description": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High\n\n US futures are higher as AI stocks stage yet another overnight rebound, this time on speculation about Anthropic's next model and upbeat analyst commentary\u2026",
+      "url": "https://www.zerohedge.com/markets/futures-rise-again-anthropic-buzz-ignoring-nyts-latest-jensen-hit-dollar-hits-20-month-high",
+      "source": "Zerohedge.com",
+      "date": "2026-12-16",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms-next.zerohedge.com/sites/default/files/2026-12/trader%20looking%2015_0.jpg",
       "category": "currency"
     },
     {
@@ -308,103 +326,85 @@
       "category": "central_bank"
     },
     {
-      "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
-      "description": "Gold Rates Live: Gold and silver slipped on MCX as prospects of tighter US monetary policy and a firm dollar dented bullion's appeal, despite lingering inflation concerns.",
-      "url": "https://m.economictimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
-      "source": "Economictimes.com",
+      "title": "Trump's embrace of Russia at G20 delivered Putin much-needed time",
+      "description": "If a single issue \u2014 and individual \u2014 dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.",
+      "url": "https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738",
+      "source": "ABC News (AU)",
       "date": "2026-12-16",
-      "image": "https://economictimes.indiatimes.com/thumb/msid-136777005,width-1200,height-900,resizemode-4,imglength-1648120/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise.jpg",
-      "category": "central_bank"
+      "image": "https://live-production.wcms.abc-cdn.net.au/3adab277661f6ba93827eb9d7a6486ee?impolicy=wcms_crop_resize&cropH=1665&cropW=2960&xPos=0&yPos=106&width=862&height=485",
+      "category": "geopolitics"
     },
     {
-      "title": "\u2018Avengers: Doomsday\u2019 Negative Reviews Raise Concerns From Wall Street Analyst: \u2018This Much Money and Talent Should Have Yielded a Better Result\u2019",
-      "description": "Marvel\u2019s \u201cAvengers: Doomsday\u201d has pulled in one of the lowest Rotten Tomatoes critics scores of all 39 MCU movies \u2014 and that has prompted at least one Wall Street analyst to warn that the bad buzz could \u201cfurther diminish the Marvel brand.\u201d \u201cDoomsday\u201d had an e\u2026",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-bad-rotten-tomatoes-reviews-concerns-wall-street-analyst-1236976551/",
+      "title": "Connected TV Fills the Seats But the Last Click Gets the Credit",
+      "description": "Imagine a film whose end credits named only the box office clerk who sold you the ticket. No director, no writers, no cast, no crew. Nobody in Hollywood would call that fair, yet that is how much of advertising hands out credit. TV is the production. It build\u2026",
+      "url": "https://variety.com/2026/biz/news/trade-desk-connected-tv-fills-seats-but-last-click-gets-credit-1236967904/",
       "source": "Variety",
       "date": "2026-12-16",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Avengers-Doomsday.png",
+      "image": "https://variety.com/wp-content/uploads/2026/12/OpenMeasurement_Variety_1200x800.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Earth\u2019s Built-In Cruise Control",
+      "description": "Guest Post by Willis Eschenbach (@WEschenbach on X, my own blog is here) Nine years ago I wrote a post styled \u201cWhere The Temperature Rules The Sun\u201d. In it, I\u2026 \nThe post Earth\u2019s Built-In Cruise Control appeared first on Watts Up With That?.",
+      "url": "https://wattsupwiththat.com/2026/12/16/earths-built-in-cruise-control/",
+      "source": "Wattsupwiththat.com",
+      "date": "2026-12-16",
+      "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/clouds-rule-the-sun.webp?fit=719%2C532&quality=75&ssl=1",
+      "category": "market"
+    },
+    {
+      "title": "At Al Shaab camp, the human cost of Yemen's war is laid bare",
+      "description": "The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.",
+      "url": "https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946",
+      "source": "ABC News (AU)",
+      "date": "2026-12-16",
+      "image": "https://live-production.wcms.abc-cdn.net.au/93c5fdf99b250c1a4bc89cca2ee8cb9f?impolicy=wcms_crop_resize&cropH=2378&cropW=4227&xPos=0&yPos=223&width=862&height=485",
       "category": "geopolitics"
     },
     {
-      "title": "Patriots owner Robert Kraft fumbles his latest play as giant $17billion data center plan sparks furious revolt in a tiny Massachusetts town: 'Kill it now!'",
-      "description": "Locals fear the sprawling project could bring round-the-clock industrial noise, put pressure on water supplies and send already expensive electricity bills soaring.",
-      "url": "https://www.dailymail.com/yourmoney/article-16373135/patriots-robert-kraft-data-center-sutton-massachusetts.html",
-      "source": "Dailymail.com",
+      "title": "Secret Inspection: Moderna Was Swamped By Thousands Of Unprocessed COVID Vaccine Side-Effect Emails",
+      "description": "Secret Inspection: Moderna Was Swamped By Thousands Of Unprocessed COVID Vaccine Side-Effect Emails\n\n Six weeks after its COVID vaccine went into American arms, Moderna's drug-safety operation was so swamped with side-effect reports that more than 5,000 email\u2026",
+      "url": "https://www.zerohedge.com/covid-19/secret-inspection-moderna-was-swamped-thousands-unprocessed-covid-vaccine-side-effect",
+      "source": "Zerohedge.com",
       "date": "2026-12-16",
-      "image": "https://i.dailymail.com/1s/2026/12/16/15/113127413-0-image-m-12_1797435856166.jpg",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms-next.zerohedge.com/sites/default/files/2026-12/Cobalt%20laptop%20screen%20with%20envelope%20icon.png",
       "category": "market"
     },
     {
-      "title": "Credeq Syndicate 1998 Gets Nod From Lloyd\u2019s to Begin Underwriting in January",
-      "description": "Credeq Syndicate 1998 has received permission to underwrite from Lloyd\u2019s, commencing underwriting from Jan. 1, 2027. The syndicate\u2019s underwriting plan will focus on credit risk insurance and also underwrite surety reinsurance and specialty European trade cred\u2026",
-      "url": "https://www.insurancejournal.com/news/international/2026/12/16/896130.htm",
-      "source": "Insurance Journal",
+      "title": "EXCLUSIVE: P&G Beauty to Acquire\u00a0Drmtlgy",
+      "description": "P&G Beauty announces plans to acquire Drmtlgy, a derm-backed skin care brand expanding its presence in professional skin care.",
+      "url": "https://wwd.com/beauty-industry-news/skin-care/procter-gamble-beauty-acquire-drmtlgy-1239501587/",
+      "source": "WWD",
       "date": "2026-12-16",
-      "image": "https://www.insurancejournal.com/app/uploads/2025/03/business-success-and-startup-783962952-AdobeStock-scaled.jpeg",
-      "category": "currency"
-    },
-    {
-      "title": "How to watch Creighton vs. No. 11 UConn: TV, live stream info for tonight's game",
-      "description": "Live coverage begins at 7 PM ET on NBCSN and Peacock",
-      "url": "https://www.nbcsports.com/womens-college-basketball/news/how-to-watch-creighton-vs-no-11-uconn-tv-live-stream-info-for-tonights-game",
-      "source": "NBCSports.com",
-      "date": "2026-12-16",
-      "image": "https://s.yimg.com/lo/mysterio/api/587ab948e143feaef971f7923f2e2406e113058472bdbe7ee3cf5568e3a7b9af/lightyear_networkapi/resizefill_w500_h281%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F9be3a73e71711810823f948095aede57.jpg",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/DRMTLGY-Hero-Image-email-res.jpg",
       "category": "market"
     },
     {
-      "title": "Ukrainian \u2018Intelligence Operatives\u2019 Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
-      "description": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spani, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat\u2019s volunteer community contributed to this report. In September, Kyryl\u2026",
-      "url": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/",
-      "source": "Bellingcat.com",
+      "title": "Earnings boom is real, but what about stock prices?",
+      "description": "The market's valuation relative to the size of the economy has climbed well above its historical average. The earnings boom may be real. But are investors are paying too much for it?",
+      "url": "https://m.economictimes.com/opinion/et-commentary/earnings-boom-is-real-but-what-about-stock-prices/articleshow/136799720.cms",
+      "source": "Economictimes.com",
       "date": "2026-12-16",
-      "image": "https://www.bellingcat.com/app/uploads/2026/12/Kyrylo_Budanov_post.jpg",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1246368,resizemode-75,msid-136799720/opinion/et-commentary/earnings-boom-is-real-but-what-about-stock-prices.jpg",
       "category": "market"
     },
     {
-      "title": "F-35 Lightning II Celebrates 20 Years From First Flight",
-      "description": "In the last 20 years, the F-35 has evolved from an ambitious and development program into a cornerstone of allied airpower, reshaping military aviation while continuing to face significant challenges. Dec. 15, 2026, marked the 20th anniversary of the first fl\u2026",
-      "url": "https://theaviationist.com/2026/12/16/f-35-20-years/",
-      "source": "Theaviationist.com",
-      "date": "2026-12-16",
-      "image": "https://theaviationist.com/wp-content/uploads/2026/12/IMG_2220.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Zimbabwe mine collapse death toll climbs to 9 as search ends",
-      "description": "The death toll from a mine collapse in Zimbabwe has risen to nine after six more bodies were recovered",
-      "url": "https://abcnews.com/International/wireStory/zimbabwe-mine-collapse-death-toll-climbs-9-search-138974738",
-      "source": "Abcnews.com",
-      "date": "2026-12-16",
-      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg",
-      "category": "market"
-    },
-    {
-      "title": "rivretrieve 0.2.1",
-      "description": "A Python package for downloading global river gauge data",
-      "url": "https://pypi.org/project/rivretrieve/0.2.1/",
-      "source": "Pypi.org",
+      "title": "How Trump Could Stop Congress From Investigating",
+      "description": "Jonathan Shaub on how Trump could block congressional investigations and whether impeachment is inevitable.",
+      "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-jonathan-shaub-trump-stop-congress-investigating/689796/?utm_source=feed",
+      "source": "The Atlantic",
       "date": "2026-12-16",
       "image": null,
       "category": "market"
     },
     {
-      "title": "U.S. Supreme Court denies female wrestler\u2019s emergency request in transgender sports case",
-      "description": "Charges she was sexually assaulted by male during high school competition",
-      "url": "https://www.wnd.com/2026/12/u-s-supreme-court-denies-female-wrestlers-emergency/",
-      "source": "Wnd.com",
+      "title": "Emerging markets lose their shine as Fed tests two-year rally",
+      "description": "LONDON/NEW YORK, Dec 16 : Emerging markets are losing some appeal after two stellar years as foreign investors have pulled money from debt funds at a pace not seen since the pandemic. But a tentative rebound has raised hopes that the rally isn't over.After fi\u2026",
+      "url": "https://www.channelnewsasia.com/business/emerging-markets-lose-their-shine-fed-tests-two-year-rally-6721161",
+      "source": "CNA",
       "date": "2026-12-16",
-      "image": "https://www.wnd.com/wp-content/uploads/2026/12/wrestlers-wrestling-athletes-high-school-transgenders-unsplash-1200x630.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Alito, Thomas rip Supreme Court over \u2018refusal to protect\u2019 girl who alleges assault by trans wrestler",
-      "description": "Justices Clarence Thomas and Samuel Alito blasted the Supreme Court for refusing to hear a Washington mother's Title IX case over a wrestling match.",
-      "url": "https://www.foxnews.com/politics/alito-thomas-rip-supreme-court-over-refusal-protect-girl-who-alleges-assault-trans-wrestler",
-      "source": "Fox News",
-      "date": "2026-12-16",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/06/alito-thomas.jpg",
-      "category": "market"
+      "image": "https://dam.mediacorp.sg/image/upload/s--UOTMMtWU--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-16T175522Z_1_LYNXNPEMBF1TP_RTROPTP_3_INCRED-HOLDINGS-LISTING.JPG?itok=mssYCKhu",
+      "category": "central_bank"
     }
   ],
   "history": [
@@ -569,7 +569,7 @@
       "platinum_usd_oz": 1366.36
     }
   ],
-  "timestamp": "2026-12-17T21:27:14.462848+05:30",
+  "timestamp": "2026-12-17T23:30:28.056192+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
