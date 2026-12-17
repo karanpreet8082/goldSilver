@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-17T10:14:24.539780",
+      "timestamp": "2026-12-17T13:36:19.631101",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-17T10:14:24.589156",
+      "timestamp": "2026-12-17T13:36:19.685759",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-17T10:14:24.650512",
+      "timestamp": "2026-12-17T13:36:19.745307",
       "source": "rule-based"
     }
   },
@@ -137,22 +137,22 @@
   },
   "news": [
     {
-      "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-      "description": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India\u2019s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above ",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+      "title": "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
+      "description": "The Bank of England held its benchmark interest rate at 4%, surprising economists who expected another hike. Easing energy prices have reduced inflation concerns amid geopolitical tensions.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-17",
       "image": "",
       "category": "geopolitics"
     },
     {
-      "title": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-      "description": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index held at 106.19. The currency had closed at",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+      "title": "Rupee edges down, volatility expectations dampen",
+      "description": "The rupee ended Thursday 0.2% lower at 92.2925 per dollar, weighed down by rising oil prices, a firm dollar and corporate demand. Although the dollar index slipped after approaching a 21-month peak, markets still anticipated Federal Reserve tightening next year. Brent climbed 2% to $87.8 a barrel am",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-17",
       "image": "",
-      "category": "currency"
+      "category": "central_bank"
     },
     {
       "title": "New process recovers precious metals from e-waste - The Engineer",
@@ -164,76 +164,94 @@
       "category": "metals"
     },
     {
-      "title": "Australia sells 36 tonnes of gold before price fall: Should investors worry about their gold holdings?",
-      "description": "Australia's central bank sold 36 tonnes of gold for A$7.2 billion, reducing its reserves by nearly 45%. Although gold prices later fell below its average sale price, the RBA said the move was driven by portfolio rebalancing, not a bearish outlook.",
-      "url": "https://www.livemint.com/money/australia-sells-36-tonnes-of-gold-before-price-fall-should-investors-worry-about-their-gold-holdings-11797411475367.html",
-      "source": "Livemint",
+      "title": "Gold Bug Peter Schiff Sees Bitcoin Crashing to $25K by Year-End, Warns of Looming ETF Investor Bloodbath",
+      "description": "Peter Schiff warns Bitcoin could hit $25,000 by year-end, a 42.7% drop that he says could hurt spot ETF investors and trigger forced loan liquidations.",
+      "url": "https://zycrypto.com/peter-schiff-bitcoin-25k-year-end-etf-investors/",
+      "source": "ZyCrypto",
       "date": "2026-12-16",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/gold_australia_1797412564585_GH3I_1797412579731_xe4T_fb28a9d8-7d21-48ad-b10e-33c4714ba613_JS4V.png",
-      "category": "central_bank"
-    },
-    {
-      "title": "An Autocallable ETF From Nuveen Gives Bitcoin a 25% Seat Beside Gold",
-      "description": "An autocallable ETF from TIAA's Nuveen would earn income from a 75% gold, 25% bitcoin basket. Here is how its 60% buffer, swaps and fine print work.",
-      "url": "https://www.dcforecasts.com/bitcoin-news/nuveen-autocallable-etf-gold-bitcoin/",
-      "source": "Dcforecasts.com",
-      "date": "2026-12-16",
-      "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/nuveen-autocallable-etf-gold-bitcoin.webp",
-      "category": "metals"
-    },
-    {
-      "title": "Realizing New Asia Forum\u2019s US$194 billion potential",
-      "description": "The New Asia Forum 2026, held in Nusa Dua, Bali, on December 3\u20134, recorded US$194 billion in potential investments \u2014 roughly 6.5 times its initial ...",
-      "url": "https://en.antaranews.com/news/450230/realizing-new-asia-forums-us194-billion-potential",
-      "source": "Antaranews.com",
-      "date": "2026-12-16",
-      "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/16/new-asia-forum-2026-di-bali-2920755_1.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Indonesia's economic resilience gains global attention",
-      "description": "Amid global economic uncertainty and intensifying competition among countries to attract global capital, Indonesia is increasingly drawing attention.\r\n\r\nIts ...",
-      "url": "https://en.antaranews.com/news/450221/indonesias-economic-resilience-gains-global-attention",
-      "source": "Antaranews.com",
-      "date": "2026-12-16",
-      "image": "https://cdn.antaranews.com/cache/1200x800/2026/08/28/arta-b-1.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Road accidents cost Nepal an estimated Rs 350 billion annually",
-      "description": "Nepal suffers economic losses equivalent to Rs350 billion a year from road crashes, with an estimated 8,000 people killed in traffic accidents in 2021 alone, according to a new international report that highlights the country\u2019s worsening road safety crisis. T\u2026",
-      "url": "https://peoplesreview.com.np/2026/12/16/road-accidents-cost-nepal-an-estimated-rs-350-billion-annually/",
-      "source": "Peoplesreview.com.np",
-      "date": "2026-12-16",
-      "image": "https://peoplesreview.com.np/wp-content/uploads/2026/03/dhading-bus-accident_-63_Tp17O3IfvZ.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Interwar Germany and the Weimar Republic",
-      "description": "Podcast Transcript In the span of just fourteen years, one of the world\u2019s most powerful nations underwent a series of extraordinary transformations. An empire collapsed, a democratic republic emerged, and the nation\u2019s currency became virtually worthless. A re\u2026",
-      "url": "https://everything-everywhere.com/interwar-germany-and-the-weimar-republic/",
-      "source": "Everything-everywhere.com",
-      "date": "2026-12-16",
-      "image": "https://photos.smugmug.com/photos/i-chPdBZN/0/MH9wmP48N6HGds3c7dt2Rs6KMdDcRt3Rp78hxbQsB/L/2354epart-L.jpg",
+      "image": "https://zycrypto.com/wp-content/uploads/2026/12/gold-bug-peter-schiff-sees-bitcoin-crashing-to-25k-0iki9l.webp",
       "category": "geopolitics"
     },
     {
-      "title": "The International Monetary Fund predicts that private investment in Sri Lanka will decline in 2027",
-      "description": "While raising its economic growth forecasts for Sri Lanka, the International Monetary Fund (IMF) has projected in its latest staff report that private investment in the country will drop from 24.1 percent of Gross Domestic Product (GDP) in 2025 to 18.5 percen\u2026",
-      "url": "https://english.gossiplankanews.com/2026/12/the-international-monetary-fund.html",
-      "source": "Gossiplankanews.com",
+      "title": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High",
+      "description": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High\n\n US futures are higher as AI stocks stage yet another overnight rebound, this time on speculation about Anthropic's next model and upbeat analyst commentary\u2026",
+      "url": "https://www.zerohedge.com/markets/futures-rise-again-anthropic-buzz-ignoring-nyts-latest-jensen-hit-dollar-hits-20-month-high",
+      "source": "Zerohedge.com",
       "date": "2026-12-16",
-      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uydgiAaBqdIPd3Nm7rEYaYZ9lG3l4dKA_IZwOdNiaAnfjeMdiJczH5tclHIbQ6l5FEktPcEni6DEWEuv8TJVobtjVw9-GtwCCg2inti0cyUPFRxx3UfxpRr8MbEh7StD943u57CkR_aaXhtHeVjqotoyOnKcv9B_xY0s0=w1200-h675-p-k-no-nu",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms-next.zerohedge.com/sites/default/files/2026-12/trader%20looking%2015_0.jpg",
+      "category": "currency"
+    },
+    {
+      "title": "Matrix Pharmacorp opens $40M R&D centre in Hyderabad\u2019s Genome Valley",
+      "description": "Matrix Pharmacorp opens a 2 lakh sq ft $40M R&D centre in Hyderabad\u2019s Genome Valley to expand API and CRDMO services, with 50+ labs and 1,000 staff capacity.",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/matrix-pharmacorp-opens-40m-rd-centre-in-hyderabads-genome-valley/articleshow/136792108.cms",
+      "source": "The Times of India",
+      "date": "2026-12-16",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136792105/136792105.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here\u2019s why",
+      "description": "Indian gold exchange-traded funds (ETFs) beat their peers worldwide to draw more than $1 billion of net inflows in November, the highest since $2.5 billion in January, as a 30% crash in global bullion prices from their all-time peaks drove value buyers into t\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/shining-etfs/slideshow/136791230.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-16",
+      "image": "https://img.etimg.com/thumb/msid-136791230,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "5 ASX 200 Stocks To Buy In 2027: UBS Backs Light & Wonder, Megaport And CSL As Market Slides Into Year-End",
+      "description": "UBS has identified five preferred ASX stocks for 2027, led by Light & Wonder and Megaport, with expected 12-month total returns ranging from 15% to 79.2%.",
+      "url": "https://www.ibtimes.com.au/ubs-five-asx-stock-picks-2027-1880633",
+      "source": "Ibtimes.com.au",
+      "date": "2026-12-16",
+      "image": "https://d.ibtimes.com.au/en/full/1893564/asx-200-top-gainers-telix-pharma-jumps-323-fda.png?w=1600&h=900&q=88&f=fcdb3f2fa19f78ce626d99bbac62d54c",
+      "category": "market"
+    },
+    {
+      "title": "\u2018This Stuff Is Magic\u2019: People Are Obsessed With These Products For Deep Wrinkles",
+      "description": "\u201cLove love love this peptide for helping soften deep-set wrinkles,\u201d one reviewer proclaimed.",
+      "url": "https://www.huffpost.com/entry/best-skin-care-products-for-deep-wrinkles-ud_l_6b20236de4b0a3b641e937ed",
+      "source": "HuffPost",
+      "date": "2026-12-16",
+      "image": "https://img.huffingtonpost.com/asset/6ab2a646180000fc49f14b3f.png?cache=qg32XW5YGI&ops=1778_1000",
+      "category": "market"
+    },
+    {
+      "title": "Sensex today | Stock Market Highlights: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
+      "description": "Sensex, Nifty, Share Prices Highlights: Indian shares declined on Wednesday as the possibility \u200bof tighter US monetary policy in 2027 fuelled caution among \u200cglobal investors, while concerns regarding stress in microfinance \u200bsegment exacerbated selling in fina\u2026",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-16",
+      "image": "https://bl-i.thgim.com/public/incoming/n0iw64/article71818168.ece/alternates/LANDSCAPE_1200/IMG_Digitally_enhanced_s_2_1_GQD08VKF.jpg",
       "category": "central_bank"
     },
     {
-      "title": "NZ sharemarket down despite a lift from Scales Corp and Gentrack \u2013 Market Close",
-      "description": "The NZX 50 fell 0.19% to close at 14,201.7 after a late decline.",
-      "url": "https://www.nzherald.co.nz/business/markets/shares/nz-sharemarket-down-despite-a-lift-from-scales-corp-and-gentrack-market-close/premium/R2SS5DAVJ5FLJNWBWIZUIZJ5UQ/",
-      "source": "New Zealand Herald",
+      "title": "Yogi Adityanath is UP\u2019s \u2018Guardian of the Home\u2019: Defence minister Rajnath Singh",
+      "description": "At a ceremony in Lucknow, Rajnath Singh called Yogi Adityanath the state's guardian and presented appointment letters to 41,424 new home guards, including about 8,000 women. He linked security with jobs and investment, pointing to Uttar Pradesh's roads and ma\u2026",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/yogi-adityanath-is-ups-guardian-of-the-home-defence-minister-rajnath-singh/articleshow/136786782.cms",
+      "source": "The Times of India",
       "date": "2026-12-16",
-      "image": "https://www.nzherald.co.nz/resizer/v2/5JOK34U33ZFQRA3FLAHWAJU46A.jpg?auth=34224b2f9d62f5e5e5942fb95cffe81749dfa23f1b94a88eaf7372cfdbbd46c7",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136786903/136786903.jpg",
       "category": "market"
+    },
+    {
+      "title": "Silver price today, Wednesday, December 16, 2026: Silver prices gain little ground as precious metals continue their 2026 struggles",
+      "description": "Silver price today, Wednesday, December 16, 2026: Silver prices gain little ground as precious metals continue their 2026 struggles\nSilver (SI=F) March futures opened at $42.97 per ounce on Wednesday, December 16, 2026, up 2.2% from Tuesday's open. Silver pri\u2026",
+      "url": "https://biztoc.com/x/15ee66771e555eb2",
+      "source": "Biztoc.com",
+      "date": "2026-12-16",
+      "image": "https://cdn.biztoc.com/15ee66771e555eb2_s.webp",
+      "category": "metals"
+    },
+    {
+      "title": "Sunlight-based method extracts up to 95% of gold and precious metals from e-waste",
+      "description": "University of Sydney researches have demonstrated a new way to extract precious metals from e-waste using gallium, water, and sunlight, potentially minimizing environmental impacts compared to current e-waste metal recovery methods.",
+      "url": "https://www.tomshardware.com/tech-industry/sunlight-based-method-extracts-up-to-95-percent-of-gold-and-precious-metals-from-e-waste-new-method-uses-gallium-water-and-sunlight-ditches-toxic-cyanide-and-high-heat-furnaces",
+      "source": "Tom's Hardware UK",
+      "date": "2026-12-16",
+      "image": "https://cdn.mos.cms.futurecdn.net/wXbPoidzhpthGtXq2RjtTd-2034-80.jpg",
+      "category": "metals"
     },
     {
       "title": "Gold slips on Fed rate-hike bets",
@@ -263,147 +281,129 @@
       "category": "central_bank"
     },
     {
-      "title": "Economic Digest: A Snapshot of Nepal\u2019s Business News",
-      "description": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal\u2019s economic indicators present a mixed picture, with strengthening external sector fundamentals co\u2026",
-      "url": "https://english.khabarhub.com/2026/16/579507/",
-      "source": "Khabarhub.com",
+      "title": "Policy paper: UK-Faroe Islands Partnership Declaration of Bilateral Cooperation",
+      "description": "Partnership Declaration of Bilateral Cooperation between the United Kingdom of Great Britain and Northern Ireland and the Faroe Islands.",
+      "url": "https://www.gov.uk/government/publications/uk-faroe-islands-partnership-declaration-of-bilateral-cooperation",
+      "source": "Www.gov.uk",
       "date": "2026-12-16",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/Economic-Digest.jpg",
+      "image": "https://www.gov.uk/assets/frontend/govuk_publishing_components/govuk-schema-placeholder-1x1-2672c0fb7a5d5f947d880522c509ebe7f2be090885883cc94418f6860e812e15.png",
       "category": "market"
     },
     {
-      "title": "Why are investors pouring money into gold and silver ETFs?",
-      "description": "Gold and silver ETFs attracted Rs 18,355 crore in November, exceeding inflows into active equity funds. They let investors access metal prices without purchasing or storing physical bullion. However, ETF prices follow metals, and falling markets, low trading \u2026",
-      "url": "https://m.economictimes.com/mf/analysis/gold-silver-etfs-opportunity-or-risk-after-price-correction/articleshow/136773510.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-16",
-      "image": "https://img.etimg.com/thumb/msid-136773687,width-1200,height-900,imgsize-113244,overlay-etwealthmutualfunds/articleshow.jpg",
-      "category": "metals"
-    },
-    {
-      "title": "Neglected carbon leakage across global metal recycling supply chains",
-      "description": "Coordinated stakeholder-specific interventions are needed to reduce recycling-related carbon leakage across metals.",
-      "url": "https://www.nature.com/articles/s41586-026-11371-0",
-      "source": "Nature.com",
-      "date": "2026-12-16",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11371-0/MediaObjects/41586_2026_11371_Fig1_HTML.png",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Inside Netflix's ruthless $20bn sports takeover: Streaming juggernaut have outgunned Fox Sports for the World Cup and have left rivals looking over their shoulders - so, are their sights set on the Premier League?",
-      "description": "RIATH AL-SAMARRAI: The man in charge of the plan made a prediction ahead of Anthony Joshua's win over Tyson Fury last week.",
-      "url": "https://www.dailymail.com/sport/football/article-16371143/netflix-sports-takeover-world-cup-premier-league.html",
-      "source": "Dailymail.com",
-      "date": "2026-12-16",
-      "image": "https://i.dailymail.com/1s/2026/12/16/10/113119633-0-image-a-10_1797417504774.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Degrading Farmland a \u2018Catalyst for Conflict,\u2019 U.N. Report Warns",
-      "description": "A group of independent scientists is sounding an urgent alarm for the planet\u2019s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so degraded that those soil conditions imperil global food and political security.\u2026",
-      "url": "https://e360.yale.edu/digest/land-degradation-report-2026",
-      "source": "Yale.edu",
-      "date": "2026-12-16",
-      "image": "https://yale-threesixty.transforms.svdcdn.com/production/Degraded-Land_Pexels.jpg?w=1200&q=60&auto=format&fit=max&dm=1797415904&s=1d70ed0bea8cd935497385994338f447",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Awards, ambition and audience power: The many shades of Kannada cinema in 2026",
-      "description": "Awards, ambition and audience power: The many shades of Kannada cinema in 2026",
-      "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/awards-ambition-and-audience-power-the-many-shades-of-kannada-cinema-in-2026/articleshow/136785890.cms",
+      "title": "Woman dies as damaged electric pole falls on her in Tamil Nadu",
+      "description": "CUDDALORE: A 45-year-old woman died on the spot on Wednesday after a damaged electric pole collapsed and feel on her while she was sitting outside her",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/woman-dies-as-damaged-electric-pole-falls-on-her-in-tamil-nadu/articleshow/136792808.cms",
       "source": "The Times of India",
       "date": "2026-12-16",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136786018/136786018.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "description": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-      "source": "CNBC",
-      "date": "2026-12-16",
-      "image": "https://image.cnbcfm.com/api/v1/image/108345306-1785940340553-gettyimages-2289192413-mms15179_jiu9nbcp.jpeg?v=1785940383&w=1200&h=675",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The Motorola Signature 27 is now available in India",
-      "description": "The Motorola Signature 27 announced its entry into the Indian market a week ago and now it has arrived. Unlike the model sold in Germany, this version has the full 7,000mAh battery capacity.\n\n\n\n\n\nMotorola Signature 27 in Coal Smoke\n\n\n\n\n\nMotorola Signature 27 \u2026",
-      "url": "https://www.gsmarena.com/the_motorola_signature_27_is_now_available_in_india-news-75928.php",
-      "source": "GSMArena.com",
-      "date": "2026-12-16",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-signature-27-available-in-india/-1220x526/gsmarena_000.jpg",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136792822/136792822.jpg",
       "category": "market"
     },
     {
-      "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "description": "The G20\u2019s Doral Declaration prioritizes growth and energy security, uses Trump\u2019s term for AI and omits climate change and the war in Ukraine.",
-      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "source": "CNBC",
+      "title": "KRV to launch Jai Kannada Yatre across 31 districts to save govt schools",
+      "description": "KRV Swabhimani Bana to launch \u2018Jai Kannada Yatre\u2019 from Dec 28 across 31 districts to protect govt schools, seeking digital learning, LKG, teachers, and Kannada mandate.",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/krv-to-launch-jai-kannada-yatre-across-31-districts-to-save-govt-schools/articleshow/136792792.cms",
+      "source": "The Times of India",
       "date": "2026-12-16",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571593-1797411602883-gettyimages-2309441111-AFP_E2M86L9.jpeg?v=1797411694&w=1200&h=675",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Motherson to acquire stakes in two overseas firms valued at up to $533 mn",
+      "description": "The acquisitions mark Motherson's entry into India's electronics manufacturing services market and the global braking systems business, expanding its non-auto presence.",
+      "url": "https://www.business-standard.com/companies/news/motherson-to-acquire-stakes-in-two-overseas-firms-valued-at-up-to-533-mn-126121601181_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-16",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/07/full/1786113895-1009.png",
+      "category": "market"
+    },
+    {
+      "title": "Interfaith Christmas harmony meet on Dec 20",
+      "description": "Interfaith \u2018Christmas Bandhutva Koota\u2019 on Dec 20 at Deralakatte, Mangaluru, featuring music and talks promoting unity, peace and harmony.",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/interfaith-christmas-harmony-meet-on-dec-20/articleshow/136792753.cms",
+      "source": "The Times of India",
+      "date": "2026-12-16",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
+      "description": "Founded in 2023, the company is now valued at more than $500 million and expanding into Europe and Asia.",
+      "url": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/",
+      "source": "Fortune",
+      "date": "2026-12-16",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/coinflow-1.png",
+      "category": "currency"
+    },
+    {
+      "title": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
+      "description": "Recovering oil flows from the Persian Gulf are easing concerns about supply disruptions despite continued attacks against tankers, keeping oil prices near the four-month low hit earlier this week. As of European morning trade on Wednesday, the front-month Bre\u2026",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html",
+      "source": "OilPrice.com",
+      "date": "2026-12-16",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x900/2026-12-16_ubur30vkoz.jpg",
+      "category": "currency"
+    },
+    {
+      "title": "JD(S) to mark HDK's birthday with prosthetic aid, free student coaching in DK",
+      "description": "JD(S) to mark HD Kumaraswamy\u2019s birthday in Dakshina Kannada with 50 free prosthetic limbs and free civil services coaching for 1,000 students.",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/jds-to-mark-hdks-birthday-with-prosthetic-aid-free-student-coaching-in-dk/articleshow/136792739.cms",
+      "source": "The Times of India",
+      "date": "2026-12-16",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
+    },
+    {
+      "title": "ICE Agents Relied On Heart Emojis To Approve Migrant Arrests, Court Testimony Reveals",
+      "description": "Two ICE agents told a California federal court that they relied on heart emojis from their superiors instead of warrants to arrest illegal aliens",
+      "url": "https://dailycaller.com/2026/12/16/ice-agents-heart-emojis-migrant-arrests-officer-remulla-san-francisco-california-federal-court-testimony-judge-chhabria/",
+      "source": "The Daily Caller",
+      "date": "2026-12-16",
+      "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2025%2F10%2FGettyImages-2224826447.jpg",
       "category": "geopolitics"
     },
     {
-      "title": "India opens to free trade with developed world in historic policy pivot",
-      "description": "India has moved closer to trade agreements with the US, Canada and the European Union within days, accelerating a broader shift away from decades of protectionism towards deeper integration with developed economies. The deals could initially raise imports and\u2026",
-      "url": "https://m.economictimes.com/news/economy/foreign-trade/india-opens-to-free-trade-with-developed-world-in-historic-policy-pivot/articleshow/136785898.cms",
+      "title": "Democrats Voted to Revive the Obamacare Subsidies Illegal Aliens Allegedly Used to Steal $730 Million * The Gateway Pundit * by Antonio Graceffo",
+      "description": "Democrats Voted to Revive the Obamacare Subsidies Illegal Aliens Allegedly Used to Steal $730 Million * The Gateway Pundit * by Antonio Graceffothegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/democrats-voted-revive-obamacare-subsidies-illegal-aliens-allegedly/",
+      "source": "Thegatewaypundit.com",
+      "date": "2026-12-16",
+      "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/vp-vance-obama-care-cover-1200x630.png",
+      "category": "market"
+    },
+    {
+      "title": "The US Must Reject Trump's Obscene Racism and Get Ready to Welcome Climate Refugees",
+      "description": "You might die of heartbreak if you really set out to catalogue all the most racist actions of the Trump administration over the past two years. There were the symbolic\u2014say, the displays about slavery removed by the National Park Service, or the effort to scru\u2026",
+      "url": "https://billmckibben.substack.com/p/climate-immigration-and-disgusting",
+      "source": "Substack.com",
+      "date": "2026-12-16",
+      "image": "https://www.commondreams.org/media-library/flood-displaced-people-in-pakistan.jpg?id=56527739&width=1200&height=600&coordinates=0%2C340%2C0%2C340",
+      "category": "market"
+    },
+    {
+      "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+      "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first re\u2026",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge",
+      "date": "2026-12-16",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+      "category": "market"
+    },
+    {
+      "title": "Our Most-Read Stories of 2026",
+      "description": "Our Most-Read Stories of 2026Ben.Mattison\nWed, 12/16/2026 - 08:06\n\n Management in Practice\n<ul>\n <li>Alumni</li>\n <li>Leadership</li>\n <li>Politics and Policy</li>\n </ul>\n \n \n\n\n\n This year, faculty and alumni helped us explore the implications of AI for worke\u2026",
+      "url": "https://insights.som.yale.edu/insights/most-read-stories-of-2026",
+      "source": "Yale.edu",
+      "date": "2026-12-16",
+      "image": "https://insights.som.yale.edu/sites/default/files/styles/open_graph/public/2026-12/top%20insights%202026.png?h=8f74817f&itok=VuPTSx-Q",
+      "category": "market"
+    },
+    {
+      "title": "Dow Jones Live Updates: US stocks rebound as AI trade recovers ahead of economic data",
+      "description": "Dow Jones | Nasdaq | S&P 500 Live: US stock index futures rose on Wednesday as AI stocks drew investors after a pullback in the previous session, while markets awaited economic data for clues on how it will shape the Federal Reserve's policy path.",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
       "source": "Economictimes.com",
       "date": "2026-12-16",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1476616,resizemode-75,msid-136785898/news/economy/foreign-trade/india-opens-to-free-trade-with-developed-world-in-historic-policy-pivot.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Will inflation ever drop, and other key economic questions for 2027",
-      "description": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027.",
-      "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
-      "source": "CBS News",
-      "date": "2026-12-16",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/15/691f4dbb-a0cb-4d2a-9c33-97f6ded01a96/thumbnail/1200x630/cf1ce18442b36740f5c3cb95825a2adb/gettyimages-2272640213.jpg",
-      "category": "inflation"
-    },
-    {
-      "title": "Automatic Draft Registration Takes Effect Dec. 18; No Rule in Place, 4 Million Men Still Unregistered",
-      "description": "Section 535 of last year's defense policy law directs the Selective Service System to automatically register eligible men ages 18 through 25.",
-      "url": "https://www.military.com/automatic-draft-registration-takes-effect-dec-18-no-rule-in-place-and-4-million-men-still-unregistered",
-      "source": "Military.com",
-      "date": "2026-12-16",
-      "image": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/9756972.jpg?w=1600&h=900&fit=crop",
-      "category": "market"
-    },
-    {
-      "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
-      "description": "Bitcoin recovered before the US producer-price report, and stronger spot buying plus recurring ETF inflows would make a sustained rebound more convincing.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get \u2026",
-      "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
-      "source": "CryptoSlate",
-      "date": "2026-12-16",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-ladder-960x720.webp",
-      "category": "inflation"
-    },
-    {
-      "title": "Best of 2026: All Our Number One Story Picks",
-      "description": "Usually serious, always worthwhile, here's every story we chose for the number one slot in our Weekly Top 5.",
-      "url": "https://longreads.com/2026/12/16/best-of-2026-number-one-story-picks/",
-      "source": "Longreads.com",
-      "date": "2026-12-16",
-      "image": "https://i0.wp.com/longreads.com/wp-content/uploads/2026/12/All-Our-Number-Ones-Border.png?fit=2446%2C1446&ssl=1",
-      "category": "market"
-    },
-    {
-      "title": "To Stop Trump\u2019s Corruption, Look No Further Than Latin America",
-      "description": "In Venezuela, Honduras, Paraguay, and elsewhere, the Trump administration\u2019s alignment with corrupt figures deserves scrutiny.\nThe post To Stop Trump\u2019s Corruption, Look No Further Than Latin America appeared first on The American Prospect.",
-      "url": "https://prospect.org/2026/12/16/to-stop-trumps-corruption-look-no-further-than-latin-america/",
-      "source": "The American Prospect",
-      "date": "2026-12-16",
-      "image": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/12/Schlenker-Trump-Latin-America-121626.jpg?fit=2000%2C1333&ssl=1",
-      "category": "market"
-    },
-    {
-      "title": "Trump Is Denying Disaster Aid to Blue States, Leaving Residents to Suffer",
-      "description": "Bryce Covert\n\n\n\n\u201cIt would be nice if you could believe your federal government had your back,\u201d said a Colorado homeowner whose house was destroyed in a wildfire.\r\n\n\r\n\n\nThe post Trump Is Denying Disaster Aid to Blue States, Leaving Residents to Suffer appeared\u2026",
-      "url": "https://www.thenation.com/article/politics/trump-fema-disaster-aid-blue-states/",
-      "source": "Thenation.com",
-      "date": "2026-12-16",
-      "image": "https://www.thenation.com/wp-content/uploads/2026/12/aspen-acres-fire-colorado-gt-img.jpg?format=jpg",
+      "image": "https://economictimes.indiatimes.com/thumb/msid-136792000,width-1200,height-900,resizemode-4,imglength-204688/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026.jpg",
       "category": "central_bank"
     }
   ],
@@ -569,7 +569,7 @@
       "platinum_usd_oz": 1366.36
     }
   ],
-  "timestamp": "2026-12-17T15:44:24.660634+05:30",
+  "timestamp": "2026-12-17T19:06:19.755361+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
