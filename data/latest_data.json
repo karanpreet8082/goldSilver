@@ -1,0 +1,578 @@
+{
+  "prices": {
+    "gold": {
+      "price_per_gram_inr": 11284.42,
+      "price_usd_oz": 3788.78,
+      "change_percent": -1.15,
+      "change_value_usd": -44.12,
+      "price_per_10g_inr": 112844.24
+    },
+    "silver": {
+      "price_per_gram_inr": 136.1,
+      "price_usd_oz": 45.7,
+      "change_percent": -2.78,
+      "change_value_usd": -1.31,
+      "price_per_kg_inr": 136101.33
+    },
+    "platinum": {
+      "price_per_gram_inr": 4069.52,
+      "price_usd_oz": 1366.36,
+      "change_percent": -2.15,
+      "change_value_usd": -30.02
+    },
+    "currencies": {
+      "USD_INR": 92.6379,
+      "EUR_INR": 100.792,
+      "GBP_INR": 120.8268,
+      "JPY_INR": 0.575,
+      "CHF_INR": 108.4372,
+      "AUD_INR": 61.0947,
+      "CAD_INR": 64.8816,
+      "SGD_INR": 71.6734
+    },
+    "gold_silver_ratio": 82.91,
+    "timestamp": "2026-12-10T03:29:21.688333",
+    "source": "GoldAPI"
+  },
+  "currencies": {
+    "USD_INR": 92.6379,
+    "EUR_INR": 100.792,
+    "GBP_INR": 120.8268,
+    "JPY_INR": 0.575,
+    "CHF_INR": 108.4372,
+    "AUD_INR": 61.0947,
+    "CAD_INR": 64.8816,
+    "SGD_INR": 71.6734
+  },
+  "analysis": {
+    "gold": {
+      "metal": "gold",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
+      },
+      "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-19T12:37:43.940049",
+      "source": "rule-based"
+    },
+    "silver": {
+      "metal": "silver",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
+      },
+      "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-19T12:37:44.000357",
+      "source": "rule-based"
+    },
+    "platinum": {
+      "metal": "platinum",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
+      },
+      "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-19T12:37:44.054841",
+      "source": "rule-based"
+    }
+  },
+  "technical": {
+    "gold": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -8.4% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 112844.24,
+      "resistance": 134616.17,
+      "current_price": 112844.24,
+      "ma_short": 118491.57,
+      "ma_long": 125263.65,
+      "trend_score": -3.5
+    },
+    "silver": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -13.4% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 136101.33,
+      "resistance": 203128.02,
+      "current_price": 136101.33,
+      "ma_short": 147908.53,
+      "ma_long": 172825.28,
+      "trend_score": -3.5
+    },
+    "platinum": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -12.6% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 4069.52,
+      "resistance": 5662.91,
+      "current_price": 4069.52,
+      "ma_short": 4386.2,
+      "ma_long": 4918.79,
+      "trend_score": -3.5
+    }
+  },
+  "news": [
+    {
+      "title": "Bitcoin\u2019s world of peril deepens as safe bonds offer nearly 5%",
+      "description": "Bitcoin faces mounting pressure as rising US Treasury yields and a stronger dollar make safer investments increasingly attractive. With government bonds offering nearly 5% returns, the cryptocurrency\u2019s lack of income, declining prices and weakening investor demand are challenging its appeal among in",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
+      "source": "Economic Times Markets",
+      "date": "2026-12-19",
+      "image": "",
+      "category": "currency"
+    },
+    {
+      "title": "Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back",
+      "description": "The BLF claimed over 100 Pakistani personnel died during an operation in Pasni, where fighters reportedly targeted military installations. The casualty and damage claims remain independently unverified. The group denied responsibility for civilian deaths and \u2026",
+      "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistans-gwadar-dream-wobbles-as-blf-claims-100-plus-military-deaths-china-scales-back/articleshow/136851259.cms",
+      "source": "The Times of India",
+      "date": "2026-12-18",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136851587/136851587.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "I toured Cathay Pacific's new JFK lounge. It has a rare perk offered at only a few airports worldwide.",
+      "description": "Cathay Pacific's new lounge at JFK features shower suites, a noodle bar, and direct lounge-to-plane boarding. See inside.",
+      "url": "https://www.businessinsider.com/cathay-pacific-lounge-jfk-amenities-tour-2026-12",
+      "source": "Business Insider",
+      "date": "2026-12-18",
+      "image": "https://i.insider.com/6b230d0a4ded2f4fadf42cf1?width=1200&format=jpeg",
+      "category": "market"
+    },
+    {
+      "title": "Indian crypto exchanges remain positive even as Bitcoin falls 50% this year",
+      "description": "Bitcoin fell nearly 14 per cent on December 3, touching about $50,800, and slid to about $40,900 on December 5, its lowest since January 2024",
+      "url": "https://www.business-standard.com/markets/cryptocurrency/indian-crypto-exchanges-remain-positive-even-as-bitcoin-falls-50-this-year-126121800670_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-18",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/14/full/1794627587-1687.jpg",
+      "category": "market"
+    },
+    {
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "description": "OKX attributed a 22-fold increase in European trading volume to regulated derivatives as Coinbase and Kraken expanded their offerings in the region.",
+      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+      "source": "Cointelegraph",
+      "date": "2026-12-18",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu-1280x854.webp",
+      "category": "currency"
+    },
+    {
+      "title": "I\u2019m Going to Offer to Help My Dear Colleague at Christmas. Everyone Else Will Be Furious When They Find Out.",
+      "description": "I don't owe them!",
+      "url": "https://slate.com/advice/2026/12/money-advice-christmas-shift-favor.html",
+      "source": "Slate Magazine",
+      "date": "2026-12-18",
+      "image": "https://compote.slate.com/images/30c93073-2f2d-4d5e-914a-bb73f28342ba.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1200",
+      "category": "market"
+    },
+    {
+      "title": "These 4 technical signals point to a tough start to 2027 for the stock market",
+      "description": "Bank of America pointed to four signals that suggest stocks will be on a rocky path as 2027 kicks off.",
+      "url": "https://www.businessinsider.com/bank-of-america-stock-market-technical-signals-2027-outlook-2026-12",
+      "source": "Business Insider",
+      "date": "2026-12-18",
+      "image": "https://i.insider.com/6b243ac9018aaec4473c1da1?width=1200&format=jpeg",
+      "category": "market"
+    },
+    {
+      "title": "PC Jeweller to invest up to \u20b9750 crore in subsidiary for new jewellery line",
+      "description": "PC Jeweller Ltd on Friday said its board has approved an investment of up to Rs 750 crore in its wholly-owned subsidiary Luxury Products Trendsetter Pvt Ltd, to fund working capital requirements for the launch of a new product line featuring demi-fine, lightw\u2026",
+      "url": "https://www.business-standard.com/companies/news/pc-jeweller-to-invest-up-to-750-crore-in-subsidiary-for-new-jewellery-line-126121800571_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-18",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-01/27/full/1769526579-4126.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
+      "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r\u2026",
+      "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-18",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-100074,resizemode-75,msid-136843404/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum.jpg",
+      "category": "currency"
+    },
+    {
+      "title": "Sensex today | Stock Market Highlights: Sensex, Nifty close marginally firmer; BSE ends over 9% firmer",
+      "description": "Sensex, Nifty, Share Prices Updates: Benchmark indices Sensex and Nifty ended a shade firmer on Friday. The Sensex ended 67.85 pts or 0.08% positive at 83,654.40, and Nifty 50 settled with 68.30 pts or 0.27% gains at 25,728.55.",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-18",
+      "image": "https://bl-i.thgim.com/public/incoming/bxb7e7/article71276756.ece/alternates/LANDSCAPE_1200/iStock-1035988708.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Indian investors are buying gold ETFs while US and Chinese markets see outflows: Should you be cautious in 2027 too?",
+      "description": "Indian gold ETFs attracted $1 billion in inflows in November, while the US and China recorded outflows of $1,191.9 million and $983.9 million, respectively. Here's what experts say about the divergence and how Indian investors should position their portfolios\u2026",
+      "url": "https://www.livemint.com/money/personal-finance/indian-investors-are-buying-gold-etfs-while-us-and-chinese-markets-see-outflows-should-you-be-cautious-in-2027-too-11797582367451.html",
+      "source": "Livemint",
+      "date": "2026-12-18",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/goldee_1797585376094_r2ew_1797585381088_jQFZ_0988dc52-8897-4b58-83ee-08734a41f0f8_stAx.png",
+      "category": "metals"
+    },
+    {
+      "title": "Sensex, Nifty recover early losses; BSE up 7.69%",
+      "description": "The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-recover-early-losses-bse-up-769/article71830258.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-18",
+      "image": "https://bl-i.thgim.com/public/incoming/67nt27/article71825789.ece/alternates/LANDSCAPE_1200/PO06_Chart_2.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
+      "description": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
+      "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-18",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-06/03/full/1780456847-2904.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Gold and silver price: Yellow and white metal becomes cheaper; see latest rates",
+      "description": "Gold and silver prices fell on Friday. Prices fell in both the retail market and the futures market. However, in contrast to the domestic market, prices rose in the international market. Check out the latest gold and silver rates in major Indian cities here.",
+      "url": "https://www.news9live.com/business/personal-finance/gold-and-silver-price-yellow-and-white-metal-becomes-cheaper-see-latest-rates-3034289",
+      "source": "News9live.com",
+      "date": "2026-12-18",
+      "image": "https://images.news9live.com/wp-content/uploads/2026/12/gold-silver-getty-3.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "Gold set for second weekly fall as Fed rate concerns loom",
+      "description": "Spot gold was down 0.6% at $3,672.29 per \u200counce by 0436 GMT, while US gold futures for February delivery fell 1.2% to $3,690.60",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/article71829908.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-18",
+      "image": "https://bl-i.thgim.com/public/incoming/ze56nk/article71829943.ece/alternates/LANDSCAPE_1200/iStock-133998150.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Gold rate in Bengaluru today: 24K, 22K and 18K prices fall; check latest rates per 10 grams on Friday, 18 December 2026",
+      "description": "Gold prices in Bengaluru declined on 18 December 2026, with 24-carat gold falling 0.97% to  \u20b91,25,980 per 10 grams. Check the latest 22K and 18K gold rates, weekly price movement and important buying considerations.",
+      "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-24k-22k-and-18k-prices-fall-check-latest-rates-per-10-grams-on-friday-18-december-2026-11797568636233.html",
+      "source": "Livemint",
+      "date": "2026-12-18",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/COMMODITIES-RESEARCH-GOLDMAN-SACHS-0_1766736831053_1766736849288_1797568826545_mZSW_799d99bc-9936-4063-a603-f22bf46c0e28_Jhto.JPG",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Large-, mid- and small-cap mutual funds, debt, gold, silver ETFs, global funds: How to position your portfolio for 2027?",
+      "description": "As 2026 draws to a close, investors need to reassess their portfolios for the new year. From equity mutual funds and gold ETFs to global investments and debt funds, here are key asset allocation considerations for the year ahead.",
+      "url": "https://www.livemint.com/money/personal-finance/large-mid-and-small-cap-mutual-funds-debt-gold-silver-etfs-global-funds-how-to-position-your-portfolio-for-2027-11797559742471.html",
+      "source": "Livemint",
+      "date": "2026-12-18",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/porrr_1797563694602_oyxX_1797563698862_XFPU_c0e562cf-fbec-4b83-92bd-90491d82651a_Hist.png",
+      "category": "metals"
+    },
+    {
+      "title": "beahiv added to PyPI",
+      "description": "BEAHIV: a fast, equal-area hexagonal grid index, with variable size and orientation for EPSG:27700",
+      "url": "https://pypi.org/project/beahiv/",
+      "source": "Pypi.org",
+      "date": "2026-12-18",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "Varanasi to host 2-day philatelic exhibition from today",
+      "description": "Varanasi East Division hosts VARANASIPEX-2026 philatelic exhibition Dec 19-20 at Varanasi Head Post Office; free entry, special cover & postcard.",
+      "url": "https://timesofindia.indiatimes.com/city/varanasi/varanasi-to-host-2-day-philatelic-exhibition-from-today/articleshow/136852460.cms",
+      "source": "The Times of India",
+      "date": "2026-12-18",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Mobile Public Health Emergency Operations Centres in Africa",
+      "description": "How mobile PHEOCs use portable infrastructure, solar-powered ICT, offline data and real field coordination to respond to health emergencies in remote settings.",
+      "url": "https://evertbopp.com/2026/12/18/mobile-public-health-emergency-operations-centre-africa/",
+      "source": "Evertbopp.com",
+      "date": "2026-12-18",
+      "image": "https://evertbopp.com/wp-content/uploads/2026/12/image_post_mobile_pheoc_africa_web.jpg",
+      "category": "market"
+    },
+    {
+      "title": "6 Muslims among 20 candidates in BSP\u2019s third list",
+      "description": "BSP\u2019s third UP poll list names 20 candidates, including 6 Muslims and 2 women; party has declared 70 so far with 18 Muslims, 24 upper castes, 6 women.",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/6-muslims-among-20-candidates-in-bsps-third-list/articleshow/136852409.cms",
+      "source": "The Times of India",
+      "date": "2026-12-18",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136852406/136852406.jpg",
+      "category": "market"
+    },
+    {
+      "title": "5 Million Downloads in About 1 Year Since Launch: Tabelog's Multilingual App for Travelers to Japan",
+      "description": "-Kakaku.com, Inc. operates Tabelog (https://tabelog.com/en/), one of Japan's largest(*1) restaurant search and reservation services, offering a smartphone ...",
+      "url": "https://en.antaranews.com/news/450611/5-million-downloads-in-about-1-year-since-launch-tabelogs-multilingual-app-for-travelers-to-japan",
+      "source": "Antaranews.com",
+      "date": "2026-12-18",
+      "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/18/rilis-tabelog.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Rs 1.54cr barrier to keep traffic noise away from Int\u2019l Cricket Stadium",
+      "description": "NHAI installs \u20b91.54 crore, 1,316 m noise barrier on Varanasi Ring Road near Ganjari International Cricket Stadium to cut traffic noise and improve safety.",
+      "url": "https://timesofindia.indiatimes.com/city/varanasi/rs-1-54cr-barrier-to-keep-traffic-noise-away-from-intl-cricket-stadium/articleshow/136852341.cms",
+      "source": "The Times of India",
+      "date": "2026-12-18",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136852334/136852334.jpg",
+      "category": "market"
+    },
+    {
+      "title": "NEPSE edges up marginally as turnover reaches Rs 2.85 billion",
+      "description": "KATHMANDU: The Nepal Stock Exchange (NEPSE) index posted a marginal gain of 0.13 points on Friday to close at 2,571.38, despite declining share prices across most sectors. According to the Nepal Stock Exchange, the Sensitive Index, which tracks the performanc\u2026",
+      "url": "https://english.khabarhub.com/2026/18/579914/",
+      "source": "Khabarhub.com",
+      "date": "2026-12-18",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2025/01/nepse.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "description": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "source": "Al Jazeera English",
+      "date": "2026-12-18",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2510a575d8-1797591205.jpg?resize=1920%2C1440",
+      "category": "geopolitics"
+    },
+    {
+      "title": "First Amendment Ruling Halts Early ABC License Reviews\u2014FCC Keeps Disney Diversity Inquiry Open",
+      "description": "After a federal judge halted the Federal Communications Commission\u2019s push for early license reviews at eight Disney-owned ABC television stations, FCC Chair Brendan Carr said Thursday, December 17, 2026, that the agency\u2019s inquiry into Disney\u2019s diversity pract\u2026",
+      "url": "https://insidethemagic.net/2026/12/despite-court-licensing-loss-fcc-chair-says-its-still-investigating-disneys-diversity-practices-rl1/",
+      "source": "Inside the Magic",
+      "date": "2026-12-18",
+      "image": "https://insidethemagic.net/wp-content/uploads/2023/05/united-states-parks-josh-d-amaro.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Civilians Can Now Pack Heat in National Park Visitor Centers, Agency Announces",
+      "description": "This story was originally published by the Guardian and is reproduced here as part of the Climate Desk collaboration. Visitors to national parks are now allowed to carry firearms inside publicly accessible areas of federal buildings such as visitor centers, t\u2026",
+      "url": "https://www.motherjones.com/politics/2026/12/national-parks-guns-restrictions-rules-loosened-trump-administration/",
+      "source": "Mother Jones",
+      "date": "2026-12-18",
+      "image": "https://www.motherjones.com/wp-content/uploads/2026/12/2000-joshuatree-12172026.jpg?w=1200&h=630&crop=1",
+      "category": "central_bank"
+    },
+    {
+      "title": "Trump Sent Military Lawyers to Immigration Courts. They\u2019ve Ordered More Than 10,000 Deportations.",
+      "description": "This article first appeared on The War Horse, an award-winning nonprofit news organization educating the public on military service. Subscribe to their newsletter. A gay man who feared persecution in his homeland and found love in New York City. A mother of f\u2026",
+      "url": "https://www.motherjones.com/politics/2026/12/trump-sent-military-lawyers-to-immigration-courts-theyve-ordered-more-than-10000-deportations/",
+      "source": "Mother Jones",
+      "date": "2026-12-18",
+      "image": "https://www.motherjones.com/wp-content/uploads/2026/12/20261218_Military-Immigration-Judges_A.png?w=1200&h=630&crop=1",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Budget, ballots and beyond: 5 forces that will shape the 2027 market",
+      "description": "Five forces shaping 2027 markets: Budget triggers, AI disruption, Indo-US deal, interest-rate shifts, and pivotal state elections.",
+      "url": "https://www.thehindubusinessline.com/markets/budget-ballots-and-beyond-5-forces-that-will-shape-the-2027-market/article71830771.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-18",
+      "image": "https://bl-i.thgim.com/public/incoming/lx4u7j/article71831003.ece/alternates/LANDSCAPE_1200/05_RVM_7255.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Medicaid recipients can volunteer to meet new work requirements. Millions could still lose coverage",
+      "description": "New Medicaid work requirements take effect next month, allowing recipients to keep coverage by volunteering",
+      "url": "https://abcnews.com/Business/wireStory/medicaid-recipients-volunteer-meet-new-work-requirements-millions-139032694",
+      "source": "Abcnews.com",
+      "date": "2026-12-18",
+      "image": "https://i.abcnewsfe.com/a/f479b787-1898-4e50-ba40-e787b546e204/wirestory_74f1e87de084ff13ddf785608c27f503_16x9.jpg?w=1600",
+      "category": "market"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-05-15",
+      "week": "2026-W20",
+      "gold_10g": 140736.5,
+      "silver_kg": 243170.57,
+      "platinum_g": 6206.5,
+      "gold_usd_oz": 4568.35,
+      "silver_usd_oz": 78.93,
+      "platinum_usd_oz": 2014.65
+    },
+    {
+      "date": "2026-06-07",
+      "week": "2026-W23",
+      "gold_10g": 132593.54,
+      "silver_kg": 207602.87,
+      "platinum_g": 5449.55,
+      "gold_usd_oz": 4328.87,
+      "silver_usd_oz": 67.78,
+      "platinum_usd_oz": 1779.15
+    },
+    {
+      "date": "2026-06-09",
+      "week": "2026-W24",
+      "gold_10g": 133318.07,
+      "silver_kg": 210317.38,
+      "platinum_g": 5419.88,
+      "gold_usd_oz": 4331.37,
+      "silver_usd_oz": 68.33,
+      "platinum_usd_oz": 1760.87
+    },
+    {
+      "date": "2026-07-05",
+      "week": "2026-W27",
+      "gold_10g": 127936.35,
+      "silver_kg": 191162.72,
+      "platinum_g": 5033.18,
+      "gold_usd_oz": 4175.01,
+      "silver_usd_oz": 62.38,
+      "platinum_usd_oz": 1642.5
+    },
+    {
+      "date": "2026-07-09",
+      "week": "2026-W28",
+      "gold_10g": 126264.96,
+      "silver_kg": 181656.12,
+      "platinum_g": 4961.56,
+      "gold_usd_oz": 4107.77,
+      "silver_usd_oz": 59.1,
+      "platinum_usd_oz": 1614.14
+    },
+    {
+      "date": "2026-08-02",
+      "week": "2026-W31",
+      "gold_10g": 124137.93,
+      "silver_kg": 176726.94,
+      "platinum_g": 5060.13,
+      "gold_usd_oz": 4043.21,
+      "silver_usd_oz": 57.56,
+      "platinum_usd_oz": 1648.1
+    },
+    {
+      "date": "2026-08-09",
+      "week": "2026-W32",
+      "gold_10g": 132963.64,
+      "silver_kg": 194759.63,
+      "platinum_g": 5359.45,
+      "gold_usd_oz": 4341.91,
+      "silver_usd_oz": 63.6,
+      "platinum_usd_oz": 1750.12
+    },
+    {
+      "date": "2026-09-06",
+      "week": "2026-W36",
+      "gold_10g": 134616.17,
+      "silver_kg": 201167.03,
+      "platinum_g": 5540.25,
+      "gold_usd_oz": 4430.18,
+      "silver_usd_oz": 66.2,
+      "platinum_usd_oz": 1823.28
+    },
+    {
+      "date": "2026-09-09",
+      "week": "2026-W37",
+      "gold_10g": 134261.82,
+      "silver_kg": 203128.02,
+      "platinum_g": 5662.91,
+      "gold_usd_oz": 4403.59,
+      "silver_usd_oz": 66.62,
+      "platinum_usd_oz": 1857.35
+    },
+    {
+      "date": "2026-10-04",
+      "week": "2026-W40",
+      "gold_10g": 128317.21,
+      "silver_kg": 187028.65,
+      "platinum_g": 5271.44,
+      "gold_usd_oz": 4142.33,
+      "silver_usd_oz": 60.38,
+      "platinum_usd_oz": 1701.72
+    },
+    {
+      "date": "2026-10-09",
+      "week": "2026-W41",
+      "gold_10g": 130198.6,
+      "silver_kg": 187649.77,
+      "platinum_g": 5237.36,
+      "gold_usd_oz": 4179.89,
+      "silver_usd_oz": 60.24,
+      "platinum_usd_oz": 1681.4
+    },
+    {
+      "date": "2026-11-01",
+      "week": "2026-W44",
+      "gold_10g": 118437.13,
+      "silver_kg": 150153.09,
+      "platinum_g": 4387.55,
+      "gold_usd_oz": 3875.65,
+      "silver_usd_oz": 49.13,
+      "platinum_usd_oz": 1435.75
+    },
+    {
+      "date": "2026-11-08",
+      "week": "2026-W45",
+      "gold_10g": 123202.59,
+      "silver_kg": 157176.22,
+      "platinum_g": 4656.78,
+      "gold_usd_oz": 4071.67,
+      "silver_usd_oz": 51.94,
+      "platinum_usd_oz": 1539
+    },
+    {
+      "date": "2026-11-09",
+      "week": "2026-W46",
+      "gold_10g": 124312.48,
+      "silver_kg": 159630.43,
+      "platinum_g": 4690.45,
+      "gold_usd_oz": 4110.88,
+      "silver_usd_oz": 52.79,
+      "platinum_usd_oz": 1551.08
+    },
+    {
+      "date": "2026-12-06",
+      "week": "2026-W49",
+      "gold_10g": 113606.98,
+      "silver_kg": 138726.15,
+      "platinum_g": 4128.04,
+      "gold_usd_oz": 3795.53,
+      "silver_usd_oz": 46.35,
+      "platinum_usd_oz": 1379.15
+    },
+    {
+      "date": "2026-12-10",
+      "week": "2026-W50",
+      "gold_10g": 112844.24,
+      "silver_kg": 136101.33,
+      "platinum_g": 4069.52,
+      "gold_usd_oz": 3788.78,
+      "silver_usd_oz": 45.7,
+      "platinum_usd_oz": 1366.36
+    }
+  ],
+  "timestamp": "2026-12-19T18:07:44.065579+05:30",
+  "run_info": {
+    "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
+    "timezone": "Asia/Kolkata",
+    "source": "GoldAPI"
+  }
+}
