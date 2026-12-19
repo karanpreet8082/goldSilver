@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-19T09:29:45.898122",
+      "timestamp": "2026-12-19T12:37:43.940049",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-19T09:29:45.948838",
+      "timestamp": "2026-12-19T12:37:44.000357",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-19T09:29:45.994828",
+      "timestamp": "2026-12-19T12:37:44.054841",
       "source": "rule-based"
     }
   },
@@ -137,13 +137,76 @@
   },
   "news": [
     {
-      "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
-      "description": "Gold and silver witnessed record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking. While near-term prospects remain cautious, central bank purchases, geopolitical risks and industrial demand support a constructive long-term outlook.",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
+      "title": "Bitcoin\u2019s world of peril deepens as safe bonds offer nearly 5%",
+      "description": "Bitcoin faces mounting pressure as rising US Treasury yields and a stronger dollar make safer investments increasingly attractive. With government bonds offering nearly 5% returns, the cryptocurrency\u2019s lack of income, declining prices and weakening investor demand are challenging its appeal among in",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-19",
       "image": "",
+      "category": "currency"
+    },
+    {
+      "title": "Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back",
+      "description": "The BLF claimed over 100 Pakistani personnel died during an operation in Pasni, where fighters reportedly targeted military installations. The casualty and damage claims remain independently unverified. The group denied responsibility for civilian deaths and \u2026",
+      "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistans-gwadar-dream-wobbles-as-blf-claims-100-plus-military-deaths-china-scales-back/articleshow/136851259.cms",
+      "source": "The Times of India",
+      "date": "2026-12-18",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136851587/136851587.jpg",
       "category": "geopolitics"
+    },
+    {
+      "title": "I toured Cathay Pacific's new JFK lounge. It has a rare perk offered at only a few airports worldwide.",
+      "description": "Cathay Pacific's new lounge at JFK features shower suites, a noodle bar, and direct lounge-to-plane boarding. See inside.",
+      "url": "https://www.businessinsider.com/cathay-pacific-lounge-jfk-amenities-tour-2026-12",
+      "source": "Business Insider",
+      "date": "2026-12-18",
+      "image": "https://i.insider.com/6b230d0a4ded2f4fadf42cf1?width=1200&format=jpeg",
+      "category": "market"
+    },
+    {
+      "title": "Indian crypto exchanges remain positive even as Bitcoin falls 50% this year",
+      "description": "Bitcoin fell nearly 14 per cent on December 3, touching about $50,800, and slid to about $40,900 on December 5, its lowest since January 2024",
+      "url": "https://www.business-standard.com/markets/cryptocurrency/indian-crypto-exchanges-remain-positive-even-as-bitcoin-falls-50-this-year-126121800670_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-18",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/14/full/1794627587-1687.jpg",
+      "category": "market"
+    },
+    {
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "description": "OKX attributed a 22-fold increase in European trading volume to regulated derivatives as Coinbase and Kraken expanded their offerings in the region.",
+      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+      "source": "Cointelegraph",
+      "date": "2026-12-18",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu-1280x854.webp",
+      "category": "currency"
+    },
+    {
+      "title": "I\u2019m Going to Offer to Help My Dear Colleague at Christmas. Everyone Else Will Be Furious When They Find Out.",
+      "description": "I don't owe them!",
+      "url": "https://slate.com/advice/2026/12/money-advice-christmas-shift-favor.html",
+      "source": "Slate Magazine",
+      "date": "2026-12-18",
+      "image": "https://compote.slate.com/images/30c93073-2f2d-4d5e-914a-bb73f28342ba.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1200",
+      "category": "market"
+    },
+    {
+      "title": "These 4 technical signals point to a tough start to 2027 for the stock market",
+      "description": "Bank of America pointed to four signals that suggest stocks will be on a rocky path as 2027 kicks off.",
+      "url": "https://www.businessinsider.com/bank-of-america-stock-market-technical-signals-2027-outlook-2026-12",
+      "source": "Business Insider",
+      "date": "2026-12-18",
+      "image": "https://i.insider.com/6b243ac9018aaec4473c1da1?width=1200&format=jpeg",
+      "category": "market"
+    },
+    {
+      "title": "PC Jeweller to invest up to \u20b9750 crore in subsidiary for new jewellery line",
+      "description": "PC Jeweller Ltd on Friday said its board has approved an investment of up to Rs 750 crore in its wholly-owned subsidiary Luxury Products Trendsetter Pvt Ltd, to fund working capital requirements for the launch of a new product line featuring demi-fine, lightw\u2026",
+      "url": "https://www.business-standard.com/companies/news/pc-jeweller-to-invest-up-to-750-crore-in-subsidiary-for-new-jewellery-line-126121800571_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-18",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-01/27/full/1769526579-4126.jpg",
+      "category": "market"
     },
     {
       "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
@@ -155,67 +218,13 @@
       "category": "currency"
     },
     {
-      "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-      "description": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves r\u2026",
-      "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
-      "source": "Economictimes.com",
+      "title": "Sensex today | Stock Market Highlights: Sensex, Nifty close marginally firmer; BSE ends over 9% firmer",
+      "description": "Sensex, Nifty, Share Prices Updates: Benchmark indices Sensex and Nifty ended a shade firmer on Friday. The Sensex ended 67.85 pts or 0.08% positive at 83,654.40, and Nifty 50 settled with 68.30 pts or 0.27% gains at 25,728.55.",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece",
+      "source": "BusinessLine",
       "date": "2026-12-18",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-100074,resizemode-75,msid-136843404/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook.jpg",
-      "category": "currency"
-    },
-    {
-      "title": "Gold loan margin call: Use savings or borrow elsewhere?",
-      "description": "If your gold loan gets a margin call, use surplus cash and liquid investments first, and borrow again only if you can see how you will repay it",
-      "url": "https://www.business-standard.com/markets/news/gold-loan-margin-call-use-savings-or-borrow-elsewhere-126121800425_1.html",
-      "source": "Business Standard",
-      "date": "2026-12-18",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-03/28/full/1743186093-8964.jpg",
-      "category": "metals"
-    },
-    {
-      "title": "Genesis Minerals Shares Sink 7% in Heavy Trading as Gold Miner Prepares for ASX 50 Entry and Gold Stocks Slump",
-      "description": "Genesis Minerals shares fell 6.9% in heavy trading before joining the S&P/ASX 50, while weak gold stocks and recent merger-related volatility weighed on sentiment.",
-      "url": "https://www.ibtimes.com.au/genesis-minerals-shares-fall-before-asx-50-inclusion-1880893",
-      "source": "Ibtimes.com.au",
-      "date": "2026-12-18",
-      "image": "https://d.ibtimes.com.au/en/full/1897101/genesis-minerals-shares-jump-nearly-15-gold-rebounds.png?w=1600&h=900&l=77&t=70&q=88&f=cc7431668cc93d20388c09ad452ffc87",
-      "category": "metals"
-    },
-    {
-      "title": "Gold and silver price: Yellow and white metal becomes cheaper; see latest rates",
-      "description": "Gold and silver prices fell on Friday. Prices fell in both the retail market and the futures market. However, in contrast to the domestic market, prices rose in the international market. Check out the latest gold and silver rates in major Indian cities here.",
-      "url": "https://www.news9live.com/business/personal-finance/gold-and-silver-price-yellow-and-white-metal-becomes-cheaper-see-latest-rates-3034289",
-      "source": "News9live.com",
-      "date": "2026-12-18",
-      "image": "https://images.news9live.com/wp-content/uploads/2026/12/gold-silver-getty-3.jpg",
-      "category": "metals"
-    },
-    {
-      "title": "\u2018Datuks\u2019 probed over suspected gold investment scam",
-      "description": "Bukit Aman says checks are under way to determine if the titles were used to deceive victims.",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/datuks-probed-over-suspected-gold-investment-scam",
-      "source": "Free Malaysia Today",
-      "date": "2026-12-18",
-      "image": null,
-      "category": "metals"
-    },
-    {
-      "title": "Gold rate in Bengaluru today: 24K, 22K and 18K prices fall; check latest rates per 10 grams on Friday, 18 December 2026",
-      "description": "Gold prices in Bengaluru declined on 18 December 2026, with 24-carat gold falling 0.97% to  \u20b91,25,980 per 10 grams. Check the latest 22K and 18K gold rates, weekly price movement and important buying considerations.",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-24k-22k-and-18k-prices-fall-check-latest-rates-per-10-grams-on-friday-18-december-2026-11797568636233.html",
-      "source": "Livemint",
-      "date": "2026-12-18",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/COMMODITIES-RESEARCH-GOLDMAN-SACHS-0_1766736831053_1766736849288_1797568826545_mZSW_799d99bc-9936-4063-a603-f22bf46c0e28_Jhto.JPG",
-      "category": "supply_demand"
-    },
-    {
-      "title": "V'landys intervenes to end Wests Tigers boardroom stoush",
-      "description": "The NRL will have a direct say in the running of Wests Tigers as Peter V'landys moves to end the constant boardroom battles that have engulfed the club in recent years.",
-      "url": "https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068",
-      "source": "ABC News (AU)",
-      "date": "2026-12-18",
-      "image": "https://live-production.wcms.abc-cdn.net.au/94f7277bd991c5d55f93a58b4f7ffacd?impolicy=wcms_crop_resize&cropH=1680&cropW=2983&xPos=8&yPos=25&width=862&height=485",
-      "category": "central_bank"
+      "image": "https://bl-i.thgim.com/public/incoming/bxb7e7/article71276756.ece/alternates/LANDSCAPE_1200/iStock-1035988708.jpg",
+      "category": "market"
     },
     {
       "title": "Indian investors are buying gold ETFs while US and Chinese markets see outflows: Should you be cautious in 2027 too?",
@@ -245,6 +254,15 @@
       "category": "central_bank"
     },
     {
+      "title": "Gold and silver price: Yellow and white metal becomes cheaper; see latest rates",
+      "description": "Gold and silver prices fell on Friday. Prices fell in both the retail market and the futures market. However, in contrast to the domestic market, prices rose in the international market. Check out the latest gold and silver rates in major Indian cities here.",
+      "url": "https://www.news9live.com/business/personal-finance/gold-and-silver-price-yellow-and-white-metal-becomes-cheaper-see-latest-rates-3034289",
+      "source": "News9live.com",
+      "date": "2026-12-18",
+      "image": "https://images.news9live.com/wp-content/uploads/2026/12/gold-silver-getty-3.jpg",
+      "category": "metals"
+    },
+    {
       "title": "Gold set for second weekly fall as Fed rate concerns loom",
       "description": "Spot gold was down 0.6% at $3,672.29 per \u200counce by 0436 GMT, while US gold futures for February delivery fell 1.2% to $3,690.60",
       "url": "https://www.thehindubusinessline.com/markets/gold/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom/article71829908.ece",
@@ -252,6 +270,15 @@
       "date": "2026-12-18",
       "image": "https://bl-i.thgim.com/public/incoming/ze56nk/article71829943.ece/alternates/LANDSCAPE_1200/iStock-133998150.jpg",
       "category": "central_bank"
+    },
+    {
+      "title": "Gold rate in Bengaluru today: 24K, 22K and 18K prices fall; check latest rates per 10 grams on Friday, 18 December 2026",
+      "description": "Gold prices in Bengaluru declined on 18 December 2026, with 24-carat gold falling 0.97% to  \u20b91,25,980 per 10 grams. Check the latest 22K and 18K gold rates, weekly price movement and important buying considerations.",
+      "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-24k-22k-and-18k-prices-fall-check-latest-rates-per-10-grams-on-friday-18-december-2026-11797568636233.html",
+      "source": "Livemint",
+      "date": "2026-12-18",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/COMMODITIES-RESEARCH-GOLDMAN-SACHS-0_1766736831053_1766736849288_1797568826545_mZSW_799d99bc-9936-4063-a603-f22bf46c0e28_Jhto.JPG",
+      "category": "supply_demand"
     },
     {
       "title": "Large-, mid- and small-cap mutual funds, debt, gold, silver ETFs, global funds: How to position your portfolio for 2027?",
@@ -263,148 +290,121 @@
       "category": "metals"
     },
     {
-      "title": "Economic Digest: A Snapshot of Nepal\u2019s Business News",
-      "description": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal\u2019s latest economic and institutional developments present a mixed picture, highlighting persistent\u2026",
-      "url": "https://english.khabarhub.com/2026/18/579794/",
-      "source": "Khabarhub.com",
+      "title": "beahiv added to PyPI",
+      "description": "BEAHIV: a fast, equal-area hexagonal grid index, with variable size and orientation for EPSG:27700",
+      "url": "https://pypi.org/project/beahiv/",
+      "source": "Pypi.org",
       "date": "2026-12-18",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/Economic-Digest.jpg",
+      "image": null,
       "category": "market"
     },
     {
-      "title": "AI data centers could trigger rolling power outages in the US starting in 2027, grid operator warns",
-      "description": "Major US grid operator PJM Interconnection warns that booming AI data center demand is growing far faster than new power plants and transmission lines can be built, raising the risk of rolling outages unless large facilities curb usage.",
-      "url": "https://me.mashable.com/tech/79324/ai-data-centers-could-trigger-rolling-power-outages-in-the-us-starting-in-2027-grid-operator-warns",
-      "source": "Mashable",
+      "title": "Varanasi to host 2-day philatelic exhibition from today",
+      "description": "Varanasi East Division hosts VARANASIPEX-2026 philatelic exhibition Dec 19-20 at Varanasi Head Post Office; free entry, special cover & postcard.",
+      "url": "https://timesofindia.indiatimes.com/city/varanasi/varanasi-to-host-2-day-philatelic-exhibition-from-today/articleshow/136852460.cms",
+      "source": "The Times of India",
       "date": "2026-12-18",
-      "image": "https://sm.mashable.com/mashable_me/photo/p/parents-an/parents-and-tech-justice-organizations-seek-to-force-google_5xmf.jpg",
-      "category": "geopolitics"
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+      "category": "market"
     },
     {
-      "title": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
-      "description": "Seoul aims to become a global leader in AI and Bae, who is also science minister, said Middle Eastern countries were the most interested in its AI offerings, while it was also in talks with Central Asian countries.",
-      "url": "https://m.economictimes.com/tech/artificial-intelligence/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says/articleshow/136846997.cms",
-      "source": "Economictimes.com",
+      "title": "Mobile Public Health Emergency Operations Centres in Africa",
+      "description": "How mobile PHEOCs use portable infrastructure, solar-powered ICT, offline data and real field coordination to respond to health emergencies in remote settings.",
+      "url": "https://evertbopp.com/2026/12/18/mobile-public-health-emergency-operations-centre-africa/",
+      "source": "Evertbopp.com",
       "date": "2026-12-18",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-8019637,resizemode-75,msid-136846997/tech/artificial-intelligence/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says.jpg",
-      "category": "supply_demand"
+      "image": "https://evertbopp.com/wp-content/uploads/2026/12/image_post_mobile_pheoc_africa_web.jpg",
+      "category": "market"
     },
     {
-      "title": "Andy Mukherjee: Trade deals won\u2019t save India from the China shock\u2014but here\u2019s what might",
-      "description": "New Delhi has opened doors through its recent flurry of trade accords, but for Indian factories to walk through them, self-defeating policies and taxes must be reconsidered. Or else it risks not having enough of a cushion to protect itself from Chinese export\u2026",
-      "url": "https://www.livemint.com/opinion/online-views/andy-mukherjee-trade-deals-won-t-save-india-from-the-china-shock-but-here-s-what-might-11797584953231.html",
-      "source": "Livemint",
+      "title": "6 Muslims among 20 candidates in BSP\u2019s third list",
+      "description": "BSP\u2019s third UP poll list names 20 candidates, including 6 Muslims and 2 women; party has declared 70 so far with 18 Muslims, 24 upper castes, 6 women.",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/6-muslims-among-20-candidates-in-bsps-third-list/articleshow/136852409.cms",
+      "source": "The Times of India",
       "date": "2026-12-18",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/2-0-160321975-MK-BM482-THEBIZ-0_1681135248341_1797585728356_ItXt_da2bfc64-6477-4e54-a674-89984e5924ac_0hTR.jpg",
-      "category": "supply_demand"
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136852406/136852406.jpg",
+      "category": "market"
     },
     {
-      "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures",
-      "description": "The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year. Read more",
-      "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
-      "source": "GamesIndustry.biz",
-      "date": "2026-12-18",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-18-091445.png?width=1200&height=1200&fit=crop&quality=100&format=png&enable=upscale&auto=webp",
-      "category": "geopolitics"
-    },
-    {
-      "title": "G20 diplomacy opens avenues to bolster RI's AI ecosystem: minister",
-      "description": "Communication and Digital Affairs Minister Meutya Hafid said diplomacy at the G20 provides avenues to strengthen Indonesia's artificial intelligence (AI) ...",
-      "url": "https://en.antaranews.com/news/450569/g20-diplomacy-opens-avenues-to-bolster-ris-ai-ecosystem-minister",
+      "title": "5 Million Downloads in About 1 Year Since Launch: Tabelog's Multilingual App for Travelers to Japan",
+      "description": "-Kakaku.com, Inc. operates Tabelog (https://tabelog.com/en/), one of Japan's largest(*1) restaurant search and reservation services, offering a smartphone ...",
+      "url": "https://en.antaranews.com/news/450611/5-million-downloads-in-about-1-year-since-launch-tabelogs-multilingual-app-for-travelers-to-japan",
       "source": "Antaranews.com",
       "date": "2026-12-18",
-      "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/07/1001020738.jpg",
+      "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/18/rilis-tabelog.jpg",
       "category": "market"
     },
     {
-      "title": "Unimech Aerospace hits 52-week high, gains 4%; MOFSL reiterates BUY rating",
-      "description": "Unimech Aerospace Share Price: Unimech Aerospace has rallied nearly 15% in the last two trading sessions, after the company said it held the groundbreaking ceremony for its \u20b9320 crore semiconductor manufacturing plant in Bengaluru.",
-      "url": "https://www.business-standard.com/markets/news/unimech-aerospace-hits-52-week-high-gains-4-mofsl-reiterates-buy-rating-126121800553_1.html",
-      "source": "Business Standard",
+      "title": "Rs 1.54cr barrier to keep traffic noise away from Int\u2019l Cricket Stadium",
+      "description": "NHAI installs \u20b91.54 crore, 1,316 m noise barrier on Varanasi Ring Road near Ganjari International Cricket Stadium to cut traffic noise and improve safety.",
+      "url": "https://timesofindia.indiatimes.com/city/varanasi/rs-1-54cr-barrier-to-keep-traffic-noise-away-from-intl-cricket-stadium/articleshow/136852341.cms",
+      "source": "The Times of India",
       "date": "2026-12-18",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/misc/2020-12/22/full/stock-broker-1608620310-52982820.png",
+      "image": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136852334/136852334.jpg",
       "category": "market"
     },
     {
-      "title": "Netflix made $5bn in revenue from Japanese anime in 2025, Parrot research finds",
-      "description": "Japanese anime contributed US$5.04bn in global streaming revenue to Netflix in 2025, equivalent to 11.1% of the company's US$45.18bn reported annual revenue, according to research by Parrot Analytics. ...",
-      "url": "https://www.c21media.net/news/netflix-made-5bn-in-revenue-from-japanese-anime-in-2025-parrot-research-finds/",
-      "source": "C21media.net",
+      "title": "NEPSE edges up marginally as turnover reaches Rs 2.85 billion",
+      "description": "KATHMANDU: The Nepal Stock Exchange (NEPSE) index posted a marginal gain of 0.13 points on Friday to close at 2,571.38, despite declining share prices across most sectors. According to the Nepal Stock Exchange, the Sensitive Index, which tracks the performanc\u2026",
+      "url": "https://english.khabarhub.com/2026/18/579914/",
+      "source": "Khabarhub.com",
       "date": "2026-12-18",
-      "image": "https://cdn.c21media.net/wp-content/uploads/2026/12/sakamoto-days.jpg",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2025/01/nepse.jpg",
       "category": "market"
     },
     {
-      "title": "Creating Research Capacity in Complementary and Integrative Institutions",
-      "description": "Describes the origins, organizational structure, and guiding principles of the RAND REACH Center, a multi-institutional virtual center that builds research capacity at complementary and integrative health academic institutions.",
-      "url": "https://www.rand.org/pubs/external_publications/EP71552.html",
-      "source": "Rand.org",
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "description": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "source": "Al Jazeera English",
       "date": "2026-12-18",
-      "image": "https://www.rand.org/etc.clientlibs/rand/designs/common/social-images/resources/rand.png",
-      "category": "market"
-    },
-    {
-      "title": "Left Has \"No Argument Other Than Invoking Nazism,\" AfD Says After \"1933\" Heckle At First AfD Premier",
-      "description": "Left Has \"No Argument Other Than Invoking Nazism,\" AfD Says After \"1933\" Heckle At First AfD Premier\n\n Authored by Etienne Fauchaire via The Epoch Times,\r\nUlrich Siegmund - the first Alternative for Germany (AfD) politician to lead a German state - announced \u2026",
-      "url": "https://www.zerohedge.com/geopolitical/germanys-1st-afd-state-premier-announces-remigration-office",
-      "source": "Zerohedge.com",
-      "date": "2026-12-18",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/id6084091-Germany-Election-AP26249342617188-1080x720_80.jpg",
-      "category": "market"
-    },
-    {
-      "title": "US Commerce Secretary Lutnick deflects blame for Nvidia",
-      "description": "US Commerce Secretary Howard Lutnick sought yesterday to deflect anger from Senate Republicans frustrated by his role in the Nvidia national security scandal by casting blame on fellow senior members of President Donald Trump's administration.",
-      "url": "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal/",
-      "source": "RTE",
-      "date": "2026-12-18",
-      "image": "https://www.rte.ie/images/00222485-1600.jpg",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2510a575d8-1797591205.jpg?resize=1920%2C1440",
       "category": "geopolitics"
     },
     {
-      "title": "Hey STAT News! The Reason People Stopped Trusting Public Health is Because Disinformation Agents Told Them to Stop Trusting Trust Public Health.",
-      "description": "Sheltered STAT News editorialists can't be trusted to fix the problem of mistrust when they lack the intellectual integrity to be honest about its cause.\nThe post Hey STAT News! The Reason People Stopped Trusting Public Health is Because Disinformation Agents\u2026",
-      "url": "https://sciencebasedmedicine.org/hey-stat-news-people-stopped-trusting-public-health-because-they-were-told-to-stop-trusting-trust-public-health/",
-      "source": "Sciencebasedmedicine.org",
+      "title": "First Amendment Ruling Halts Early ABC License Reviews\u2014FCC Keeps Disney Diversity Inquiry Open",
+      "description": "After a federal judge halted the Federal Communications Commission\u2019s push for early license reviews at eight Disney-owned ABC television stations, FCC Chair Brendan Carr said Thursday, December 17, 2026, that the agency\u2019s inquiry into Disney\u2019s diversity pract\u2026",
+      "url": "https://insidethemagic.net/2026/12/despite-court-licensing-loss-fcc-chair-says-its-still-investigating-disneys-diversity-practices-rl1/",
+      "source": "Inside the Magic",
       "date": "2026-12-18",
-      "image": "https://sciencebasedmedicine.org/wp-content/uploads/2026/12/image-3.png",
+      "image": "https://insidethemagic.net/wp-content/uploads/2023/05/united-states-parks-josh-d-amaro.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Civilians Can Now Pack Heat in National Park Visitor Centers, Agency Announces",
+      "description": "This story was originally published by the Guardian and is reproduced here as part of the Climate Desk collaboration. Visitors to national parks are now allowed to carry firearms inside publicly accessible areas of federal buildings such as visitor centers, t\u2026",
+      "url": "https://www.motherjones.com/politics/2026/12/national-parks-guns-restrictions-rules-loosened-trump-administration/",
+      "source": "Mother Jones",
+      "date": "2026-12-18",
+      "image": "https://www.motherjones.com/wp-content/uploads/2026/12/2000-joshuatree-12172026.jpg?w=1200&h=630&crop=1",
+      "category": "central_bank"
+    },
+    {
+      "title": "Trump Sent Military Lawyers to Immigration Courts. They\u2019ve Ordered More Than 10,000 Deportations.",
+      "description": "This article first appeared on The War Horse, an award-winning nonprofit news organization educating the public on military service. Subscribe to their newsletter. A gay man who feared persecution in his homeland and found love in New York City. A mother of f\u2026",
+      "url": "https://www.motherjones.com/politics/2026/12/trump-sent-military-lawyers-to-immigration-courts-theyve-ordered-more-than-10000-deportations/",
+      "source": "Mother Jones",
+      "date": "2026-12-18",
+      "image": "https://www.motherjones.com/wp-content/uploads/2026/12/20261218_Military-Immigration-Judges_A.png?w=1200&h=630&crop=1",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Budget, ballots and beyond: 5 forces that will shape the 2027 market",
+      "description": "Five forces shaping 2027 markets: Budget triggers, AI disruption, Indo-US deal, interest-rate shifts, and pivotal state elections.",
+      "url": "https://www.thehindubusinessline.com/markets/budget-ballots-and-beyond-5-forces-that-will-shape-the-2027-market/article71830771.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-18",
+      "image": "https://bl-i.thgim.com/public/incoming/lx4u7j/article71831003.ece/alternates/LANDSCAPE_1200/05_RVM_7255.jpg",
       "category": "market"
     },
     {
-      "title": "The IHE Newsroom\u2019s Favorite Stories of the Year",
-      "description": "The IHE Newsroom\u2019s Favorite Stories of the Year\n\n \n\n\n \nJohanna Alonso\n\nFri, 12/18/2026 - 03:00 AM\n\nOf all the articles we produced this year, these are the ones that stuck with us the most\u2014for the questions they raised, the people they profiled and the higher\u2026",
-      "url": "https://www.insidehighered.com/news/institutions/2026/12/18/ihe-reporters-and-editors-share-favorite-stories-2026",
-      "source": "Inside Higher Ed",
+      "title": "Medicaid recipients can volunteer to meet new work requirements. Millions could still lose coverage",
+      "description": "New Medicaid work requirements take effect next month, allowing recipients to keep coverage by volunteering",
+      "url": "https://abcnews.com/Business/wireStory/medicaid-recipients-volunteer-meet-new-work-requirements-millions-139032694",
+      "source": "Abcnews.com",
       "date": "2026-12-18",
-      "image": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-12/2026_in_stories.jpg?itok=4mxTxLZ_",
+      "image": "https://i.abcnewsfe.com/a/f479b787-1898-4e50-ba40-e787b546e204/wirestory_74f1e87de084ff13ddf785608c27f503_16x9.jpg?w=1600",
       "category": "market"
-    },
-    {
-      "title": "State Says Florida Colleges Must Remain Neutral on Politics, Social Issues",
-      "description": "Florida public colleges must now practice institutional neutrality on political and social issues, The Florida Phoenix reported. The new policy, approved Wednesday by the State Board of Education, echoes a similar requirement for state universities, faculty a\u2026",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/florida-colleges-must-be-neutral-politics-social-issues",
-      "source": "Inside Higher Ed",
-      "date": "2026-12-18",
-      "image": "https://www.insidehighered.com/sites/default/files/2025-01/neutral_flag.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure \u2013 Heraeus - Kitco",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkVJMjF1YTVoeUN0VkRRdUlMYkhjWXlEYXpndEd6NHgyZFQtNzUxSVJsRTdfem1qV1laSTZZTGJxc19xdEowdFY5VjJENVdMdTZkSU9BbEFTMUk4Qm1oNFh5bmRNUzl3dEZ5S1RzenY2UUhYSl9SRG5oSlBtdmJSZTFCRGZTMVRWNm02d21DaUFvS19HUUNaTFBBNFU4NU1tbTM0MHVsY0k0V0d0ekFqbWM3WnVvamQz?o",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkVJMjF1YTVoeUN0VkRRdUlMYkhjWXlEYXpndEd6NHgyZFQtNzUxSVJsRTdfem1qV1laSTZZTGJxc19xdEowdFY5VjJENVdMdTZkSU9BbEFTMUk4Qm1oNFh5bmRNUzl3dEZ5S1RzenY2UUhYSl9SRG5oSlBtdmJSZTFCRGZTMVRWNm02d21DaUFvS19HUUNaTFBBNFU4NU1tbTM0MHVsY0k0V0d0ekFqbWM3WnVvamQz?oc=5",
-      "source": "Google News - Precious Metals",
-      "date": "2026-12-17",
-      "image": "",
-      "category": "metals"
-    },
-    {
-      "title": "New process recovers precious metals from e-waste - The Engineer",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjJRWE13RXN3TGxlWmxwVkx1cVZNNmgwb1p1ZkZwVE94ZXhpdDZlYzZOQm9WNnktbGdpdUZuV01zbHpHVEV4T0l2enI1YVVfcll6TTI4NGd6VE1jNE04UHB5M0Y3b1VBb2cwc3IxSldXbUlfWHdYZEh0NmJkVmFuQjhyOUl1eWctUTdldjN4RkxsWGZaeTAwcDFHNEc?oc=5\" target=\"_blank\">New process reco",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjJRWE13RXN3TGxlWmxwVkx1cVZNNmgwb1p1ZkZwVE94ZXhpdDZlYzZOQm9WNnktbGdpdUZuV01zbHpHVEV4T0l2enI1YVVfcll6TTI4NGd6VE1jNE04UHB5M0Y3b1VBb2cwc3IxSldXbUlfWHdYZEh0NmJkVmFuQjhyOUl1eWctUTdldjN4RkxsWGZaeTAwcDFHNEc?oc=5",
-      "source": "Google News - Precious Metals",
-      "date": "2026-12-17",
-      "image": "",
-      "category": "metals"
     }
   ],
   "history": [
@@ -569,7 +569,7 @@
       "platinum_usd_oz": 1366.36
     }
   ],
-  "timestamp": "2026-12-19T14:59:46.007729+05:30",
+  "timestamp": "2026-12-19T18:07:44.065579+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
