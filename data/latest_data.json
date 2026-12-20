@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-20T09:37:17.176487",
+      "timestamp": "2026-12-20T12:43:41.430177",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-20T09:37:17.256005",
+      "timestamp": "2026-12-20T12:43:41.492088",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-20T09:37:17.303160",
+      "timestamp": "2026-12-20T12:43:41.552812",
       "source": "rule-based"
     }
   },
@@ -146,6 +146,69 @@
       "category": "geopolitics"
     },
     {
+      "title": "Mutual funds: The rise and fall of investor favourites",
+      "description": "Insight into post-Covid mutual fund flows shows shifting investor favorites, drivers of preference, and prudent takeaways for portfolio strategy.",
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/mutual-funds-the-rise-and-fall-of-investor-favourites/article71831063.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-19",
+      "image": "https://bl-i.thgim.com/public/incoming/rog5mf/article71831409.ece/alternates/LANDSCAPE_1200/PO20_Piechart.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Links 12/19/2026",
+      "description": "Our honky daily links: Black holes, RFK monstrosity confirmed, Germany v AfD, Iran tanker war escalation, Mangione sentenced, SNAP salvaged, Warsh v. Wall Street, Japan record mlitary spending, Amazon BDF boycott, investors abandon OpenAI, AI messing up Anthr\u2026",
+      "url": "https://www.nakedcapitalism.com/2026/12/links-12-19-2026.html",
+      "source": "Nakedcapitalism.com",
+      "date": "2026-12-19",
+      "image": "https://www.nakedcapitalism.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-2.57.46%E2%80%AFPM.png",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The Economy at the End of the World: Michael Hudson and Ryan Perkins",
+      "description": "Michael Hudson and Ryan Perkins discuss the propensity of financialized systems to internal crises and eventual collapse. So what comes next?",
+      "url": "https://www.nakedcapitalism.com/2026/12/the-economy-at-the-end-of-the-world-michael-hudson-and-ryan-perkins.html",
+      "source": "Nakedcapitalism.com",
+      "date": "2026-12-19",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "Bitcoin paper losses top $400 billion after painful rout",
+      "description": "Some market participants warn that growing pressure on these investors could trigger a wave of capitulation, pushing Bitcoin even lower after this year\u2019s decline of almost 50%",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout",
+      "source": "Bloomberg",
+      "date": "2026-12-19",
+      "image": "https://bl-i.thgim.com/public/incoming/nrgtk6/article71834971.ece/alternates/LANDSCAPE_1200/2026-12-18T110102Z_1677400079_RC2QTGAQMLUT_RTRMADP_3_FINTECH-CRYPTO-BITCOIN.JPG",
+      "category": "geopolitics"
+    },
+    {
+      "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
+      "description": "Infrastructure is everything. It\u2019s also the biggest elephant in the room.\nThe post From AI to Imperial Decline, Infrastructure Tells the Story appeared first on The Intercept.",
+      "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
+      "source": "The Intercept",
+      "date": "2026-12-19",
+      "image": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2308197587-e1797289226107.jpg?fit=5345%2C2673",
+      "category": "market"
+    },
+    {
+      "title": "Gold ETFs pulled in $50 billion from U.S. investors in 2025, while bar and coin demand fell 25%",
+      "description": "Americans make just 14% of payments in cash yet are setting more of it aside, and 2025's gold rush ran through brokerage accounts rather than bars and coins.",
+      "url": "https://fortune.com/2026/12/19/gold-etfs-cash-payments-trust-us-dollar/",
+      "source": "Fortune",
+      "date": "2026-12-19",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2279415830.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "Ranked: Switzerland leads gold investment per person in 2025, while India stands 22nd among 28 markets worldwide today",
+      "description": "Switzerland topped the 2025 global gold investment ranking with 2.75 grams of physical gold purchases per person. India ranked 22nd among 28 markets, recording 0.19 grams, according to Visual Capitalist, which excludes jewellery and gold ETFs.",
+      "url": "https://www.livemint.com/money/ranked-switzerland-leads-gold-investment-per-person-in-2025-while-india-stands-22nd-among-28-markets-worldwide-today-11797673440300.html",
+      "source": "Livemint",
+      "date": "2026-12-19",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/95f9f293-f284-4cc0-adcb-4ada54301688_1797673679140_dl9F_1797673688046_WeQv_600701fa-ba43-425e-a1bc-a696dc0cd00d_jwQe.png",
+      "category": "metals"
+    },
+    {
       "title": "Bitcoin\u2019s world of peril deepens as safe bonds offer nearly 5%",
       "description": "Bitcoin faces mounting pressure as rising US Treasury yields and a stronger dollar make safer investments increasingly attractive. With government bonds offering nearly 5% returns, the cryptocurrency\u2019s lack of income, declining prices and weakening investor d\u2026",
       "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
@@ -153,69 +216,6 @@
       "date": "2026-12-19",
       "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-678715,resizemode-75,msid-136873197/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5.jpg",
       "category": "currency"
-    },
-    {
-      "title": "Saurabh Mukherjea-led Marcellus Mutual Fund files draft document with Sebi for its first fund, a flexi cap fund",
-      "description": "Marcellus Mutual Fund has filed its draft papers with SEBI for its first offering, a flexi cap fund. Managed by Krishnan V R, the scheme will use a rule-based stock selection strategy, forensic screening and invest across market capitalisations.",
-      "url": "https://m.economictimes.com/mf/mf-news/saurabh-mukherjea-led-marcellus-mutual-fund-files-draft-document-with-sebi-for-its-first-fund-a-flexi-cap-fund/articleshow/136872732.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-19",
-      "image": "https://img.etimg.com/thumb/msid-136872937,width-1200,height-900,imgsize-27232,overlay-etwealthmutualfunds/articleshow.jpg",
-      "category": "market"
-    },
-    {
-      "title": "India trade wrap 2026: Record exports, rising imports, and tariff changes",
-      "description": "India's exports touched $863.1 billion in FY26, while trade negotiations with the US, EU and Canada advanced, even as the combined trade deficit widened to $129.55 billion in April-November FY27",
-      "url": "https://www.business-standard.com/economy/news/india-trade-wrap-2026-record-exports-rising-imports-and-tariff-changes-126121900405_1.html",
-      "source": "Business Standard",
-      "date": "2026-12-19",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-03/30/full/1774848685-1097.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Indian equities, gold, real estate, debt, US markets: Which asset class delivered most consistent returns over 1\u201320 yrs?",
-      "description": "US equities lead with 12.1% returns over 1 year and 14.8% over 20 years. Indian equities have delivered relatively consistent long-term returns, while gold has seen sharp fluctuations. Here's how five asset classes compare across 1\u201320-year investment horizons.",
-      "url": "https://www.livemint.com/money/personal-finance/indian-equities-gold-real-estate-debt-us-markets-which-asset-class-delivered-most-consistent-returns-over-1-20-yrs-11797668417296.html",
-      "source": "Livemint",
-      "date": "2026-12-19",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/jre_1797669496451_NL58_1797669500439_3ooV_9b858a75-fdb6-4dec-90fe-b9bbbce5f4be_sJhT.png",
-      "category": "metals"
-    },
-    {
-      "title": "Is bottled water considered RO water?",
-      "description": "Is Bottled Water Considered RO Water? Unveiling the Truth It depends. While some bottled water is produced using Reverse Osmosis (RO), not all bottled water brands utilize this purification method, and many employ alternative treatment processes. Bottled Wate\u2026",
-      "url": "https://www.lifesciencesworld.com/is-bottled-water-considered-ro-water/",
-      "source": "Lifesciencesworld.com",
-      "date": "2026-12-19",
-      "image": null,
-      "category": "market"
-    },
-    {
-      "title": "Silver market is 15 times smaller than gold: IIT Madras professor explains why retail investors should avoid silver",
-      "description": "Silver surged nearly 150% in 2025 but has fallen around 34% in 2026 so far. IIT Madras professor advises retail investors to stay away, citing the metal's smaller market size compared with gold, sharp price swings, and unpredictable returns.",
-      "url": "https://www.livemint.com/money/personal-finance/silver-market-is-15-times-smaller-than-gold-iit-madras-professor-explains-why-retail-investors-should-avoid-silver-11797664878887.html",
-      "source": "Livemint",
-      "date": "2026-12-19",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/Why_You_Shoul_Buy_Silver_1797667509975_CmS4_1797667514624_5fSP_fd1e2ddb-f316-4b2a-9e98-f069991ff8e6_Rn54.png",
-      "category": "metals"
-    },
-    {
-      "title": "ETMarkets Smart Talk| NRIs can tap India's corporate bonds for 8-9% yields, but currency risk remains key: Vineet Agrawal",
-      "description": "RBI's move allowing NRIs and OCIs to invest without limits in eligible Indian corporate bonds could attract overseas capital. With AAA and AA bonds offering yields of 8.3% and 9%, currency risks and taxation remain key considerations.",
-      "url": "https://m.economictimes.com/markets/bonds/etmarkets-smart-talk-nris-can-tap-indias-corporate-bonds-for-8-9-yields-but-currency-risk-remains-key-vineet-agrawal/articleshow/136870675.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-19",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-110044,resizemode-75,msid-136870675/markets/bonds/etmarkets-smart-talk-nris-can-tap-indias-corporate-bonds-for-8-9-yields-but-currency-risk-remains-key-vineet-agrawal.jpg",
-      "category": "central_bank"
-    },
-    {
-      "title": "You pay 3% GST, face buy-sell price gap and have no SEBI protection | Is buying digital gold via UPI really worth it?",
-      "description": "Digital gold lets Indians buy and track small amounts of gold through payment apps, but purchases incur 3% GST and may involve buy-sell spreads, storage costs and delivery fees.&nbsp;",
-      "url": "https://www.livemint.com/money/personal-finance/you-pay-3-gst-face-buy-sell-price-gap-and-have-no-sebi-protection-is-buying-digital-gold-via-upi-really-worth-it-11797660064203.html",
-      "source": "Livemint",
-      "date": "2026-12-19",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/gold_1797661746355_HQuc_1797661787954_AtBu_c1493705-31b7-471b-a875-2f530f554f6d_DmiS.png",
-      "category": "metals"
     },
     {
       "title": "Gold price forecast: Yellow metal hovers at low of \u20b91.25 lakh amid Fed rate hike risks; should investors remain bullish?",
@@ -254,139 +254,130 @@
       "category": "central_bank"
     },
     {
-      "title": "Indonesia pushes stronger Asia-Pacific tourism ties at UN forum",
-      "description": "Indonesian Tourism Minister Widiyanti Putri Wardhana has called for closer regional cooperation to build sustainable, inclusive, and resilient tourism across ...",
-      "url": "https://en.antaranews.com/news/450701/indonesia-pushes-stronger-asia-pacific-tourism-ties-at-un-forum",
-      "source": "Antaranews.com",
+      "title": "Critics Pan \u2018Avengers: Doomsday,\u2019 but Divided Audiences Still Fuel $318M Global Start",
+      "description": "Avengers: Doomsday is surging toward a historic opening weekend at the global box office, turning a sharp split between harsh film critics and more positive moviegoer ratings into one of the biggest theatrical stories of 2026. Directed by the Russo brothers f\u2026",
+      "url": "https://insidethemagic.net/2026/12/despite-a-harsh-response-from-critics-avengers-doomsday-is-on-pace-for-a-record-setting-opening-weekend-rl1/",
+      "source": "Inside the Magic",
       "date": "2026-12-19",
-      "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/18/WhatsApp-Image-2026-12-18-at-11.51.55.jpeg",
+      "image": "https://insidethemagic.net/wp-content/uploads/2026/12/thor-avengers_-doomsday-marvel.jpg",
       "category": "geopolitics"
     },
     {
-      "title": "RI, Vietnam eye deeper strategic ties as trade hits US$18.25 billion",
-      "description": "Indonesia and Vietnam agreed to further deepen their comprehensive strategic partnership after bilateral trade reached US$18.25 billion during the first 11 ...",
-      "url": "https://en.antaranews.com/news/450695/ri-vietnam-eye-deeper-strategic-ties-as-trade-hits-us1825-billion",
+      "title": "Three Sumatran tiger cubs born at Lampung conservation center",
+      "description": "A wildlife conservation center in Bandar Lampung, Indonesia, has welcomed three Sumatran tiger cubs, born on August 26, 2026, comprising two males and one ...",
+      "url": "https://en.antaranews.com/news/450737/three-sumatran-tiger-cubs-born-at-lampung-conservation-center",
       "source": "Antaranews.com",
       "date": "2026-12-19",
-      "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/18/WhatsApp-Image-2026-12-18-at-15.28.24.jpeg",
+      "image": "https://cdn.antaranews.com/cache/1200x800/2026/12/17/950398.jpg",
       "category": "market"
     },
     {
-      "title": "Why a US heiress\u2019s \u2018lobster salad\u2019 remark caused a tizzy in the West",
-      "description": "The remark has drawn attention to the injustices the rich North dishes out to the Global South, Srijana Mitra Das writes in Times Evoke",
-      "url": "https://timesofindia.indiatimes.com/toi-plus/environment/why-a-us-heiresss-lobster-salad-remark-caused-a-tizzy-in-the-west/articleshow/136872172.cms",
-      "source": "The Times of India",
-      "date": "2026-12-19",
-      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136872231/136872231.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million \u2014 All we know",
-      "description": "Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, has entered into a definitive agreement for acquisition of 70% of membership interest in Lightning Intermediate I, LLC on 18 December.",
-      "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
-      "source": "Livemint",
-      "date": "2026-12-19",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/pexels-photo-8837510_1797671799461_bxq5_1797671813656_xDli_1301f189-6d32-443e-8080-2cf16dce347d_F643.jpeg",
-      "category": "market"
-    },
-    {
-      "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short liquidations",
-      "description": "Bitcoin surged 5.73% to $47,170 as gains in US equities boosted crypto sentiment and triggered short liquidations. Ethereum climbed over 10%, while global crypto market capitalisation rose 4.5%. However, extreme investor fear and medium-term losses cloud reco\u2026",
-      "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/bitcoin-trades-at-47k-after-rallying-over-5-in-a-day-as-us-stock-gains-fuel-crypto-recovery-and-short-liquidations/articleshow/136873072.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-19",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-147768,resizemode-75,msid-136873072/markets/cryptocurrency/crypto-news/bitcoin-trades-at-47k-after-rallying-over-5-in-a-day-as-us-stock-gains-fuel-crypto-recovery-and-short-liquidations.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
-      "description": "Pharmaceutical stocks are leading India\u2019s stock market in 2026, with the Nifty Pharma index surging 39% year-to-date against a 2% decline in the Nifty 50. The rally has been driven by growing optimism around the global GLP-1 weight loss drug opportunity, part\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/pharma-stocks-soar/slideshow/136873033.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-19",
-      "image": "https://img.etimg.com/thumb/msid-136873033,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Foreign investors turn net buyers worth Rs 9,140 crore this week",
-      "description": "Foreign institutional investors (FIIs) turned net buyers this week, purchasing equities worth Rs 10,390 crore, as per provisional NSE data. They remained net buyers across all five trading sessions. For December so far, FII net purchases stood at Rs 9,140 cro\u2026",
-      "url": "https://www.dtnext.in/news/business/foreign-investors-turn-net-buyers-worth-rs-9140-crore-this-week",
-      "source": "Dtnext.in",
-      "date": "2026-12-19",
-      "image": "https://media.assettype.com/dt-next/2026-12-19/awu38w0i/103.png?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true",
-      "category": "market"
-    },
-    {
-      "title": "ALL SPACEX Investors Must Know These TeraFab Shocking SECRETS",
-      "description": "Everyone keeps counting GPUs, but the real ceiling on Elon Musk\u2019s AI buildout is memory. With memory demand growing ~200% a year and supply growing only ~20%, Nikkei reports that 70% of TeraFab\u2019s planned 1 million wafers per month will be memory\u2014not logic. Br\u2026",
-      "url": "https://www.nextbigfuture.com/2026/12/all-spacex-investors-must-know-these-terafab-shocking-secrets.html",
-      "source": "Next Big Future",
+      "title": "cccc-pair 0.4.79",
+      "description": "Global multi-agent delivery kernel with working groups, scopes, and an append-only collaboration ledger",
+      "url": "https://pypi.org/project/cccc-pair/0.4.79/",
+      "source": "Pypi.org",
       "date": "2026-12-19",
       "image": null,
-      "category": "supply_demand"
+      "category": "market"
     },
     {
-      "title": "Trump administration gears up for legal fight over new Epstein files law",
-      "description": "Trump administration prepares legal challenge to Epstein files law, arguing constitutional flaws while gunting ongoing congressional-victim lawsuits and transparency.",
-      "url": "https://www.thehindubusinessline.com/news/world/trump-administration-gears-up-for-legal-fight-over-new-epstein-files-law/article71834112.ece",
+      "title": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
+      "description": "The transaction will strengthen the Hyderabad-based drugmaker\u2019s consumer health portfolio, expand its e-commerce capabilities and support entry into international markets",
+      "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
       "source": "BusinessLine",
       "date": "2026-12-19",
-      "image": "https://bl-i.thgim.com/public/incoming/zcnkov/article71834585.ece/alternates/LANDSCAPE_1200/2026-12-17T210639Z_249033300_RC2W9PAOVUS2_RTRMADP_3_USA-TRUMP-EPSTEIN.JPG",
+      "image": "https://bl-i.thgim.com/public/incoming/q1jrvz/article71835107.ece/alternates/LANDSCAPE_1200/Aurobindo-PharmGEDG10G13.4.jpg.jpg",
       "category": "market"
     },
     {
-      "title": "You Didn\u2019t Invent Trans Separatism: A Trans Elder\u2019s Receipts",
-      "description": "I\u2019m old, and I\u2019m cranky. So when a TikToker recently told a commenter that she\u2019d coined the term \u201ctransseparatism,\u201d or at least that, to her knowledge, she was one of the first people ever to use it, I did what every old person does when the youth announce th\u2026",
-      "url": "https://www.transadvocate.com/you-didnt-invent-trans-separatism-a-trans-elders-receipts_n_124716.htm",
-      "source": "Transadvocate.com",
+      "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+      "description": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persists.",
+      "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914",
+      "source": "DW (English)",
       "date": "2026-12-19",
-      "image": "https://www.transadvocate.com/wp-content/uploads/transwar.jpg",
+      "image": "https://static.dw.com/image/68744088_804.jpg",
       "category": "market"
     },
     {
-      "title": "FIIs pump Rs 13,941 crore into equities: Will Christmas cheer keep the buying momentum alive?",
-      "description": "Foreign investors bought Rs 13,941 crore worth of Indian equities in the week ended December 18, remaining net buyers across five sessions. Yet Sensex and Nifty declined amid oil price concerns, central bank uncertainty and sectoral weakness, raising question\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/fiis-pump-rs-13941-crore-into-equities-will-christmas-cheer-keep-the-buying-momentum-alive/articleshow/136872163.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-19",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-159186,resizemode-75,msid-136872163/markets/stocks/news/fiis-pump-rs-13941-crore-into-equities-will-christmas-cheer-keep-the-buying-momentum-alive.jpg",
-      "category": "central_bank"
-    },
-    {
-      "title": "US to deport Somali refugees without permanent residency",
-      "description": "The US State Department says Somali refugees without permanent residency could be deported, affecting more than 4,440 people, citing foreign policy concern\n\nRead More: https://punchng.com/us-to-deport-somali-refugees-without-permanent-residency/",
-      "url": "https://punchng.com/us-to-deport-somali-refugees-without-permanent-residency/",
-      "source": "The Punch",
-      "date": "2026-12-19",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2026/01/12183036/AFP__20260112__92FB4KE__v1__Mockup__FilesSomaliaSomalilandIsraelUaeDiplomacy-1200x630.jpg",
-      "category": "market"
-    },
-    {
-      "title": "We Made It This Far. Let\u2019s Celebrate.",
-      "description": "The first pilot episode of Reveal exposed how the Department of Veterans Affairs was overprescribing opioids to veterans and contributing to an overdose crisis. Journalist Aaron Glantz explained how he received\u2014surprisingly quickly\u2014a decade\u2019s worth of opioid \u2026",
-      "url": "https://www.motherjones.com/politics/2026/12/reveal-biggest-investigations-veterans-opiates-california-drought-sugar-dominican-republic-2026/",
-      "source": "Mother Jones",
-      "date": "2026-12-19",
-      "image": "https://www.motherjones.com/wp-content/uploads/2025/12/20250705_10-Year-Anniversary-Show_2000px.png?w=1200&h=630&crop=1",
-      "category": "market"
-    },
-    {
-      "title": "\u7f8e\u65b0\u589e47\u5be6\u9ad4\u51fa\u53e3\u7ba1\u5236\u9ed1\u540d\u55ae\u542b10\u53f0\u4f01\u53ca2\u53f0\u4eba \u7d93\u90e8\uff1a\u90e8\u5206\u5df2\u88ab\u5730\u6aa2\u7f72\u8d77\u8a34",
-      "description": "[Newtalk\u65b0\u805e] \u7f8e\u570b\u5546\u52d9\u90e8\u5de5\u696d\u66a8\u5b89\u5168\u5c40\uff08BIS\uff09\u4eca\u5929\u767c\u5e03\u51fa\u53e3\u7ba1\u5236\u6e05\u55ae\uff0c\u5305\u62ec10\u5bb6\u53f0\u7063\u4f01\u696d\u53ca2\u540d\u500b\u4eba\u3002\u7d93\u6fdf\u90e8\u56de\u61c9\uff0c\u9019\u6b21\u88ab\u7f8e\u65b9\u7d0d\u5165\u7684\u4f01\u696d\u8207\u500b\u4eba\uff0c\u90e8\u5206\u5df2\u56e0\u76f8\u95dc\u6848\u4ef6\u906d\u53f0\u7063\u5730\u6aa2\u7f72\u8d77\u8a34\uff0c\u672a\u4f86\u4e5f\u6703\u8207\u7f8e\u65b9\u5171\u540c\u5408\u4f5c\u6253\u64ca\u9055\u898f\u8f49\u904b\uff0c\u4e26\u4e3b\u52d5\u77ad\u89e3\u6d89\u6848\u5ee0\u5546\u51fa\u53e3\u8cc7\u6599\u8207\u9055\u898f\u60c5\u5f62\uff0c\u672a\u4f86\u4e5f\u6703\u5f37\u5316\u6cd5\u898f\u57fa\u790e\u53ca\u7522\u696d\u754c\u5ba3\u5c0e\u3002 \u6839\u64da\u7f8e\u570b\u806f\u90a6\u516c\u5831\uff08Federal Register\uff09\u6587\u4ef6\uff0c\u7f8e\u570b\u5546\u52d9\u90e8\u5de5\u696d\u66a8\u5b89\u5168\u5c40\u4ee5\u76f8\u95dc\u5be6\u9ad4\u7684\u6d3b\u52d5\u9055\u53cd\u7f8e\u570b\u570b\u5bb6\u5b89\u5168\u6216\u5916\u4ea4\u653f\u7b56\u5229\u76ca\u70ba\u7531\uff0c\u5c0747\u500b\u5be6\u9ad4\u5217\u5165\u51fa\u53e3\u7ba1\u5236\u5be6\u9ad4\u6e05\u55ae\uff08Entity List\uff09\uff0c\u5176\u4e2d\u53f0\u7063\u540d\u4e0b\u6709\u4e0a\u6ac3\u516c\u53f8\u5fb7\u6649\u79d1\u6280\uff08S\u2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_88e4ccd2-c8ae-4946-874f-812854ec0962",
-      "source": "Yahoo Entertainment",
+      "title": "Max 2 buttons long press and pgup/pgdown customization",
+      "description": "If there's anyone still using the Max 2, you can configure the physical buttons long press behaviour using adb. For example, long press the Back button to go to home:\n\n\nCode:\n---------\nadb shell \"settings put global KEYCODE_BACK '{\\\"keySet\\\":[\\\"KEYCODE_BACK\\\"\u2026",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=30cbfce60c1b053d2a186d5e6cadd7da&p=4629769#post4629769",
+      "source": "Mobileread.com",
       "date": "2026-12-19",
       "image": null,
+      "category": "market"
+    },
+    {
+      "title": "41 Years In The Factory Crate! A 1985 Yamaha RZ500",
+      "description": "This is an original, unridden 1985 Yamaha RZ500 that\u2019s remained in its factory crate since new \u2013 over 40 years and counting. The RZ500 was never sold new in the USA due to emissions...\nThe post 41 Years In The Factory Crate! A 1985 Yamaha RZ500 appeared first\u2026",
+      "url": "https://silodrome.com/yamaha-rz500-motorcycle/",
+      "source": "Silodrome.com",
+      "date": "2026-12-19",
+      "image": "https://silodrome.com/wp-content/uploads/schema-and-structured-data-for-wp/Yamaha-RZ500-In-Factory-Crate-scaled.jpg",
+      "category": "market"
+    },
+    {
+      "title": "M\u1ed9t l\u1ed7i sai \u0111\u01a1n v\u1ecb, khi\u1ebfn NASA m\u1ea5t \u0111i con t\u00e0u 125 tri\u1ec7u USD \u1edf Sao H\u1ecfa",
+      "description": "Ng\u00e0y 23/9/1999, t\u00e0u Mars Climate Orbiter c\u1ee7a NASA b\u1eaft \u0111\u1ea7u \u0111\u1ed1t \u0111\u1ed9ng c\u01a1 \u0111\u1ec3 v\u00e0o qu\u1ef9 \u0111\u1ea1o quanh Sao H\u1ecfa. N\u0103m ph\u00fat sau, t\u00e0u \u0111i khu\u1ea5t sau h\u00e0nh tinh nh\u01b0 k\u1ebf ho\u1ea1ch, v\u00e0 t\u00edn hi\u1ec7u t\u1eaft s\u1edbm h\u01a1n d\u1ef1 ki\u1ebfn 49 gi\u00e2y. T\u1eeb \u0111\u00f3 NASA kh\u00f4ng bao gi\u1edd li\u00ean l\u1ea1c l\u1ea1i \u0111\u01b0\u1ee3c v\u1edbi con\u2026",
+      "url": "https://tinhte.vn/thread/mot-loi-sai-don-vi-khien-nasa-mat-di-con-tau-125-trieu-usd-o-sao-hoa.4202467/",
+      "source": "Tinhte.vn",
+      "date": "2026-12-19",
+      "image": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9162776_bia.jpg",
       "category": "central_bank"
     },
     {
-      "title": "US says thousands of Somali refugees could be deported",
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
-      "source": "BBC News",
+      "title": "Transverse Patriotism: When Jubilant Language Contradicts New Policy",
+      "description": "Patriotism has become a contested word in contemporary politics. In Brazil, where the far right and left have been clashing at the ballot box for over a decade now and media and culture is becoming increasingly divisive, political actors across the spectrum i\u2026",
+      "url": "https://www.fairobserver.com/culture/transverse-patriotism-when-jubilant-language-contradicts-new-policy/",
+      "source": "Fair Observer",
       "date": "2026-12-19",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "image": "https://www.fairobserver.com/wp-content/uploads/2026/12/BG.jpg",
       "category": "market"
+    },
+    {
+      "title": "Siddaramaiah seeks 50% women's quota, questions BJP's link to delimitation",
+      "description": "Karnataka leader Siddaramaiah demanded 50% women's reservation in legislatures, questioning its linkage with delimitation on Saturday. He said women deserved representation matching their population and called for quotas for backward-class women. Siddaramaiah\u2026",
+      "url": "https://m.economictimes.com/news/politics-and-nation/siddaramaiah-seeks-50-womens-quota-questions-bjps-link-to-delimitation/articleshow/136876495.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-19",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-74790,resizemode-75,msid-136876495/news/politics-and-nation/siddaramaiah-seeks-50-womens-quota-questions-bjps-link-to-delimitation.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "High-yield opportunities are here: Here\u2019s how to navigate them",
+      "description": "Here\u2019s how Indian investors should buy bonds in this rate environment and steer clear of the minefields in \u2018high-yielding\u2019 debt",
+      "url": "https://www.thehindubusinessline.com/portfolio/big-story/high-yield-opportunities-are-here-heres-how-to-navigate-them/article71826713.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-19",
+      "image": "https://bl-i.thgim.com/public/incoming/7m09zd/article71832431.ece/alternates/LANDSCAPE_1200/PO20_BS_rope_balancing_spike_1.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Georgia Delays Enforcing New Federal Medicaid Work Rules, but Pathways Members Must Keep Filing Their Usual Paperwork",
+      "description": "Georgia will delay enforcing new federal Medicaid work requirements for Pathways members, but enrollees and applicants must continue submitting paperwork and documenting work or approved activities.",
+      "url": "https://www.medicaldaily.com/georgia-delays-medicaid-work-rules-pathways-paperwork-482596",
+      "source": "Medical Daily",
+      "date": "2026-12-19",
+      "image": "https://d.medicaldaily.com/en/full/490021/childhood-vaccination.jpg?w=1600&h=900&q=88&f=a5fbe78ae405761e64f1d0745b35cc4d",
+      "category": "central_bank"
+    },
+    {
+      "title": "JFK collision revives decades-old fight over air traffic control that Canada settled 30 years ago",
+      "description": "Jiwon Ma says air traffic control privatization won't erase aging infrastructure, workforce shortages and cybersecurity risks that follow the system.",
+      "url": "https://www.foxnews.com/politics/jfk-collision-revives-decades-old-fight-over-air-traffic-control-canada-settled-30-years-ago",
+      "source": "Fox News",
+      "date": "2026-12-19",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/FAA-GROUND-STOP-FOX-NEWS-2.png",
+      "category": "market"
+    },
+    {
+      "title": "Community leaders worried about future of forestry in Mackenzie, B.C., following sawmill curtailment",
+      "description": "Community leaders in Mackenzie, B.C., are worried about what the future holds for forestry jobs following Conifex's announcement it will be indefinitely curtailing operations despite receiving federal tariff relief loans.",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/community-leaders-worried-about-future-of-forestry-in-mackenzie-b-c-following-sawmill-curtailment-9.7465908",
+      "source": "CBC News",
+      "date": "2026-12-19",
+      "image": "https://i.cbc.ca/ais/1ad9c355-550b-4cdb-9be8-c40e34013aff,1797541930283/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B",
+      "category": "geopolitics"
     },
     {
       "title": "Announcing the 2026 American Design Hot List",
@@ -405,6 +396,15 @@
       "date": "2026-12-18",
       "image": "https://wwd.com/wp-content/uploads/2026/12/Tapestry2026CSR.jpg",
       "category": "market"
+    },
+    {
+      "title": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System",
+      "description": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System\n\n Authored by Matthew Piepenburg via VON GREYERZ,\r\nAs we approach the end of 2026, we are once again tasked with giving context to the past in order to soberly navigate the future with c\u2026",
+      "url": "https://www.zerohedge.com/precious-metals/5-sanity-checks-gold-lie-detector-broken-financial-system",
+      "source": "Zerohedge.com",
+      "date": "2026-12-18",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/10536-1-Z-_-Matthew-Piepenburg-_-Golds-2026-Review-in-Five-Sanity-Checks-_-600x600-1.png",
+      "category": "metals"
     }
   ],
   "history": [
@@ -569,7 +569,7 @@
       "platinum_usd_oz": 1366.36
     }
   ],
-  "timestamp": "2026-12-20T15:07:17.316150+05:30",
+  "timestamp": "2026-12-20T18:13:41.565116+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
