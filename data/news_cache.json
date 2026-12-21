@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+      "description": "Bitcoin's latest correction stems from five factors rather than industry failures: rising US interest rates, institutional ETF outflows, leveraged liquidations, shifting investor money towards AI and quantum computing fears. These forces have intensified selling pressure and weakened cryptocurrency ",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
+      "source": "Economic Times Markets",
+      "date": "2026-12-21",
+      "image": "",
+      "category": "geopolitics"
+    },
+    {
       "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
       "description": "The rupee slipped four paise to close at 92.42, extending its losses to a fourth straight session. A stronger dollar, crude oil pressures and weak equities weighed on the currency, though inflows offered some support. It moved between 92.24 and 92.45, after Friday\u2019s 11-paise fall. Brent futures ease",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
@@ -19,13 +28,22 @@
       "category": "geopolitics"
     },
     {
-      "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
-      "description": "General Mills shares are down about 35% year-to-date, heading for a fourth straight annual decline as falling sales volumes, input-cost inflation and margin pressure weigh.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
-      "source": "Economic Times Markets",
-      "date": "2026-12-21",
-      "image": "",
-      "category": "inflation"
+      "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "description": "The crypto industry\u2019s high hopes for 2026 were dashed by war, political deadlock, and a new threat to encryption. Hodler\u2019s Digest looks back on the year\u2019s biggest crypto stories.",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
+      "source": "Cointelegraph",
+      "date": "2026-12-20",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review-1280x720.webp",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Why gold clams could change how we enjoy Rotorua lakes \u2013 Editorial",
+      "description": "OPINION: Gold clams multiply rapidly and are considered unlikely to be eradicated.",
+      "url": "https://www.nzherald.co.nz/nz/why-gold-clams-could-change-how-we-enjoy-rotorua-lakes-editorial/premium/6QUVSITUCZCQFNXPOZZ5CFEPI4/",
+      "source": "New Zealand Herald",
+      "date": "2026-12-20",
+      "image": "https://www.nzherald.co.nz/resizer/v2/LNTDLPT5BVCD5ESDBIIADBW3BE.jpg?auth=c9489fa0cedb8bb1d78581c64fea718a99450b153d361ee01389b732f0e86afc",
+      "category": "metals"
     },
     {
       "title": "Today\u2019s News in a Nutshell",
@@ -82,24 +100,6 @@
       "category": "metals"
     },
     {
-      "title": "Mutual funds add \u20b98.65 lakh cr in 2026, eye \u20b9100 lakh cr AUM in next year",
-      "description": "The long-term outlook for equities remains positive, supported by India's economic fundamentals and expectations of around 15% earnings growth for Nifty 50 companies in FY28",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/mutual-funds-add-865-lakh-cr-in-2026-eye-100-lakh-cr-aum-in-next-year/article71837797.ece",
-      "source": "BusinessLine",
-      "date": "2026-12-20",
-      "image": "https://bl-i.thgim.com/public/incoming/slyb68/article71837833.ece/alternates/LANDSCAPE_1200/PO04_Retirement.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Mutual funds add \u20b98.65 trn in 2026, eye \u20b9100 trn in assets next year",
-      "description": "Mutual fund assets under management rose to a record \u20b988.88 trillion in the first 11 months of 2026, with the industry targeting \u20b9100 trillion in 2027 as SIPs and retail participation support growth.",
-      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html",
-      "source": "Business Standard",
-      "date": "2026-12-20",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/07/full/1796664343-8793.jpg",
-      "category": "market"
-    },
-    {
       "title": "Vedanta plans \u20b91 lakh crore investment in Bihar, eyes manufacturing facility and critical mineral reserves",
       "description": "The proposed manufacturing facility in the Bhagalpur-Buxar region could produce hundreds of products across aluminium, copper, zinc and silver sectors",
       "url": "https://www.livemint.com/companies/news/vedanta-plans-rs-1-lakh-crore-investment-in-bihar-eyes-manufacturing-facility-and-critical-mineral-reserves-11797778553636.html",
@@ -145,41 +145,41 @@
       "category": "market"
     },
     {
-      "title": "How do you make an #IMAX #camera quiet enough to record dialogue? #keighley #blimp #christophernolan",
-      "description": "Business Insider is a global newsroom covering business, technology, innovation, and the economy. Visit our homepage for the ...",
-      "url": "https://biztoc.com/x/e1d14ec3f9742c77",
-      "source": "Biztoc.com",
+      "title": "trajflow added to PyPI",
+      "description": "Trajectory-based traffic analysis: surrogate safety indicators (exact time-time conflict polygon), traffic flow measurement, car-following, lane-change and gap-acceptance models, calibration, optimisation and energy, with registries for new methods.",
+      "url": "https://pypi.org/project/trajflow/",
+      "source": "Pypi.org",
       "date": "2026-12-20",
-      "image": "https://cdn.biztoc.com/e1d14ec3f9742c77_s.webp",
-      "category": "market"
+      "image": null,
+      "category": "geopolitics"
     },
     {
-      "title": "Letters to the Editor dated December 20, 2026",
-      "description": "Letters to Editor",
-      "url": "https://www.thehindubusinessline.com/opinion/letters/letters-to-the-editor-dated-december-18-2026/article71838635.ece",
-      "source": "BusinessLine",
+      "title": "A Beetaloo gas pipeline from the NT to eastern Australia will be costly. It needs more scrutiny",
+      "description": "In Australia\u2019s domestic gas market, demand for Beetaloo gas is highly uncertain.",
+      "url": "https://theconversation.com/a-beetaloo-gas-pipeline-from-the-nt-to-eastern-australia-will-be-costly-it-needs-more-scrutiny-298979",
+      "source": "The Conversation Africa",
       "date": "2026-12-20",
-      "image": "https://www.thehindubusinessline.com/theme/images/og-image.png",
-      "category": "market"
-    },
-    {
-      "title": "India stays plugged into US AI chip trust network",
-      "description": "India remains eligible to receive advanced US AI chips without individual licences under specified export rules, even as Washington blacklists 47 entities across 12 countries.",
-      "url": "https://www.business-standard.com/economy/news/india-stays-plugged-into-us-ai-chip-trust-network-126122000705_1.html",
-      "source": "Business Standard",
-      "date": "2026-12-20",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/30/full/1793327459-5493.jpg",
+      "image": "https://images.theconversation.com/files/778921/original/file-20261216-62-o26u6u.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C4204%2C2102&q=45&auto=format&w=1356&h=668&fit=crop",
       "category": "supply_demand"
     },
     {
-      "title": "How to Manage a Remote Team Without Micromanaging",
-      "description": "The tools are the easy part. The hard part of managing a remote team is what happens to you when you can't see anyone working. Here's how to replace the hovering with something better.\nThe post How to Manage a Remote Team Without Micromanaging appeared first \u2026",
-      "url": "https://addicted2success.com/business-advice/how-to-manage-a-remote-team/",
-      "source": "Addicted2success.com",
+      "title": "More Australians say they can\u2019t afford to give to charity. Yet money isn\u2019t the only way to help",
+      "description": "If you\u2019re feeling the pinch this holiday season, here are some ideas for spreading the spirit of generosity without breaking the bank.",
+      "url": "https://theconversation.com/more-australians-say-they-cant-afford-to-give-to-charity-yet-money-isnt-the-only-way-to-help-298593",
+      "source": "The Conversation Africa",
       "date": "2026-12-20",
-      "image": "https://addicted2success.com/wp-content/uploads/2026/12/how-to-manage-a-remote-team-1000x600.jpg",
+      "image": "https://images.theconversation.com/files/778153/original/file-20261213-62-hilj4.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C6015%2C3007&q=45&auto=format&w=1356&h=668&fit=crop",
       "category": "market"
+    },
+    {
+      "title": "Ukraine keeps failing the EU\u2019s tests and getting gold stars anyway",
+      "description": "Brussels keeps rewarding Kiev\u2019s bid despite weak reform, entrenched graft, and major gaps in rule-of-law and market readiness Read Full Article at RT.com",
+      "url": "https://rt-english.com/news/650369-ukraine-eu-membership-bid/",
+      "source": "Rt-english.com",
+      "date": "2026-12-20",
+      "image": "https://mf.b37mrtl.ru/files/2026.12/article/6b28260c2030270ce916c0eb.jpg",
+      "category": "geopolitics"
     }
   ],
-  "timestamp": "2026-12-21T15:55:22.890230"
+  "timestamp": "2026-12-21T19:17:51.756846"
 }
