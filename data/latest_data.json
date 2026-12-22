@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-22T17:03:07.651182",
+      "timestamp": "2026-12-22T19:34:05.895280",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-22T17:03:07.701322",
+      "timestamp": "2026-12-22T19:34:05.973662",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-22T17:03:07.751727",
+      "timestamp": "2026-12-22T19:34:06.028675",
       "source": "rule-based"
     }
   },
@@ -173,6 +173,51 @@
       "category": "platinum"
     },
     {
+      "title": "Gold, Silver Prices Drop on High Yields and Fed Rate Expectations - News and Statistics - IndexBox",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkxNQS03dTY2WjVCdjMyVl82R1B4Uk4yY3B3ejJSRTdQd25zNUFQeXRrb3pKQXZvTndhZGRIQk1YVFNlTHRSaDZYQ2ZRV1plOHFDV2Y0enVtZi15SEVuRU12S1VHeDkxbWpGbmdDWENNZW13bGdacFJYYjFLMHEza0xNRnVGRUpBMXlRdXYwYVlCekZXdTJn?oc=5\" target=\"_blank\">Gold, Silver Prices Dro",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkxNQS03dTY2WjVCdjMyVl82R1B4Uk4yY3B3ejJSRTdQd25zNUFQeXRrb3pKQXZvTndhZGRIQk1YVFNlTHRSaDZYQ2ZRV1plOHFDV2Y0enVtZi15SEVuRU12S1VHeDkxbWpGbmdDWENNZW13bGdacFJYYjFLMHEza0xNRnVGRUpBMXlRdXYwYVlCekZXdTJn?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2026-12-22",
+      "image": "",
+      "category": "central_bank"
+    },
+    {
+      "title": "Vhernier\u2019s Retail Expansion Now Includes a Shanghai\u00a0Flagship",
+      "description": "Vhernier is expanding its retail network with stores in Shanghai and Florence.",
+      "url": "https://wwd.com/accessories-news/jewelry/vhernier-retail-expansion-shanghai-flagship-1239508498/",
+      "source": "WWD",
+      "date": "2026-12-21",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/Vhernier_Shanghai-2.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Keeping a Gold Reserve Outside the Business",
+      "description": "Most founders can tell you their runway to the week. Far fewer can tell you what they would live on if the business they have poured everything into had a bad two years. That gap is understandable. When you own a company, it is tempting to treat every spare d\u2026",
+      "url": "https://addicted2success.com/wealth/keeping-a-gold-reserve-outside-the-business/",
+      "source": "Addicted2success.com",
+      "date": "2026-12-21",
+      "image": "https://addicted2success.com/wp-content/uploads/2026/12/keeping-a-gold-reserve-outside-the-business-1000x600.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "IGF 2026 Recap: What We Took Away from Nairobi",
+      "description": "At Nairobi\u2019s IGF, OKFN championed open, public-interest governance of satellites, cables, computing and knowledge systems, urging safeguards, regional cooperation, capacity-building and recognition of open knowledge as critical infrastructure.\nThe post IGF 20\u2026",
+      "url": "https://blog.okfn.org/2026/12/21/igf-2026-recap-what-we-took-away-from-nairobi/",
+      "source": "Okfn.org",
+      "date": "2026-12-21",
+      "image": "https://i0.wp.com/blog.okfn.org/wp-content/uploads/2026/12/main-session.jpg?fit=1600%2C900&ssl=1",
+      "category": "market"
+    },
+    {
+      "title": "The StoneSonic Arcus Speaker Review. Set in Stone.",
+      "description": "The new Stone Sonic Arcus speakers are quite unique. Made of Stone? Well, sort of and I feel these can take on some big names for much less. Lets go! \n [...]\nThe post The StoneSonic Arcus Speaker Review. Set in Stone. first appeared on HiFi Huff.",
+      "url": "https://www.stevehuffphoto.com/2026/12/21/the-stonesonic-arcus-speaker-review-set-in-stone/",
+      "source": "Stevehuffphoto.com",
+      "date": "2026-12-21",
+      "image": "https://www.stevehuffphoto.com/wp-content/uploads/2026/12/Arcus-Room-4644.webp",
+      "category": "market"
+    },
+    {
       "title": "Dear Santa, forget the budget: The most outrageously lavish gifts money can buy",
       "description": "All I want for Christmas is a six-figure shopping budget and a wild imagination.",
       "url": "https://nypost.com/2026/12/21/lifestyle/the-most-outrageous-luxury-christmas-gifts-of-2026/",
@@ -200,49 +245,13 @@
       "category": "market"
     },
     {
-      "title": "PC Jeweller approves \u20b9750 cr investment in new lightweight gold, lab-grown diamond business: Inside the expansion plan",
-      "description": "PC Jeweller approved an investment of up to  \u20b9750 crore in its wholly-owned subsidiary, Luxury Products Trendsetter, to fund working capital for a new jewellery business. The funds will support a range including demi-fine, lightweight, lower-karat gold and la\u2026",
-      "url": "https://www.livemint.com/companies/news/pc-jeweller-approves-750-cr-investment-in-new-lightweight-gold-lab-grown-diamond-business-inside-the-expansion-plan-11797858394940.html",
-      "source": "Livemint",
-      "date": "2026-12-21",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/AI_1797859999295_4CWw_1797859999479_6YVt_be884e29-5345-4e42-9c8a-9f680309c2d8_rgcn.png",
-      "category": "metals"
-    },
-    {
-      "title": "Ghana\u2019s economy is a plunder machine",
-      "description": "An economy founded on secure property rights, free exchange, competition and the rule of law enables millions of individuals to coordinate their productive activities and create wealth. Ghana, our beloved country, has consistently departed from these principl\u2026",
-      "url": "https://thechronicle.com.gh/ghanas-economy-is-a-plunder-machine/",
-      "source": "Thechronicle.com.gh",
-      "date": "2026-12-21",
-      "image": "https://thechronicle.com.gh/wp-content/uploads/2026/12/Mr-Kwadwo-Afari-the-writer.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Covid loan fraudster caught out by gold scam in Ghana",
-      "description": "Director sentenced for \u00a3100,000 Bounce Back Loan fraud",
-      "url": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana",
-      "source": "Www.gov.uk",
-      "date": "2026-12-21",
-      "image": "https://assets.publishing.service.gov.uk/media/6b2916a779d576f302ed2a02/s960_fraudster-govuk__1_.jpg",
-      "category": "metals"
-    },
-    {
-      "title": "Dubai under fire in 2026: Why Indian workers, students still trust the UAE",
-      "description": "Drone attacks, travel disruptions and regional tensions tested the UAE's reputation in 2026. Yet Indian professionals and students continue to see it as a destination for jobs and education",
-      "url": "https://www.business-standard.com/immigration/dubai-under-fire-in-2026-why-indian-workers-students-still-trust-the-uae-126122100683_1.html",
+      "title": "MCX revives bullion index futures, offering exposure to gold and silver",
+      "description": "The cash-settled bullion index contract offers exposure to gold and silver futures, with a cross-margin facility that can lower initial margin requirements by up to 75 per cent",
+      "url": "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
       "source": "Business Standard",
       "date": "2026-12-21",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-03/29/full/1774802262-2565.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
-      "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amplify price swings ahead of Christmas.",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
-      "source": "Livemint",
-      "date": "2026-12-21",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Gemini_Generated_Image_7ecd43249c862ef_17978522252_1797852232433_kJD8_1797852232656_KAqd_df16aec3-6e94-4424-931d-84f94abf3a6f_95Po.png",
-      "category": "geopolitics"
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2023-09/29/full/1695963781-8564.jpg",
+      "category": "metals"
     },
     {
       "title": "I asked my coworkers what they want for Christmas. Practical gifts and analog hobbies stood out.",
@@ -281,6 +290,15 @@
       "category": "market"
     },
     {
+      "title": "Gold, silver price outlook: US inflation data and Fed signals to drive bullion prices next week; key factors to watch",
+      "description": "Gold and silver prices may remain volatile next week as US inflation data, Federal Reserve signals, dollar movements and geopolitical tensions influence bullion markets. Thin holiday trading could amplify price swings ahead of Christmas.",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-price-outlook-us-inflation-data-and-fed-signals-to-drive-bullion-prices-next-week-key-factors-to-watch-11797852134641.html",
+      "source": "Livemint",
+      "date": "2026-12-21",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Gemini_Generated_Image_7ecd43249c862ef_17978522252_1797852232433_kJD8_1797852232656_KAqd_df16aec3-6e94-4424-931d-84f94abf3a6f_95Po.png",
+      "category": "geopolitics"
+    },
+    {
       "title": "They paired Casadeco lotus wallpaper with a gold Art Deco mirror: same tiny bathroom, a custom look",
       "description": "You know the kind of powder room this started as. Beige walls, a plain oval mirror, a brushed nickel vanity bar that looks like every other brushed nickel vanity bar at the Lowe\u2019s near your house. The room gets used for two minutes at a time, and nobody remem\u2026",
       "url": "https://www.thecoolist.com/they-paired-casadeco-lotus-wallpaper-with-a-gold-art-deco-mirror-same-tiny-bathroom-a-custom-look/",
@@ -299,111 +317,93 @@
       "category": "currency"
     },
     {
-      "title": "Gold Prices Fall for Second Consecutive Week as Federal Reserve Signals Further Rate Increases",
-      "description": "Gold prices fell by more than 1% on Friday, Dec. 18, and were on track for their second consecutive weekly drop, as a stronger dollar and Treasury yields weighed on the metal, with a hawkish U.S. Federal Reserve interest rate outlook keeping investors cautiou\u2026",
-      "url": "https://www.naturalnews.com/2026-12-21-gold-fall-second-week-federal-reserve-rate-increases.html",
-      "source": "Naturalnews.com",
+      "title": "818 fake banking websites target more than 170 US banks",
+      "description": "KELA uncovered 818 fake banking websites targeting over 170 U.S. banks and credit unions, with fake wire transfer alerts designed to steal bank logins.",
+      "url": "https://www.foxnews.com/tech/fake-banking-websites-target-us-banks",
+      "source": "Fox News",
       "date": "2026-12-21",
-      "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/gold-prices-federal-reserve-interest-rates-8179-42edaaba-original.jpg",
-      "category": "central_bank"
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/01/couple-identity-theft-victims.jpg",
+      "category": "market"
     },
     {
-      "title": "New treatment paradigm for infectious postoperative endophthalmitis secondary to phacoemulsification: results from the Mexican Endophthalmitis Study Group - Report No. 1",
-      "description": "Background To evaluate visual acuity gains, percentage of improvement from baseline and anatomical outcomes of a standardised decision-making algorithm integrating modern vitrectomy techniques with individualised intravitreal antibiotic therapy for postoperat\u2026",
-      "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2025-328335",
-      "source": "The BMJ",
+      "title": "UPS to Add 20 New Boeing 777 Aircrafts to Its Fleet in Push for Global\u00a0Expansion",
+      "description": "UPS is turbo-charging its growth with plans to add at least 20 new aircraft to its global fleet.",
+      "url": "https://wwd.com/sourcing-journal/logistics/ups-20-boeing-777-aircrafts-global-expansion-air-freight-1239508674/",
+      "source": "WWD",
       "date": "2026-12-21",
-      "image": "https://bjo.bmj.com/sites/default/files/highwire/bjophthalmol/111/1.cover-source.jpg",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/upsboeing.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Skydance Restructures Legal Team, Sets Plan to Incorporate AI Into Workflow",
+      "description": "The company will establish a new Legal Operations team, which will include a head of Legal AI Transformation\nThe post Skydance Restructures Legal Team, Sets Plan to Incorporate AI Into Workflow appeared first on TheWrap.",
+      "url": "https://www.thewrap.com/industry-news/business/skydance-restructures-legal-team-plan-to-incorporate-ai/",
+      "source": "TheWrap",
+      "date": "2026-12-21",
+      "image": "https://www.thewrap.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-21T112350.869.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Celebrity Social Media, December 21, 2026",
+      "description": "Harry Styles has about four months off before he resumes touring through the spring and summer. He and Zo\u00eb Kravitz were together in Australia for his final shows of the year and now, since there is a break in the schedule, the speculation is starting about wh\u2026",
+      "url": "https://www.laineygossip.com/harry-styles-back-in-london-and-bathing/",
+      "source": "LaineyGossip",
+      "date": "2026-12-21",
+      "image": "https://storage.ghost.io/c/7e/6e/7e6e3b5c-d911-4df2-9db3-413ceb2beb4c/content/images/size/w1200/2026/12/harry-london-21dec26-01-1.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Locked Out on a Monday Morning: A Founder\u2019s Road Back From Ransomware",
+      "description": "A ransomware attack can lock out your business overnight. Learn how founders prevent breaches, execute incident response, rebuild trust, and recover stronger.\nThe post Locked Out on a Monday Morning: A Founder\u2019s Road Back From Ransomware appeared first on Add\u2026",
+      "url": "https://addicted2success.com/tech/founders-road-back-from-ransomware/",
+      "source": "Addicted2success.com",
+      "date": "2026-12-21",
+      "image": "https://addicted2success.com/wp-content/uploads/2026/12/founders-road-back-from-ransomware-1000x600.jpg",
       "category": "geopolitics"
     },
     {
-      "title": "Efficacy and safety of topical tramadol for refractory dry eye disease and chronic ocular pain: a first-in-human clinical trial",
-      "description": "Background/Aims Refractory dry eye disease (DED) and chronic ocular pain present a significant therapeutic challenge, as conventional treatments are often insufficient. This first-in-human study was conducted to evaluate the efficacy and safety of 1% tramadol\u2026",
-      "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330782",
-      "source": "The BMJ",
+      "title": "Inside The Garage: Andretti Hopeful That New Digs Will Set Stage For Success",
+      "description": "Will Andretti's spacious new headquarters help set the foundation for future success? Executives and drivers, alike, believe that will be the case.",
+      "url": "https://www.foxsports.com/stories/indycar/inside-garage-andretti-new-headquarters-foundation-for-success",
+      "source": "Fox Sports",
       "date": "2026-12-21",
-      "image": "http://bjo.bmj.com/sites/default/files/highwire/bjophthalmol/111/1.cover-source.jpg",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/artboard-1-77.jpg?ve=1&tl=1",
       "category": "market"
     },
     {
-      "title": "WHOeyes for community vision screening: a diagnostic accuracy study from rural eastern India",
-      "description": "Background To evaluate the diagnostic accuracy of the WHOeyes smartphone application for screening distance and near visual impairment (VI) among adults in a low-resource, rural community setting in eastern India.\n\nMethods A community-based cross-sectional st\u2026",
-      "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330335",
-      "source": "The BMJ",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "description": "Project Harmonia published risk ratings for 12 tokenized funds on Solana, including BlackRock\u2019s BUIDL, as part of an initiative to expand institutional adoption and liquidity.",
+      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
+      "source": "Cointelegraph",
       "date": "2026-12-21",
-      "image": "https://bjo.bmj.com/sites/default/files/highwire/bjophthalmol/111/1.cover-source.jpg",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed-1280x853.webp",
       "category": "market"
     },
     {
-      "title": "Trends in laser peripheral iridotomy and laser trabeculoplasty in England following publication of the LiGHT and ZAP trials",
-      "description": "Background/Aims In April 2019, two randomised clinical trials, Laser in Glaucoma and Ocular Hypertension (LiGHT) and Zhongshan Angle-Closure Prevention (ZAP), were published, providing evidence supporting the use of selective laser trabeculoplasty (SLT) and d\u2026",
-      "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330592",
-      "source": "The BMJ",
+      "title": "REPORT: US Forces Carry Out Strike In Iraq",
+      "description": "United States military forces reportedly carried out strikes in Iraq on Monday, targeting Iranian elements operating in the country.",
+      "url": "https://dailycaller.com/2026/12/21/us-forces-strike-iraq-donald-trump-centcom-iran-war/",
+      "source": "The Daily Caller",
       "date": "2026-12-21",
-      "image": "https://bjo.bmj.com/sites/default/files/highwire/bjophthalmol/111/1.cover-source.jpg",
+      "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https%3A%2F%2Fcdn01.dailycaller.com%2Fwp-content%2Fuploads%2F2026%2F12%2FUntitled%2520(7%2520x%25203%2520in)-104.png",
       "category": "geopolitics"
     },
     {
-      "title": "Geographic atrophy growth rates in the Amish population: findings from the Amish eye study",
-      "description": "Purpose To characterise the natural history and 2\u2009year enlargement rate of geographic atrophy (GA) in the Amish population using fundus autofluorescence (FAF) imaging.\n\nMethods This retrospective analysis included participants from the Amish Eye Study. Of the\u2026",
-      "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330584",
-      "source": "The BMJ",
+      "title": "Boston College Suspends Entire Hockey Team For Multiple Weeks Following Hazing Investigation",
+      "description": "Boston College has historically boasted one of the best college hockey programs in the country. However, every player suiting up for the Eagles this year is being subjected to an extended hiatus in the middle of the season after the school suspended the entir\u2026",
+      "url": "https://brobible.com/sports/article/boston-college-suspends-hockey-team-hazing/",
+      "source": "BroBible",
       "date": "2026-12-21",
-      "image": "https://bjo.bmj.com/sites/default/files/highwire/bjophthalmol/111/1.cover-source.jpg",
+      "image": "https://brobible.com/wp-content/uploads/2026/12/boston-college-hockey-suspended.jpg?resize=1200,675",
       "category": "market"
     },
     {
-      "title": "Long-term glaucoma medication adherence in Finland: a 13-year registry study with clinical outcomes and international cohort comparisons",
-      "description": "Background/aims Despite well-known suboptimal adherence to glaucoma medications, the evidence linking adherence to clinical outcomes is limited. We evaluated long-term adherence and clinical outcomes in a large cohort and compared our findings with three rece\u2026",
-      "url": "http://bjo.bmj.com/content/early/2026/12/20/bjo-2026-330775",
-      "source": "The BMJ",
+      "title": "Is Stephen Miller a \u201cOne-Trick Pony\u201d or the \u201cMichael Jordan\u201d of White House Chiefs? It Depends Whom You Ask.",
+      "description": "Vanity Fair\u2019s Chris Whipple recently became the object of a full-court press from current and former White House officials trying to convince him that Trump\u2019s newest chief of staff is up to the job. But after a shaky first month, others who\u2019ve held the role b\u2026",
+      "url": "https://www.vanityfair.com/story/stephen-miller-first-month-white-house-chief-of-staff",
+      "source": "Vanity Fair",
       "date": "2026-12-21",
-      "image": "https://bjo.bmj.com/sites/default/files/highwire/bjophthalmol/111/1.cover-source.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Former Davy head of bonds Barry Nangle dies",
-      "description": "His fixed-income desk played major role in selling Ireland\u2019s creditworthiness during financial crisis",
-      "url": "https://www.irishtimes.com/business/markets/2026/12/21/former-davy-head-of-bonds-barry-nangle-dies/",
-      "source": "The Irish Times",
-      "date": "2026-12-21",
-      "image": "https://www.irishtimes.com/resizer/v2/MTCFSWRGG5HSHDDK4B6SVD3WKM.jpg?auth=e3f657e561234b544075314c076b5ceb5ae88bef416e859cdf0ab903d0b42673&smart=true&width=1600&height=900",
-      "category": "market"
-    },
-    {
-      "title": "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
-      "description": "From powering the AI boom to rattling global markets with his resignation, Nvidia\u2019s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
-      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-      "source": "Decrypt",
-      "date": "2026-12-21",
-      "image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/12/Jensen-Huang-decrypt-style-09-gID_7.jpg",
-      "category": "market"
-    },
-    {
-      "title": "The Democrats Need a Straight-A Agenda",
-      "description": "It\u2019s Affordability, Accountability and AI, stupid \u2013 that\u2019s the mandate for the new Democratic Congress",
-      "url": "https://www.rollingstone.com/politics/political-commentary/the-democrats-straight-a-agenda-1235680488/",
-      "source": "Rolling Stone",
-      "date": "2026-12-21",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/avlon-jeffries-dems-plan.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Trump admin will pay parents $9K to stay home under Vance-backed rule for married couples",
-      "description": "Democrats previously attempted to subsidize childcare costs, including by attaching plans to massive COVID-19-era relief bills.",
-      "url": "https://nypost.com/2026/12/21/us-news/trump-admin-will-pay-parents-9k-to-stay-home-under-vance-backed-rule-for-married-couples/",
-      "source": "New York Post",
-      "date": "2026-12-21",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-967b47m33-1797869937721.jpg?quality=75&strip=all&1797851955&w=1200",
-      "category": "market"
-    },
-    {
-      "title": "Mark Carney named The Canadian Press Newsmaker of the Year for 2nd year running",
-      "description": "Prime Minister Mark Carney has been named The Canadian Press Newsmaker of the Year for the second year in a row, after a year which saw him emerge as a major player on the global stage.",
-      "url": "https://www.cbc.ca/news/politics/canadian-press-newmaker-year-mark-carney-9.7470194",
-      "source": "CBC News",
-      "date": "2026-12-21",
-      "image": "https://i.cbc.ca/ais/9825a529-9f97-4f22-9e19-9b16afd3a9b9,1797869094828/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C7088%2C3987%29%3B",
+      "image": "https://media.vanityfair.com/photos/6b009d5b1a528c25269eff6b/16:9/w_2000,h_1125,c_limit/GettyImages-2305511579.jpg",
       "category": "market"
     }
   ],
@@ -569,7 +569,7 @@
       "platinum_usd_oz": 1366.36
     }
   ],
-  "timestamp": "2026-12-22T22:33:07.758065+05:30",
+  "timestamp": "2026-12-23T01:04:06.037037+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
