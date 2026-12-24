@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-24T10:45:38.725963",
+      "timestamp": "2026-12-24T14:12:01.810147",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-24T10:45:38.781163",
+      "timestamp": "2026-12-24T14:12:01.869081",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 25
       },
       "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
-      "timestamp": "2026-12-24T10:45:38.833849",
+      "timestamp": "2026-12-24T14:12:01.926741",
       "source": "rule-based"
     }
   },
@@ -137,40 +137,40 @@
   },
   "news": [
     {
-      "title": "Japan bond yields steady as government plans unchanged debt issuance",
-      "description": "Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year. The decision eased supply concerns, while BOJ Governor Kazuo Ueda's comments on AI-driven inflation had limited immediate market impact.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms",
+      "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+      "description": "The rupee ended Friday at 92.93 per dollar, slipping 0.1% on the day and 0.7% over the week. Traders cited firm oil prices, a stronger dollar and corporate demand, including royalty and dividend payments. Holiday-thinned trading amplified modest flows. US inflation and anticipated Federal Reserve hi",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-24",
       "image": "",
-      "category": "central_bank"
+      "category": "geopolitics"
     },
     {
-      "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-      "description": "India's rupee rose eight paise to 92.71 against the dollar Thursday as Brent dropped 3.5 per cent after Trump signalled no immediate action against Iran. Cheaper oil eased pressure, but traders said firm dollar demand may limit recovery. Brent stood at USD 90.04 per barrel; the dollar index fell 0.1",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
+      "title": "India bonds post first weekly loss in three on oil spike",
+      "description": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crude above $90, record cash shortages and plans for spending. November inflation hi",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+      "source": "Economic Times Markets",
+      "date": "2026-12-24",
+      "image": "",
+      "category": "inflation"
+    },
+    {
+      "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
+      "description": "India\u2019s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees. Insurer demand has supported auctions because the securities match long-term liabilities",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-24",
       "image": "",
       "category": "currency"
     },
     {
-      "title": "India bonds hemmed in by debt supply, oil-led caution",
-      "description": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. Benchmark 2036 bond yields held near Wednesday's close, up about 2.5 basis points this week. Brent c",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
+      "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+      "description": "Motilal Oswal expects Indian IT companies to report a stable but mixed Q3FY27, with muted discretionary demand and a stronger rupee weighing on margins. HCLTech, LTIMindtree and Tech Mahindra may lead large-cap growth, while Persistent and Coforge are expected to outperform among mid-tier players. T",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
       "source": "Economic Times Markets",
       "date": "2026-12-24",
       "image": "",
       "category": "currency"
-    },
-    {
-      "title": "Precious metals rally across gold, silver, platinum, and palladium; the precious metals sector rises, led by Zhaojin Gold; buying sentiment in the spot silver market is moderate [SMM Flash] - Shanghai Metals Market",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi8gJBVV95cUxPYndSZTJqZHdRZVV6cmdiTGVGbERONkk3X2l5N0hjS0IzVHFuMGdXcXZjX2hLV3M4Q0JZUWwwVXlVd1BJekxZb0pzOEdQVEwyVHRqd0IwanpDSDRPY2lrdWxNcXgwMThCR1I4ejFoQ3VJY05YWmNUcG9hSFV4VXdGYW8zMXh6QzMxTW9fUE1LQmo3MV9HVjJjVmVnbUV0SDNrYTJDeUdLNEJpVkJzNFdOLVZfTHZwMXlLUk",
-      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPYndSZTJqZHdRZVV6cmdiTGVGbERONkk3X2l5N0hjS0IzVHFuMGdXcXZjX2hLV3M4Q0JZUWwwVXlVd1BJekxZb0pzOEdQVEwyVHRqd0IwanpDSDRPY2lrdWxNcXgwMThCR1I4ejFoQ3VJY05YWmNUcG9hSFV4VXdGYW8zMXh6QzMxTW9fUE1LQmo3MV9HVjJjVmVnbUV0SDNrYTJDeUdLNEJpVkJzNFdOLVZfTHZwMXlLUklfVXlOekl3bjMxNEhzX1FZUDFyb21sTDZaMkxMbUxFM0Z6ZHNQcmtQOEJfeTF5aXNmQ2hURUJ0Mm9UMjVuak1hUml5a3RIMFpnUjdVLUs4TlY1bENRZl8zT3Myd3MycUdMR3NHdXYyRGtpUHRzaUNneEoyeFliclpNZzBMeFpuRzgtUGktZk9fVG1lNmh3dERaTnBPRE9xMkp4REJ5TldNMGxZdk1DV0pXODVPNHRfUTY1aEh4SmtR?oc=5",
-      "source": "Google News - Precious Metals",
-      "date": "2026-12-24",
-      "image": "",
-      "category": "platinum"
     },
     {
       "title": "Gold, silver, platinum, and palladium rally together; precious metals sector rises, Shengda Resources leads the gains; spot silver market buying sentiment moderate [SMM Flash] - Shanghai Metals Market",
@@ -180,6 +180,51 @@
       "date": "2026-12-24",
       "image": "",
       "category": "platinum"
+    },
+    {
+      "title": "Merida\u2019s budget-friendly e-MTB, POC\u2019s clever helmet and some six-piston brakes: Ty Rutherford\u2019s 2026 off-road tech highlights",
+      "description": "Ty takes a look back at the best cycling kit he's tested throughout 2026",
+      "url": "https://road.cc/offroad/feature/meridas-budget-friendly-e-mtb-pocs-clever-helmet-and-six-piston-brakes-ty-rutherfords-tech-highlights-for-2026",
+      "source": "road.cc",
+      "date": "2026-12-23",
+      "image": "https://cdn.road.cc/wp-content/uploads/2026/12/2026-ty-rutherford-goty-2026.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
+      "description": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE\n\n US futures are higher, reversing another overnight drop, after Tuesday's chip rout as traders wait to see whether President Trump signs or vetoes the sweeping AI-chip export curbs t\u2026",
+      "url": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
+      "source": "Zerohedge.com",
+      "date": "2026-12-23",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/trader%20looking%2012_1.jpg",
+      "category": "supply_demand"
+    },
+    {
+      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+      "description": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and listed at a nearly 2% premium over its issue price.",
+      "url": "https://m.economictimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-23",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-166188,resizemode-75,msid-136983969/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street.jpg",
+      "category": "market"
+    },
+    {
+      "title": "FPIs pour record \u20b91.56-lakh crore into Indian equities in November",
+      "description": "Foreign investors returned strongly to Indian markets in November, while domestic institutional investors turned net sellers after sustained buying since 2023.",
+      "url": "https://www.thehindubusinessline.com/markets/fpis-pour-record-156-lakh-crore-into-indian-equities-in-november/article71848532.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-23",
+      "image": "https://bl-i.thgim.com/public/incoming/hmegeb/article71547021.ece/alternates/LANDSCAPE_1200/FPIs-pull-out-G7VGGDGK3.4.jpg.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Two investors, two Gold ETFs: Why returns are not identical and what to check before investing | Explained",
+      "description": "All Gold ETFs charge an expense ratio, an annual fee deducted from the scheme's assets to cover fund management and operational costs. While the difference may appear marginal, a higher expense ratio can compound over time and impact returns over the long ter\u2026",
+      "url": "https://www.livemint.com/money/personal-finance/two-investors-two-gold-etfs-why-returns-are-not-identical-and-what-to-check-before-investing-explained-11798012810447.html",
+      "source": "Livemint",
+      "date": "2026-12-23",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/Gold_ETF_1798019408252_d3RF_1798019408403_ibuQ_685f31d9-2fcf-4bd1-a0c5-6cc7c45040c2_pr2W.png",
+      "category": "metals"
     },
     {
       "title": "Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians",
@@ -207,51 +252,6 @@
       "date": "2026-12-23",
       "image": "https://www.thehindubusinessline.com/theme/images/og-image.png",
       "category": "central_bank"
-    },
-    {
-      "title": "Congress sped up permitting. Fishing communities fear for their livelihood.",
-      "description": "From Alaska to New England, fishers worry BAAJA will limit their ability to protect the waters they depend on.",
-      "url": "https://grist.org/regulation/congress-sped-up-permitting-fishing-communities-fear-for-their-livelihood/",
-      "source": "Grist",
-      "date": "2026-12-23",
-      "image": "https://grist.org/wp-content/uploads/2026/12/BAAJA-fishing-salmon-alaska-fishermen-regulation-wind-mining.jpeg",
-      "category": "market"
-    },
-    {
-      "title": "Growth or capital protection? Where should mutual fund investors focus amid inflation, rates, trade deals and 2027 polls",
-      "description": "Mutual fund investors will need to navigate inflation, interest rates, trade agreements and state elections in 2027. The key challenge will be balancing growth opportunities with capital protection through suitable asset allocation, diversification, and inves\u2026",
-      "url": "https://www.livemint.com/money/personal-finance/growth-or-capital-protection-where-should-mutual-fund-investors-focus-amid-inflation-rates-trade-deals-and-2027-polls-11798011996656.html",
-      "source": "Livemint",
-      "date": "2026-12-23",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/Mutual_Funds__Navigat_Risks_and_Growth_17980152392_1798015254765_gTM1_1798015254887_XLGQ_d1de2726-3911-4d77-9305-e6128c8a2bea_eAUR.png",
-      "category": "central_bank"
-    },
-    {
-      "title": "Canada's sport industry awaits what changes will come with $2.5 billion funding infusion",
-      "description": "If 2026 was the year of reckoning with crisis in Canadian sport, then 2027 will be the year that all those top-level ideas, governance and new money begin to infiltrate the field of play and really start to impact athletes.",
-      "url": "https://www.cbc.ca/sports/a-new-game-plan/sport-funding-changes-new-game-plan-dec23-9.7471573",
-      "source": "CBC News",
-      "date": "2026-12-23",
-      "image": "https://i.cbc.ca/ais/d20cde0e-a3ce-40c7-9135-4d19bda06374,1797973357351/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C175%2C3040%2C1710%29%3B",
-      "category": "market"
-    },
-    {
-      "title": "Pregnant 4-time Olympic gold medalist swimmer slams \u2018rude\u2019 comments criticizing baby bump",
-      "description": "The four-time Olympic gold medallist shared a heartwarming carousel of images to Instagram on Tuesday, showing her smiling on the beach in a pink sports bra, throwing a frisbee for her dog.",
-      "url": "https://www.news.com.au/lifestyle/parenting/unfollow-me-pregnant-swimming-icon-fires-back-to-trolls/news-story/b8c238f597ecbd94a556e92b756cb26e",
-      "source": "News.com.au",
-      "date": "2026-12-23",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152946948.jpg?quality=75&strip=all&w=1200",
-      "category": "geopolitics"
-    },
-    {
-      "title": "GLP-1 obesity drugs in India 2026: sales, prices and risks",
-      "description": "A sourced research paper on GLP-1 obesity drugs in India: sales since generic semaglutide, prices, who gets paid, 2030 scenarios and risks.",
-      "url": "https://velcroventures.in/research/glp1-obesity-india-2026",
-      "source": "Velcroventures.in",
-      "date": "2026-12-23",
-      "image": "https://velcroventures.in/og/research-glp1-obesity-india-2026.png",
-      "category": "market"
     },
     {
       "title": "\u2018Dr. Copper\u2019 is looking depressed about the global economy",
@@ -299,112 +299,112 @@
       "category": "central_bank"
     },
     {
-      "title": "Where did \u20b91 lakh invested at the start of 2026 stand at 2026-end? A look at equity, gold, silver and fixed deposits",
-      "description": "Where did  \u20b91 lakh invested in 2026 stand by 23 December? Compare Sensex, 24-carat gold, 999-purity silver and SBI fixed deposit returns to understand which investment performed best and how market-linked assets compared with fixed-income investments.",
-      "url": "https://www.livemint.com/money/personal-finance/where-did-1-lakh-invested-at-the-start-of-2026-stand-at-2026-end-a-look-at-equity-gold-silver-and-fixed-deposits-11797953893399.html",
-      "source": "Livemint",
+      "title": "The Pop Mart movement: How China went from making the world\u2019s toys to creating its own",
+      "description": "Pop Mart\u2019s success shows how China is moving beyond manufacturing toys to creating global characters. But can the Labubu craze last?",
+      "url": "https://theconversation.com/the-pop-mart-movement-how-china-went-from-making-the-worlds-toys-to-creating-its-own-298333",
+      "source": "The Conversation Africa",
       "date": "2026-12-23",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/d3d10a40-c7fc-43af-b5f2-84e66b46e2b7_1797954270909_JgQF_1797954276714_wc7U_7b689c5f-9c58-488e-8ba7-15af5576b731_xIbx.png",
-      "category": "metals"
+      "image": "https://images.theconversation.com/files/777865/original/file-20261210-62-v5jj26.jpg?ixlib=rb-4.1.1&rect=0%2C1261%2C8148%2C4074&q=45&auto=format&w=1356&h=668&fit=crop",
+      "category": "market"
     },
     {
-      "title": "Rupee ends 1 paisa lower at 92.83 against US dollar",
-      "description": "Rupee ends slightly weaker at 92.83 amid oil, Fed rate worries, with mixed domestic market cues and modest FII outflows.",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-1-paisa-lower-at-9283-against-us-dollar/article71848498.ece",
-      "source": "BusinessLine",
+      "title": "So Much For \"It's Gucci\": Kering Shares Crash To Decade Low As Global Luxury Meltdown Deepens",
+      "description": "So Much For \"It's Gucci\": Kering Shares Crash To Decade Low As Global Luxury Meltdown Deepens\n\n Parent Kering, the French luxury conglomerate controlled by billionaire Fran\u00e7ois Pinault's family, is closing out the year with its Paris-listed shares trading at \u2026",
+      "url": "https://www.zerohedge.com/markets/so-much-its-gucci-kering-shares-crash-decade-low-global-luxury-meltdown-deepens",
+      "source": "Zerohedge.com",
       "date": "2026-12-23",
-      "image": "https://bl-i.thgim.com/public/incoming/l87n6u/article71848521.ece/alternates/LANDSCAPE_1200/bl27-Think2-MaiG0JGRPA5V.5.jpg.jpg",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/2026-12-23_09-00-25.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Canfor announces agreement to sell forest tenure to Carrier Lumber",
+      "description": "VANCOUVER, British Columbia, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Canfor Corporation (TSX: CFP) announced today that it has entered into an agreement to sell",
+      "url": "https://financialpost.com/press-releases/globe-newswire/canfor-announces-agreement-to-sell-forest-tenure-to-carrier-lumber/",
+      "source": "Financial Post",
+      "date": "2026-12-23",
+      "image": "https://www.globenewswire.com/newsroom/ti?nf=OTkwMTIzMiM4MDMwMTQzIzIyNTQwMTc=",
+      "category": "market"
+    },
+    {
+      "title": "More Than Half Of US GDP Growth In 2026 Was Due To AI",
+      "description": "More Than Half Of US GDP Growth In 2026 Was Due To AI\n\n On the surface, today's final revision (aka third estimate) of Q3 GDP was a non-event, as it usually is: the BEA reported that the US economy grew at a 4.3% annualized rate in the third quarter, unchange\u2026",
+      "url": "https://www.zerohedge.com/economics/more-half-us-gdp-growth-2026-was-due-ai",
+      "source": "Zerohedge.com",
+      "date": "2026-12-23",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/ZH%20-%20GDP%2009%20Computers%20and%20peripherals%20investment%20-%202026-12-23.png",
+      "category": "market"
+    },
+    {
+      "title": "Mastercard Says Electronics Spending Powers Holiday Sales",
+      "description": "American shoppers have set their sights on new gadgets this holiday season, new\u00a0Mastercard\u00a0research shows. The company\u2019s latest\u00a0SpendingPulse figures\u00a0show American retail sales up 5.7% \u2014 a figure not adjusted for inflation \u2014 between Nov. 1 and Dec. 20, driven\u2026",
+      "url": "https://www.pymnts.com/news/retail/2026/mastercard-says-electronics-spending-powers-holiday-sales/",
+      "source": "pymnts.com",
+      "date": "2026-12-23",
+      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Mastercard-electronics-holiday.jpeg",
+      "category": "inflation"
+    },
+    {
+      "title": "These Clothing Subscription Boxes Are a Fashion Lover\u2019s Dream Christmas Gift (and Require No Wrapping)",
+      "description": "One of the original players in the online personal styling space, Stitch Fix has amassed an impressive roster of more than 1,000 brands, including Madewell, Good American, and Kate Spade. After completing a style questionnaire, you'll receive five pieces hand\u2026",
+      "url": "https://wwd.com/shop/shop-fashion/best-clothing-subscription-boxes-for-women-1239510756/",
+      "source": "WWD",
+      "date": "2026-12-23",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/Fashion-Subscription-Christmas-Gifts-Last-Minute-WWD.png",
+      "category": "market"
+    },
+    {
+      "title": "Nvidia put $70bn into other companies in 2026, mostly AI, CNBC reports",
+      "description": "'Most of Nvidia's investments return to the company as orders', one analyst says. S&P warns that backing partners could cost it again.",
+      "url": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai",
+      "source": "The Next Web",
+      "date": "2026-12-23",
+      "image": "https://media.thenextweb.com/2026/11/nvidia-logo-sign-taipei-neihu-office.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "AI advances raise hacking, cyberattack risks",
+      "description": "After a year marked by massive cyberattacks and increasingly powerful artificial intelligence models capable of carrying them out, authorities and cybersecurity firms are warning of major threats to businesses, governments and internet users.",
+      "url": "https://www.hurriyetdailynews.com/ai-advances-raise-hacking-cyberattack-risks-230937",
+      "source": "Hurriyet Daily News",
+      "date": "2026-12-23",
+      "image": "https://image.hurimg.com/i/hurriyet/75/650x400/6b2bd49b640bbb504c80f668.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "How 2028 hopefuls are laying the groundwork for White House bids",
+      "description": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
+      "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
+      "source": "CBS News",
+      "date": "2026-12-23",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/6ed1b1c2-8c94-4f57-bcb0-6fbf29290b3f/thumbnail/1200x630/7eda2ef25dc78806a741910c8dc0e271/gettyimages-2305151032.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Wednesday, December 23, 2026",
+      "description": "KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF\u2014an independent source of health policy research, polling, and journalism. Learn more about KFF. This article first ap\u2026",
+      "url": "https://kffhealthnews.org/morning-briefing/wednesday-december-23-2026/",
+      "source": "Kffhealthnews.org",
+      "date": "2026-12-23",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "Josh Shapiro Joins the \u201cKill the Unions\u201d Club",
+      "description": "Maurice Cunningham warns that Pennsylvania Governor Josh Shapiro has thrown in his lot with the anti-union, anti-public school billionaires. Shapiro gained headlines when he announced that he would accept Trump\u2019s federal voucher scheme, which is the camel\u2019s n\u2026",
+      "url": "https://dianeravitch.net/2026/12/23/josh-shapiro-joins-the-kill-the-unions-club/",
+      "source": "Dianeravitch.net",
+      "date": "2026-12-23",
+      "image": "https://dianeravitch.net/wp-content/uploads/2017/12/diane.jpg?w=200",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Hotter-than-expected inflation report makes a January rate hike by the Fed likely",
+      "description": "A fresh reading of November prices showed inflation heated up more than expected, keeping the Federal Reserve on course for further rate hikes next year, and likely as soon as January.The Personal Consumption Expenditures Index \u2014 the Fed's preferred inflation\u2026",
+      "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
+      "source": "Yahoo Entertainment",
+      "date": "2026-12-23",
+      "image": "https://s.yimg.com/lo/mysterio/api/8281e18c34e41c98b3c4baf2795df7bfc18376e130340d6fe44afb92c6142ab0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb140e59b-fecf-4d41-8dc7-158c15495c25",
       "category": "central_bank"
-    },
-    {
-      "title": "Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth",
-      "description": "Oracle shares have surged 23% since December 14 following better-than-expected earnings, but its $300 billion partnership with OpenAI is raising fresh investor concerns.",
-      "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html",
-      "source": "Livemint",
-      "date": "2026-12-23",
-      "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/ORACLE-RESULTS--0_1798022362820_zX1r_1798022373839_7NvJ_a795981d-0bc2-4f4d-9d2f-b68aa5b43943_iCME.JPG",
-      "category": "market"
-    },
-    {
-      "title": "Russia's Novak says global oil market remains in deficit",
-      "description": "Russian Deputy Prime Minister for Fuel and Energy Complex Alexander Novak said on Wednesday that the global oil market remains in deficit, despite a slight rebound, as disruptions to oil flows through...",
-      "url": "https://biztoc.com/x/9df44c7977b33ed6",
-      "source": "Biztoc.com",
-      "date": "2026-12-23",
-      "image": "https://cdn.biztoc.com/9df44c7977b33ed6_s.webp",
-      "category": "market"
-    },
-    {
-      "title": "India\u2019s home textile industry to double capex to \u20b97,000 crore amid export optimism",
-      "description": "The proposed investments are expected to expand production capacity by 12-15 per cent, with exports driving the industry\u2019s growth outlook",
-      "url": "https://www.thehindubusinessline.com/economy/indias-home-textile-industry-to-double-capex-to-7000-crore-amid-export-optimism/article71848456.ece",
-      "source": "BusinessLine",
-      "date": "2026-12-23",
-      "image": "https://bl-i.thgim.com/public/incoming/cm3po4/article71848518.ece/alternates/LANDSCAPE_1200/IMG_iStock-1124679660_2_1_4TGTT1EG.jpg",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice",
-      "description": "The next in our series of festive database solutions for Christmas present delivery",
-      "url": "https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666",
-      "source": "Theregister.com",
-      "date": "2026-12-23",
-      "image": "https://image.theregister.com/4094220.webp?width=1200",
-      "category": "market"
-    },
-    {
-      "title": "Vancouver Whitecaps make history as record-breaking MLS Cup victory over New England Revolution marks new era for league",
-      "description": "Vancouver Whitecaps captured their first MLS Cup with a 1-0 victory over New England Revolution, and the showpiece outperformed last year's Lionel Messi final on television. Powered by Mathias Laborda's decisive strike and a huge Canadian audience, the 2026 d\u2026",
-      "url": "https://www.goal.com/en-us/news/vancouver-whitecaps-mls-cup-2026-tv-ratings-lionel-messi/bltf475f1c2a8cccfb3",
-      "source": "Goal.com",
-      "date": "2026-12-23",
-      "image": "https://s.yimg.com/lo/mysterio/api/290437ab34f510af31e8b8e8c6d5c9fff9843af0ef8f18046b175b9245ed1a80/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgoal_com_505%2F2f9c00c06fe44a25c874b50a72fc7ae4.jpg",
-      "category": "market"
-    },
-    {
-      "title": "The 10 Highest-Grossing Concert Tours Of 2026",
-      "description": "BTS and Bruno Mars were neck and neck in a record year for live music.\nThe post The 10 Highest-Grossing Concert Tours Of 2026 appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news.",
-      "url": "https://www.thepinknews.com/2026/12/23/highest-grossing-touring-artists-2026/",
-      "source": "Thepinknews.com",
-      "date": "2026-12-23",
-      "image": "https://www.thepinknews.com/wp-content/uploads/2026/12/highest-grossing-touring-artists-2026-1.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Using AI to teach AI: Simulations are the Big Four's hot tool for training employees",
-      "description": "As AI takes away much of the dull, repetitive work once done by newly qualified consultants, Big Four firms are rethinking how they train employees.",
-      "url": "https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12",
-      "source": "Business Insider",
-      "date": "2026-12-23",
-      "image": "https://i.insider.com/6b22d00f64802c1a54065336?width=1200&format=jpeg",
-      "category": "market"
-    },
-    {
-      "title": "\u2018The very security we paid for\u2019 is gone: Patients paid fertility startup Gaia $70,000. Then it shut down",
-      "description": "Gaia sold protection against failed cycles. Its Dec. 15 shutdown left patients unsure their clinics were ever paid, and one provider claiming nearly $1.2 million.",
-      "url": "https://fortune.com/2026/12/23/gaia-fertility-startup-shutdown-ivf-patients/",
-      "source": "Fortune",
-      "date": "2026-12-23",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1500645024.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Rupee dips as year-end flows, oil worries pinch",
-      "description": "The rupee ended Wednesday at 92.8450 per dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions. Year-end dollar buying and elevated oil prices weighed on the currency. State-run banks sold dollars near 93, whil\u2026",
-      "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-23",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-216692,resizemode-75,msid-136979373/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch.jpg",
-      "category": "currency"
-    },
-    {
-      "title": "We Need More Permitting Reform",
-      "description": "Government must be able to act in the public interest without corporations running to courts over and over to strike it down.\nThe post We Need More Permitting Reform appeared first on The American Prospect.",
-      "url": "https://prospect.org/2026/12/23/permitting-reform-bipartisan-american-affordability-jobs-act-baaja/",
-      "source": "The American Prospect",
-      "date": "2026-12-23",
-      "image": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/12/dayen-permit-reform-122326.jpg?fit=2119%2C1415&ssl=1",
-      "category": "market"
     }
   ],
   "history": [
@@ -569,7 +569,7 @@
       "platinum_usd_oz": 1366.36
     }
   ],
-  "timestamp": "2026-12-24T16:15:38.842831+05:30",
+  "timestamp": "2026-12-24T19:42:01.934996+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
