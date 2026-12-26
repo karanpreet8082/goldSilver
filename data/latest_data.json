@@ -1,0 +1,578 @@
+{
+  "prices": {
+    "gold": {
+      "price_per_gram_inr": 11284.42,
+      "price_usd_oz": 3788.78,
+      "change_percent": -1.15,
+      "change_value_usd": -44.12,
+      "price_per_10g_inr": 112844.24
+    },
+    "silver": {
+      "price_per_gram_inr": 136.1,
+      "price_usd_oz": 45.7,
+      "change_percent": -2.78,
+      "change_value_usd": -1.31,
+      "price_per_kg_inr": 136101.33
+    },
+    "platinum": {
+      "price_per_gram_inr": 4069.52,
+      "price_usd_oz": 1366.36,
+      "change_percent": -2.15,
+      "change_value_usd": -30.02
+    },
+    "currencies": {
+      "USD_INR": 92.6379,
+      "EUR_INR": 100.792,
+      "GBP_INR": 120.8268,
+      "JPY_INR": 0.575,
+      "CHF_INR": 108.4372,
+      "AUD_INR": 61.0947,
+      "CAD_INR": 64.8816,
+      "SGD_INR": 71.6734
+    },
+    "gold_silver_ratio": 82.91,
+    "timestamp": "2026-12-10T03:29:21.688333",
+    "source": "GoldAPI"
+  },
+  "currencies": {
+    "USD_INR": 92.6379,
+    "EUR_INR": 100.792,
+    "GBP_INR": 120.8268,
+    "JPY_INR": 0.575,
+    "CHF_INR": 108.4372,
+    "AUD_INR": 61.0947,
+    "CAD_INR": 64.8816,
+    "SGD_INR": 71.6734
+  },
+  "analysis": {
+    "gold": {
+      "metal": "gold",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
+      },
+      "summary": "Gold is showing negative signals. Significant daily drop of -1.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-26T17:48:26.861013",
+      "source": "rule-based"
+    },
+    "silver": {
+      "metal": "silver",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
+      },
+      "summary": "Silver is showing negative signals. Significant daily drop of -2.8%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-26T17:48:26.929434",
+      "source": "rule-based"
+    },
+    "platinum": {
+      "metal": "platinum",
+      "recommendation": "SELL",
+      "confidence": {
+        "buy": 10,
+        "sell": 65,
+        "hold": 25
+      },
+      "summary": "Platinum is showing negative signals. Significant daily drop of -2.1%. Technical indicators show bearish trend. Recommendation: SELL with moderate confidence based on current indicators.",
+      "timestamp": "2026-12-26T17:48:26.993163",
+      "source": "rule-based"
+    }
+  },
+  "technical": {
+    "gold": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -8.4% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 112844.24,
+      "resistance": 134616.17,
+      "current_price": 112844.24,
+      "ma_short": 118491.57,
+      "ma_long": 125263.65,
+      "trend_score": -3.5
+    },
+    "silver": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -13.4% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 136101.33,
+      "resistance": 203128.02,
+      "current_price": 136101.33,
+      "ma_short": 147908.53,
+      "ma_long": 172825.28,
+      "trend_score": -3.5
+    },
+    "platinum": {
+      "trend": "bearish",
+      "strength": 6,
+      "signals": [
+        "Price below 4-week moving average (bearish)",
+        "Price below 12-week moving average (bearish)",
+        "Short-term MA below long-term MA (downtrend)",
+        "Weak momentum: -12.6% in 4 weeks",
+        "Near support \u2014 potential buy zone"
+      ],
+      "support": 4069.52,
+      "resistance": 5662.91,
+      "current_price": 4069.52,
+      "ma_short": 4386.2,
+      "ma_long": 4918.79,
+      "trend_score": -3.5
+    }
+  },
+  "news": [
+    {
+      "title": "2027 Precious Metals Outlook: Retail Investors Bet on Gold, Wall Street Backs Silver to Outperform - BigGo Finance",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5LSjRyQlpSX2xoWmV6djR1SG93M3pzRXM4aDBMREN6RGMwUTUtNHJjVkQzRlFLMWhBWjJMU1YwUEtPZkVETWlYcnVsUFFCUjZUWnhLMjFaMmhsWUpUNkhsei1GTkE2OFhqMFotWVpZZ1Yzd0pqbFE?oc=5\" target=\"_blank\">2027 Precious Metals Outlook: Retail Investors Bet on Gold, Wall Str",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LSjRyQlpSX2xoWmV6djR1SG93M3pzRXM4aDBMREN6RGMwUTUtNHJjVkQzRlFLMWhBWjJMU1YwUEtPZkVETWlYcnVsUFFCUjZUWnhLMjFaMmhsWUpUNkhsei1GTkE2OFhqMFotWVpZZ1Yzd0pqbFE?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2026-12-26",
+      "image": "",
+      "category": "metals"
+    },
+    {
+      "title": "Silver Is Down 40% in 2026: What Happened to Precious Metals? - Coinpaper",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTVCTktJU0d6YkhMWS0wTnlBcUlLdVhOdF9LYXk4RUhqWUR2NnFtSzUzeW9lamUtN19rSGJsVFp4cEVNbjBGR0VuY0JXT2RQblpuVjFYdk5GMzFXUVhTTkFnc2g4VmJaUG9aOFdFMWREQmI5NTZEaUJFSkRjbFpTWl9lVWlidjdHV2ZXMkIybw?oc=5\" target=\"_blank\">Silver Is Down 40% in 2026: What ",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTVCTktJU0d6YkhMWS0wTnlBcUlLdVhOdF9LYXk4RUhqWUR2NnFtSzUzeW9lamUtN19rSGJsVFp4cEVNbjBGR0VuY0JXT2RQblpuVjFYdk5GMzFXUVhTTkFnc2g4VmJaUG9aOFdFMWREQmI5NTZEaUJFSkRjbFpTWl9lVWlidjdHV2ZXMkIybw?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2026-12-26",
+      "image": "",
+      "category": "metals"
+    },
+    {
+      "title": "All that glitter is still gold: Gold lost lustre in 2026, but China\u2019s betting big on its enduring value to challenge the dollar",
+      "description": "Gold prices fell during 2026 after central bank sales, deleveraging and US interest rate increases. Households bought gold as property, bond and stock markets weakened, while imports reached 1,560 tonnes. Officials banned gold ETF trading and built a Hong Kon\u2026",
+      "url": "https://m.economictimes.com/opinion/et-commentary/all-that-glitter-is-still-gold-gold-lost-lustre-in-2026-but-chinas-betting-big-on-its-enduring-value-to-challenge-the-dollar/articleshow/137046216.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-25",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-313902,resizemode-75,msid-137046216/opinion/et-commentary/all-that-glitter-is-still-gold-gold-lost-lustre-in-2026-but-chinas-betting-big-on-its-enduring-value-to-challenge-the-dollar.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Boxing Mailbag: Giving gifts to fighters, covering up Santa\u2019s infidelity, and more!",
+      "description": "What\u2019s the perfect gift for a pro boxer? Would you help Santa cheat on Mrs. Claus? Your questions answered!",
+      "url": "https://www.badlefthook.com/boxing-commentary-opinion/121472/boxing-mailbag-giving-gifts-to-fighters-covering-up-santas-infidelity-and-more",
+      "source": "Bad Left Hook",
+      "date": "2026-12-25",
+      "image": "https://s.yimg.com/lo/mysterio/api/9a73c0790df0e3802de70ee2d789c0dfb87fd1c7ba83d58202d1aee7609e9d42/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F60b10304afb73c4eddf9b57e0d8d13c4.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Finance minister outlines five markers for India's 2047 development goal",
+      "description": "Sitharaman says inclusive prosperity, self-reliance, development financing, AI readiness and civilisational continuity will form the basis of policymaking for Viksit Bharat",
+      "url": "https://www.business-standard.com/economy/news/finance-minister-outlines-five-markers-for-india-s-2047-development-goal-126122500827_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-25",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/25/full/1798217853-6536.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Sarjeant Happenings: A year in review",
+      "description": "Gallery director Andrew Clifford reflects on a year of change, challenges and successes.",
+      "url": "https://www.nzherald.co.nz/whanganui-chronicle/news/sarjeant-happenings-a-year-in-review/OPPKFTACH5E67HAF7NQD5BUMZA/",
+      "source": "New Zealand Herald",
+      "date": "2026-12-25",
+      "image": "https://www.nzherald.co.nz/resizer/v2/PVPZBRJ665C6NNII3QSRLTHO2Q.jpg?auth=f60a4ee38650614ea3fcae8cbc62f71a40bfb29eb690f23604969904f2827b7b",
+      "category": "market"
+    },
+    {
+      "title": "Career & Money Predictions, 26th December 2026: Shani Pushya Yoga Favours Smart Saving, Gold Planning and Long-Term Money Decisions",
+      "description": "Shani Pushya Yoga falls on Saturday, with the Moon remaining in Pushya until about 8:10 pm IST. Many families regard this period as favorable for buying gold and making long-term financial choices. The guidance discusses savings plans, jewellery charges, fami\u2026",
+      "url": "https://timesofindia.indiatimes.com/astrology/horoscope/career-money-predictions-26th-december-2026-shani-pushya-yoga-favours-smart-saving-gold-planning-and-long-term-money-decisions/articleshow/137009915.cms",
+      "source": "The Times of India",
+      "date": "2026-12-25",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137010019/137010019.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "Today\u2019s News in a Nutshell",
+      "description": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. PM Balen drives himself to Chitwan, passes through Hetauda without fanfare Prime Minister Balendra Shah\u2026",
+      "url": "https://english.khabarhub.com/2026/25/580989/",
+      "source": "Khabarhub.com",
+      "date": "2026-12-25",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
+      "description": "Gold could rally in 2027 as rising government debt and currency debasement erode purchasing power, supporting demand. Silver could outperform gold, driven by investment demand, its smaller market, and limited scope for supply growth.",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html",
+      "source": "Livemint",
+      "date": "2026-12-25",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Gold_and_Silver_Market_Outlook_1798185029435_Oqhd_1798185033138_gjAz_743bc7dd-1600-451a-889f-ad69f47f3e22_QFZV.png",
+      "category": "central_bank"
+    },
+    {
+      "title": "The Real Medieval Legend Behind the Philosopher's Stone in 'Harry Potter'",
+      "description": "Harry Potter wasn't the only one after the Philosopher\u2019s Stone. See the real medieval alchemy, gold-making quests, and Isaac Newton notes behind the myth.",
+      "url": "https://www.mentalfloss.com/culture/real-medieval-legend-philosophers-stone-harry-potter",
+      "source": "Mental Floss",
+      "date": "2026-12-25",
+      "image": "https://images2.minutemediacdn.com/image/upload/c_fill,w_1200,ar_1:1,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01mad77j1e3kga1esna6.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "A Christmas Prayer",
+      "description": "\u201cNaked and starving as they are, we cannot enough admire the incomparable patience and fidelity of the soldiery. . . .\u201d \u2014General George Washington",
+      "url": "https://www.kunstler.com/p/a-christmas-prayer-572",
+      "source": "Kunstler.com",
+      "date": "2026-12-25",
+      "image": "https://substackcdn.com/image/fetch/$s_!vstU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F233029b1-4646-41f7-a7b1-1418f76717f6_700x476.jpeg",
+      "category": "market"
+    },
+    {
+      "title": "Gold and silver prices increase in domestic market",
+      "description": "KATHMANDU: Gold and silver prices have increased in the domestic market today, with gold rising by Rs 300 per tola and silver gaining Rs 30 per tola. According to the Federation of Nepal Gold and Silver Dealers\u2019 Association, the price of fine gold has been fi\u2026",
+      "url": "https://english.khabarhub.com/2026/25/580922/",
+      "source": "Khabarhub.com",
+      "date": "2026-12-25",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2025/08/Gold-ornaments-displayed-in-a-shop-in-Kathmandu.jpg",
+      "category": "central_bank"
+    },
+    {
+      "title": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas",
+      "description": "Gold and silver prices held firm on Christmas Day, 25 December, across major cities, including Delhi, Mumbai, Chennai and Bengaluru, with 24K gold at \u20b91.25 lakh per 10 grams and 999-purity silver around \u20b91.50 lakh per kg.&nbsp;",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-25-december-friday-24k-22k-gold-rates-999-silver-in-delhi-mumbai-kolkata-on-christmas-11798164813650.html",
+      "source": "Livemint",
+      "date": "2026-12-25",
+      "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/gold_chris_1798166861330_Ngbs_1798166866406_nHP6_064aff47-4dee-4ee7-9476-7143ec37d030_Dpwl.png",
+      "category": "metals"
+    },
+    {
+      "title": "Economic Digest: A Snapshot of Nepal\u2019s Business News",
+      "description": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. The government\u2019s recent economic and development initiatives highlight a growing emphasis on disaster r\u2026",
+      "url": "https://english.khabarhub.com/2026/25/580877/",
+      "source": "Khabarhub.com",
+      "date": "2026-12-25",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/Economic-Digest.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Ten Players for Bruins Fans to Watch at the 2027 World Junior Championship",
+      "description": "The World Junior Championship is always one of the best events on the hockey calendar, and this year should be [\u2026]",
+      "url": "https://bostonhockeynow.com/12-25-26-ten-players-for-bruins-fans-to-watch-at-the-2027-world-junior-championship/",
+      "source": "Bostonhockeynow.com",
+      "date": "2026-12-25",
+      "image": "https://s.yimg.com/lo/mysterio/api/fd0c623a0351049f8ef4e0c96f3271c703f52da06d818b0da8f34fccd5a2fe6e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fboston_hockey_now_articles_731%2Ff07739e0f1849848254df10527fd16e9.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Beijing vows to hit back at US over AI chip curbs, raising trade war fears",
+      "description": "China\u2019s foreign ministry called \u2018on the US side to stop politicising and weaponising trade and tech issues\u2019",
+      "url": "https://www.irishtimes.com/world/us/2026/12/25/beijing-vows-to-hit-back-at-us-over-ai-chip-curbs-raising-trade-war-fears/",
+      "source": "The Irish Times",
+      "date": "2026-12-25",
+      "image": "https://www.irishtimes.com/resizer/v2/ODAKAOMYKJACJH4FC64UGFUHTY.jpg?auth=32db57d9d42148c1e0d0026deab4acb059c22a374221faf0b80513d0757ba73b&smart=true&width=1600&height=900",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The case against listing of Tata Sons in the interest of India's future",
+      "description": "Tata Sons' proposed listing raises concerns over whether public ownership could dilute the long-term stewardship of an institution that has played a major role in India's industrial development.",
+      "url": "https://www.business-standard.com/opinion/columns/the-case-against-listing-of-tata-sons-in-the-interest-of-india-s-future-126122500859_1.html",
+      "source": "Business Standard",
+      "date": "2026-12-25",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/18/full/1795024716-2852.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "It\u2019s official, Bharat Forge-led consortium confirms it has won Rs 15k cr AMCA project, will form new company",
+      "description": "NEW DELHI: Aeronautical Development Agency (ADA) has formally informed Bharat Forge Ltd-led consortium, including state-run BEML and defence electronics",
+      "url": "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms",
+      "source": "The Times of India",
+      "date": "2026-12-25",
+      "image": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137046914/137046914.jpg",
+      "category": "market"
+    },
+    {
+      "title": "17 Tahun Pengayaan CO2 (+300 ppm) pada Pokok Oren Masam",
+      "description": "Pengenalan Artikel ini meringkaskan kajian lama bertajuk \u201cSeventeen years of carbon dioxide enrichment of sour",
+      "url": "https://fazlisyam.com/17-tahun-pengayaan-co2-300-ppm-pada-pokok-oren-masam/",
+      "source": "Fazlisyam.com",
+      "date": "2026-12-25",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "t3-modes added to PyPI",
+      "description": "Composable, persistent runtime modes for Claude Code, Codex, Antigravity, OMP, and Pi (standalone or inside T3 Code).",
+      "url": "https://pypi.org/project/t3-modes/",
+      "source": "Pypi.org",
+      "date": "2026-12-25",
+      "image": null,
+      "category": "market"
+    },
+    {
+      "title": "The renowned 'Oshin' TV series is coming to Netflix",
+      "description": "Four decades ago, the world-famous television series 'Oshin', which captivated millions of people near morning television screens in Japan and later won the hearts of audiences in numerous countries around the globe, is getting ready to enter the new digital \u2026",
+      "url": "https://english.gossiplankanews.com/2026/12/the-renowned-oshin-tv-series-is-coming.html",
+      "source": "Gossiplankanews.com",
+      "date": "2026-12-25",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vt8l4YwHwFEDnYHb8Cs2wz70xtAYkyEbg2uwp_7GixecGmubNh2LK5SCeioynvtL_Mom9Inkoc1rBnUheK8A0HwoetXXmMtgZ1_TyIVr-ncrhViUNKFZ4iMDzZC4d-TVc6uLUc-vzyZjxqh51D7aP_STWgijnL3MM5pA=w1200-h675-p-k-no-nu",
+      "category": "market"
+    },
+    {
+      "title": "10 Things Super AI Could Change Dramatically in 2027, From Coding and Jobs to Medicine, Science and Daily Life",
+      "description": "Predictions for 2027 range from AI systems transforming software development and office work to accelerating science, reshaping education and intensifying debates over energy, security and regulation.",
+      "url": "https://www.ibtimes.com.au/ai-transformations-expected-2027-1881897",
+      "source": "Ibtimes.com.au",
+      "date": "2026-12-25",
+      "image": "https://d.ibtimes.com.au/en/full/1893571/indias-top-10-ai-companies-2026-sarvam-ai.png?w=1600&h=900&q=88&f=fff749af7b6fe2cf84afceb88fbfe850",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Virginia doctor shot in hospital parking lot by self-described ex-patient, police say",
+      "description": "Jonathan John Heiser blamed the doctor he is accused of ambushing at Reston Hospital Center for problems with his recovery from a back issue, police said.",
+      "url": "https://www.nbcnews.com/news/us-news/virginia-doctor-shot-hospital-parking-lot-self-described-ex-patient-rcna616403",
+      "source": "NBC News",
+      "date": "2026-12-25",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261225-virginia-shooting-vl-1043a-1958e5.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Student-debt relief is on Democratic lawmakers\u2019 minds as they take the majority in the new year",
+      "description": "Sen. Bernie Sanders is among the top Democratic lawmakers pushing for broad student-loan forgiveness in the next Congress.",
+      "url": "https://www.businessinsider.com/student-loan-forgiveness-democrats-majority-new-year-debt-relief-repayment-2026-12",
+      "source": "Business Insider",
+      "date": "2026-12-25",
+      "image": "https://i.insider.com/6b2e8ece616bd8d572a463aa?width=1200&format=jpeg",
+      "category": "market"
+    },
+    {
+      "title": "AI-Assisted Hacking, Deepfakes of India Celebrities, Arkansas Data Centers, More: ResearchBuzz AI Update, December 25, 2026",
+      "description": "AI PROBLEMS TechCrunch: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. \"Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, \u2026",
+      "url": "https://researchbuzz.me/2026/12/25/ai-assisted-hacking-deepfakes-of-india-celebrities-arkansas-data-centers-more-researchbuzz-ai-update-december-25-2026/",
+      "source": "Researchbuzz.me",
+      "date": "2026-12-25",
+      "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvczAud3AuY29tXC9pXC9ibGFuay5qcGciLCJ0eHQiOiJSZXNlYXJjaEJ1enoiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6NDMyODc1Nn0.BjdcPIDlw4ZG0Ki13B-quwxnrzAxn9iB5rJXagRMNlcMQ",
+      "category": "market"
+    },
+    {
+      "title": "Social Security cuts state access after cyberattacks",
+      "description": "The Social Security Administration cut ties with state unemployment systems after cyberattacks hit a dozen states, leaving new claims at risk of delays.",
+      "url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+      "source": "Fox News",
+      "date": "2026-12-25",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/retiree-data-protection.jpg",
+      "category": "market"
+    },
+    {
+      "title": "Another hellish Christmas on LA's harrowing Skid Row where the homeless are burning garbage to stay warm and warn 'nobody is safe or sane'",
+      "description": "Those living on Skid Row in Los Angeles this Christmas described the grim conditions they are enduring - as advocates warned the Daily Mail: 'You don't know if they're sleeping or even alive.'",
+      "url": "https://www.dailymail.com/news/article-16393401/Skid-Row-Christmas-homeless-Los-Angeles.html",
+      "source": "Dailymail.com",
+      "date": "2026-12-25",
+      "image": "https://i.dailymail.com/1s/2026/12/24/20/113272163-0-image-a-39_1798145332282.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "A hobbled Mamdani is forced to reckon with NYC's lack of accessibility",
+      "description": "Mayor Zohran Mamdani has been forced to limp around on a scooter or crutches since he tore his Achilles tendon last month.\n \n\nThe mayor's injury has given him a glimpse into the daily struggles of roughly 580,000 other New Yorkers with disabilities that limit\u2026",
+      "url": "https://gothamist.com/news/a-hobbled-mamdani-is-forced-to-reckon-with-nycs-lack-of-accessibility",
+      "source": "Gothamist",
+      "date": "2026-12-25",
+      "image": "https://api-prod.gothamist.com/images/363065/fill-1200x800%7Cformat-webp%7Cwebpquality-85/",
+      "category": "market"
+    },
+    {
+      "title": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
+      "description": "Nigeria seeks more Trump military aid a year after Christmas Day strikes on Islamic State, warning Republican limits could worsen Christian attacks.",
+      "url": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns",
+      "source": "Fox News",
+      "date": "2026-12-25",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/musa-nigeria-1.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Physical Gold And Silver Are \"Must Owns\" In This Chaotic Digital Age",
+      "description": "Physical Gold And Silver Are \"Must Owns\" In This Chaotic Digital Age\n\n Submitted by QTR's Fringe Finance\r\nWhen I sit back and think about what I want to own heading into 2027, there\u2019s one thing that makes a ton of sense to me. I released my 27 Stocks I\u2019m Watc\u2026",
+      "url": "https://www.zerohedge.com/markets/physical-gold-and-silver-are-must-owns-chaotic-digital-age",
+      "source": "Zerohedge.com",
+      "date": "2026-12-24",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Screenshot%202026-12-24%20at%2007.06.55.png",
+      "category": "metals"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-05-15",
+      "week": "2026-W20",
+      "gold_10g": 140736.5,
+      "silver_kg": 243170.57,
+      "platinum_g": 6206.5,
+      "gold_usd_oz": 4568.35,
+      "silver_usd_oz": 78.93,
+      "platinum_usd_oz": 2014.65
+    },
+    {
+      "date": "2026-06-07",
+      "week": "2026-W23",
+      "gold_10g": 132593.54,
+      "silver_kg": 207602.87,
+      "platinum_g": 5449.55,
+      "gold_usd_oz": 4328.87,
+      "silver_usd_oz": 67.78,
+      "platinum_usd_oz": 1779.15
+    },
+    {
+      "date": "2026-06-09",
+      "week": "2026-W24",
+      "gold_10g": 133318.07,
+      "silver_kg": 210317.38,
+      "platinum_g": 5419.88,
+      "gold_usd_oz": 4331.37,
+      "silver_usd_oz": 68.33,
+      "platinum_usd_oz": 1760.87
+    },
+    {
+      "date": "2026-07-05",
+      "week": "2026-W27",
+      "gold_10g": 127936.35,
+      "silver_kg": 191162.72,
+      "platinum_g": 5033.18,
+      "gold_usd_oz": 4175.01,
+      "silver_usd_oz": 62.38,
+      "platinum_usd_oz": 1642.5
+    },
+    {
+      "date": "2026-07-09",
+      "week": "2026-W28",
+      "gold_10g": 126264.96,
+      "silver_kg": 181656.12,
+      "platinum_g": 4961.56,
+      "gold_usd_oz": 4107.77,
+      "silver_usd_oz": 59.1,
+      "platinum_usd_oz": 1614.14
+    },
+    {
+      "date": "2026-08-02",
+      "week": "2026-W31",
+      "gold_10g": 124137.93,
+      "silver_kg": 176726.94,
+      "platinum_g": 5060.13,
+      "gold_usd_oz": 4043.21,
+      "silver_usd_oz": 57.56,
+      "platinum_usd_oz": 1648.1
+    },
+    {
+      "date": "2026-08-09",
+      "week": "2026-W32",
+      "gold_10g": 132963.64,
+      "silver_kg": 194759.63,
+      "platinum_g": 5359.45,
+      "gold_usd_oz": 4341.91,
+      "silver_usd_oz": 63.6,
+      "platinum_usd_oz": 1750.12
+    },
+    {
+      "date": "2026-09-06",
+      "week": "2026-W36",
+      "gold_10g": 134616.17,
+      "silver_kg": 201167.03,
+      "platinum_g": 5540.25,
+      "gold_usd_oz": 4430.18,
+      "silver_usd_oz": 66.2,
+      "platinum_usd_oz": 1823.28
+    },
+    {
+      "date": "2026-09-09",
+      "week": "2026-W37",
+      "gold_10g": 134261.82,
+      "silver_kg": 203128.02,
+      "platinum_g": 5662.91,
+      "gold_usd_oz": 4403.59,
+      "silver_usd_oz": 66.62,
+      "platinum_usd_oz": 1857.35
+    },
+    {
+      "date": "2026-10-04",
+      "week": "2026-W40",
+      "gold_10g": 128317.21,
+      "silver_kg": 187028.65,
+      "platinum_g": 5271.44,
+      "gold_usd_oz": 4142.33,
+      "silver_usd_oz": 60.38,
+      "platinum_usd_oz": 1701.72
+    },
+    {
+      "date": "2026-10-09",
+      "week": "2026-W41",
+      "gold_10g": 130198.6,
+      "silver_kg": 187649.77,
+      "platinum_g": 5237.36,
+      "gold_usd_oz": 4179.89,
+      "silver_usd_oz": 60.24,
+      "platinum_usd_oz": 1681.4
+    },
+    {
+      "date": "2026-11-01",
+      "week": "2026-W44",
+      "gold_10g": 118437.13,
+      "silver_kg": 150153.09,
+      "platinum_g": 4387.55,
+      "gold_usd_oz": 3875.65,
+      "silver_usd_oz": 49.13,
+      "platinum_usd_oz": 1435.75
+    },
+    {
+      "date": "2026-11-08",
+      "week": "2026-W45",
+      "gold_10g": 123202.59,
+      "silver_kg": 157176.22,
+      "platinum_g": 4656.78,
+      "gold_usd_oz": 4071.67,
+      "silver_usd_oz": 51.94,
+      "platinum_usd_oz": 1539
+    },
+    {
+      "date": "2026-11-09",
+      "week": "2026-W46",
+      "gold_10g": 124312.48,
+      "silver_kg": 159630.43,
+      "platinum_g": 4690.45,
+      "gold_usd_oz": 4110.88,
+      "silver_usd_oz": 52.79,
+      "platinum_usd_oz": 1551.08
+    },
+    {
+      "date": "2026-12-06",
+      "week": "2026-W49",
+      "gold_10g": 113606.98,
+      "silver_kg": 138726.15,
+      "platinum_g": 4128.04,
+      "gold_usd_oz": 3795.53,
+      "silver_usd_oz": 46.35,
+      "platinum_usd_oz": 1379.15
+    },
+    {
+      "date": "2026-12-10",
+      "week": "2026-W50",
+      "gold_10g": 112844.24,
+      "silver_kg": 136101.33,
+      "platinum_g": 4069.52,
+      "gold_usd_oz": 3788.78,
+      "silver_usd_oz": 45.7,
+      "platinum_usd_oz": 1366.36
+    }
+  ],
+  "timestamp": "2026-12-26T23:18:27.003145+05:30",
+  "run_info": {
+    "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
+    "timezone": "Asia/Kolkata",
+    "source": "GoldAPI"
+  }
+}
