@@ -31,7 +31,7 @@
       "SGD_INR": 71.844
     },
     "gold_silver_ratio": 84.52,
-    "timestamp": "2027-01-01T11:34:12.533648",
+    "timestamp": "2027-01-01T15:13:51.195351",
     "source": "GoldAPI"
   },
   "currencies": {
@@ -54,7 +54,7 @@
         "hold": 25
       },
       "summary": "Gold is showing positive signals. Strong daily gain of 1.3%. Technical indicators show bullish trend. Recommendation: BUY with moderate confidence based on current indicators.",
-      "timestamp": "2027-01-01T11:34:16.444707",
+      "timestamp": "2027-01-01T15:13:55.377118",
       "source": "rule-based"
     },
     "silver": {
@@ -66,7 +66,7 @@
         "hold": 25
       },
       "summary": "Silver is showing positive signals. Strong daily gain of 4.4%. Technical indicators show bullish trend. Recommendation: BUY with moderate confidence based on current indicators.",
-      "timestamp": "2027-01-01T11:34:16.493576",
+      "timestamp": "2027-01-01T15:13:55.428484",
       "source": "rule-based"
     },
     "platinum": {
@@ -78,7 +78,7 @@
         "hold": 26
       },
       "summary": "Platinum is showing positive signals. Technical indicators show bullish trend. Price above key moving averages. Recommendation: BUY with moderate confidence based on current indicators.",
-      "timestamp": "2027-01-01T11:34:16.541240",
+      "timestamp": "2027-01-01T15:13:55.477378",
       "source": "rule-based"
     }
   },
@@ -137,6 +137,15 @@
   },
   "news": [
     {
+      "title": "US Treasury selloff drags India bonds to 2-month low",
+      "description": "Indian government bonds opened 2027 under pressure as rising US Treasury yields and oil prices dampened investor sentiment. The benchmark 2036 yield climbed to 7.3418%, a two-month high, from Thursday\u2019s 7.3040% close. Brent gained 3.8% to $91.30 a barrel, reviving inflation worries in energy-importi",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
+      "source": "Economic Times Markets",
+      "date": "2027-01-01",
+      "image": "",
+      "category": "inflation"
+    },
+    {
       "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
       "description": "The rupee ended Friday at 93.55 per dollar, pressured by rising oil prices and a stronger US dollar. Trading was thin in the first session of 2027 as investors weighed Iran-related risks and Federal Reserve rate expectations. Oil jumped 7% after US officials met on Iran, while the dollar index hit a",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
@@ -146,49 +155,112 @@
       "category": "geopolitics"
     },
     {
-      "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
-      "description": "Gold surged nearly 75% in 2025 and hit record highs in January 2026, but had surrendered almost 30% by December. Defensive stocks, typically valued for steady earnings, also struggled through 2026 across technology, consumer goods and utilities. Infosys fell 24%, BPCL 23% and Tata Consultancy Servic",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
-      "source": "Economic Times Markets",
+      "title": "UBS Sets 2027 Precious Metals Outlook With Gold at $5,000, Silver at $90 and Platinum at $1,900 - Yahoo Finance UK",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHF2LWZqNHRseG5mc2VjWmRqaTJxbFRCVXVNbFhDSERBMk9uLXBKT0d3Rm1fOG9RaUZPV3RJMkZNNkdzZnFSSlR1NFpWMkZvOU4tN1JWaVVpWjVsMjE1bFVmTzN4TThDTk9IWHJWNUJvVERUemZrWkRBNm5WbVRGMVFMUE0?oc=5\" target=\"_blank\">UBS Sets 2027 Precious Metals Outlook With Gold ",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHF2LWZqNHRseG5mc2VjWmRqaTJxbFRCVXVNbFhDSERBMk9uLXBKT0d3Rm1fOG9RaUZPV3RJMkZNNkdzZnFSSlR1NFpWMkZvOU4tN1JWaVVpWjVsMjE1bFVmTzN4TThDTk9IWHJWNUJvVERUemZrWkRBNm5WbVRGMVFMUE0?oc=5",
+      "source": "Google News - Precious Metals",
+      "date": "2027-01-01",
+      "image": "",
+      "category": "platinum"
+    },
+    {
+      "title": "Liquid Metal Pulls Gold and Silver From E-Waste - Technology Org",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQMkdqdE5JT3RZSTJyeFA0M0dkbjVoeS1zQ1NvTDNaaU50UnlSM3dHSVd0SWF4RmRTR0hWQnAtNDNORFdBdmNaRVhrQ1hvbk9uQmsyX0pQMDVsV3JnT0gtbHRBekRfRnNFMkRELWtMWlJhbHA2T1Fsc25xeU5xRHZrYi1Xdw?oc=5\" target=\"_blank\">Liquid Metal Pulls Gold and Silver From E-Waste</",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMkdqdE5JT3RZSTJyeFA0M0dkbjVoeS1zQ1NvTDNaaU50UnlSM3dHSVd0SWF4RmRTR0hWQnAtNDNORFdBdmNaRVhrQ1hvbk9uQmsyX0pQMDVsV3JnT0gtbHRBekRfRnNFMkRELWtMWlJhbHA2T1Fsc25xeU5xRHZrYi1Xdw?oc=5",
+      "source": "Google News - Precious Metals",
       "date": "2027-01-01",
       "image": "",
       "category": "metals"
     },
     {
-      "title": "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
-      "description": "US earnings rose an estimated 34% in 2026, yet the S&amp;P 500 gained only 8.4%, or about 12.6% for Indian investors after the rupee's 4% fall. For 2027, analysts expect profit growth of 16.4%, while AI spending, Fed rate rises, a 5.04% 10-year yield, tariffs and the LRS rules are the main risks. Th",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms",
-      "source": "Economic Times Markets",
-      "date": "2027-01-01",
-      "image": "",
+      "title": "1911 Gold Engages More Capital Ltd. for Marketing Services",
+      "description": "VANCOUVER, BC, Dec. 31, 2026 /CNW/ -- 1911 Gold Corporation (\"1911 Gold\" or the \"Company\") (TSXV: AUMB) (OTCQX: AUMBF) (FRA: 2KY) announces that it has entered into an agreement with More Capital Ltd. (\"More Capital\"), to provide communication and marketing\u2026",
+      "url": "https://www.cantechletter.com/newswires/1911-gold-engages-more-capital-ltd-for-marketing-services/",
+      "source": "Cantech Letter",
+      "date": "2026-12-31",
+      "image": "https://www.cantechletter.com/wp-content/uploads/2026/12/1911-Gold-Corporation-1911-Gold-Engages-More-Capital-Ltd-for-Ma.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "Futures Slide, Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat, Metal Tariffs",
+      "description": "Futures Slide, Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat, Metal Tariffs\n\n US futures are lower on the last trading day of 2026 as Trump weighs another round of major strikes on Iran, two days after bombing Cuba, and slaps a 15% tarif\u2026",
+      "url": "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs",
+      "source": "Zerohedge.com",
+      "date": "2026-12-31",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/trader%20looking%2023_2.jpg",
       "category": "geopolitics"
     },
     {
-      "title": "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027",
-      "description": "Indian markets ended 2026 in the red amid global uncertainties, inflation and volatility. Leading brokerages remain optimistic about 2027, projecting Nifty targets and identifying promising stocks across key sectors.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms",
-      "source": "Economic Times Markets",
-      "date": "2027-01-01",
-      "image": "",
-      "category": "inflation"
-    },
-    {
-      "title": "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year",
-      "description": "PL Capital has named five Indian stocks as picks for 2027: Archean Chemicals, KEI Industries, Ramkrishna Industries, Sona Blw Precision Forgings and Zensar Technologies. The recommendations draw on chart patterns, support levels and indicators, and include targets and stop-losses. KEI needs to hold ",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-pl-capital-selects-sona-blw-kei-industries-3-others-as-its-top-technical-picks-for-new-year/slideshow/137216183.cms",
-      "source": "Economic Times Markets",
-      "date": "2027-01-01",
-      "image": "",
-      "category": "currency"
-    },
-    {
-      "title": "Morgan Stanley Bitcoin ETF and Three Rivals Attracted $1.88B in 2026",
-      "description": "The Morgan Stanley Bitcoin ETF attracted $896.2 million in net inflows in 2026, making it one of only four U.S. spot Bitcoin funds with positive net flows as the year nears its end.",
-      "url": "https://www.dcforecasts.com/analysis/morgan-stanley-bitcoin-etf-2026-four-funds-inflows/",
-      "source": "Dcforecasts.com",
+      "title": "GNV\u2019s Top 10 Undercovered World News Stories of 2026",
+      "description": "At the end of each year, many news organizations look back at what they consider the year\u2019s major stories. Global News View (GNV) does too, but from a different perspective: It looks for stories that powerful media outlets choose to ignore. Rather than focus \u2026",
+      "url": "https://www.fairobserver.com/more/science/gnvs-top-10-undercovered-world-news-stories-of-2026/",
+      "source": "Fair Observer",
       "date": "2026-12-31",
-      "image": "https://www.dcforecasts.com/wp-content/uploads/2026/12/morgan-stanley-bitcoin-etf-2026-four-funds-inflows.webp",
+      "image": "https://www.fairobserver.com/wp-content/uploads/2026/12/2026-news.jpg",
       "category": "market"
+    },
+    {
+      "title": "Trump shocks markets with new copper tariffs, causing prices to surge",
+      "description": "Copper prices surged as President Donald Trump rolled out new tariffs, while oil jumped after reports said the president was considering more strikes on Iran.",
+      "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+      "source": "NBC News",
+      "date": "2026-12-31",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261231-copper-rs-e6be4a.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "With One DGX Spark, I Put a 120-Billion-Parameter AI on My Desk. Now I Can Use It From Anywhere",
+      "description": "Using one of Nvidia's AI developer mini desktops, an open model, and a free Tailscale account, I set up\u2014in just an afternoon\u2014a private assistant that I can access from anywhere.\nWhen I decided to dive into local AI, the biggest obstacle wasn't the hardware. I\u2026",
+      "url": "https://uk.pcmag.com/ai/169211/with-one-dgx-spark-i-put-a-120-billion-parameter-ai-on-my-desk-now-i-can-use-it-from-anywhere",
+      "source": "PCMag.com",
+      "date": "2026-12-31",
+      "image": "https://sm.pcmag.com/pcmag_uk/news/w/with-one-d/with-one-dgx-spark-i-put-a-120-billion-parameter-ai-on-my-de_pds9.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Sensex, Nifty snap 10-year winning run",
+      "description": "Sensex, Nifty fall 3\u20134% for the year despite Thursday rebound; pharma leads sector gains over 33% as DIIs invest \u20b96.65 lakh crore to limit losses; Nifty SmallCap edges up over 9% even as Midcap ends a tad higher in 2026",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece",
+      "source": "BusinessLine",
+      "date": "2026-12-31",
+      "image": "https://bl-i.thgim.com/public/incoming/oluf0b/article71872386.ece/alternates/LANDSCAPE_1200/iStock-1405176819.jpg",
+      "category": "market"
+    },
+    {
+      "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+      "description": "The Securities and Exchange Board of India (SEBI) has notified revised governance norms for depositories, capping the tenure of managing directors at eight years in a single institution, along with stricter rules for the physical storage of gold and silver he\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
+      "source": "Economictimes.com",
+      "date": "2026-12-31",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-49164,resizemode-75,msid-137199444/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms.jpg",
+      "category": "metals"
+    },
+    {
+      "title": "Silver jumps nearly 7% amid Iran tensions",
+      "description": "Precious metals extended gains on Thursday as reports that the United States was considering fresh strikes on Iran stoked fears of renewed fighting in the Middle East.At 3:37 pm CET, silver jumped 6.8...",
+      "url": "https://biztoc.com/x/e664142268cebf2a",
+      "source": "Biztoc.com",
+      "date": "2026-12-31",
+      "image": "https://cdn.biztoc.com/e664142268cebf2a_s.webp",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Copper Surges As Trump Unleashes \"Surprise\" Tariffs, Threatening Another Global Squeeze",
+      "description": "Copper Surges As Trump Unleashes \"Surprise\" Tariffs, Threatening Another Global Squeeze\n\n President Trump delivered commodity traders one final geopolitical shock before the chaotic year comes to a close, announcing overnight sweeping tariffs on refined coppe\u2026",
+      "url": "https://www.zerohedge.com/commodities/copper-surges-trump-unleashes-surprise-tariffs-threatening-another-global-squeeze",
+      "source": "Zerohedge.com",
+      "date": "2026-12-31",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/2026-12-31_06-58-22.jpg",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Chinese Restrictions Could Open Path For Tajikistan As US Looks To Source Key Critical Mineral",
+      "description": "The United States and China have extended their trade truce by six months, but once again failed to make headway on Beijing\u2019s critical mineral export restrictions that have roiled American supply chains but could open the way for deals with Tajikistan.",
+      "url": "https://www.rferl.org/a/china-us-tajikistan-antimony-critical-minerals/33931230.html",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "date": "2026-12-31",
+      "image": "https://gdb.rferl.org/fed510a0-51a9-460a-7921-08ddfa912cba_cx17_cy9_cw82_w1200_r1.jpg",
+      "category": "supply_demand"
     },
     {
       "title": "Chasing returns, ignoring risk: What mutual fund investors got wrong in 2026 and how to fix it in 2027 \u2014 Experts suggest",
@@ -197,24 +269,6 @@
       "source": "Livemint",
       "date": "2026-12-31",
       "image": "https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/Mutual_Fund_Mistakes__2026_to_2027_1798712393031_lswk_1798712404010_vEyH_a68f5597-e0d5-407b-bae1-416a3b08f61d_9RM6.png",
-      "category": "metals"
-    },
-    {
-      "title": "2027: Yayi vows to complete projects, attract new investments to Ogun",
-      "description": "APC governorship candidate Solomon Adeola (Yayi) pledges to complete Governor Abiodun\u2019s ongoing projects and attract new investments to Ogun State in 2027.\n\nRead More: https://punchng.com/2027-yayi-vows-to-complete-projects-attract-new-investments-to-ogun/",
-      "url": "https://punchng.com/2027-yayi-vows-to-complete-projects-attract-new-investments-to-ogun/",
-      "source": "The Punch",
-      "date": "2026-12-31",
-      "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/31111613/15d43c3f-556a-4ddc-9dd0-a7d52bafefaa_1798712173-1024x630.webp",
-      "category": "market"
-    },
-    {
-      "title": "Chess prodigy schoolgirl, 11, from north-west London wins silver at world championship final",
-      "description": "Bodhana Sivanandan was beaten in the Istanbul blitz chess final yesterday - narrowly missing out on becoming the youngest world champion in chess history.",
-      "url": "https://www.dailymail.com/news/article-16403597/Chess-prodigy-schoolgirl-11-London-wins-silver-world-championship.html",
-      "source": "Dailymail.com",
-      "date": "2026-12-31",
-      "image": "https://i.dailymail.com/1s/2026/12/31/08/113359833-0-image-m-26_1798707013030.jpg",
       "category": "metals"
     },
     {
@@ -227,15 +281,6 @@
       "category": "currency"
     },
     {
-      "title": "Man remanded to aid probe into Sri Semantan gold scheme",
-      "description": "The man is believed to be Kedai Emas Sri Semantan Sdn Bhd's deputy marketing director in Sarawak.",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/man-remanded-to-aid-probe-into-sri-semantan-gold-scheme",
-      "source": "Free Malaysia Today",
-      "date": "2026-12-31",
-      "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/12/1cadbae1-5232-4611-9590-77b12ffcc332-MAHKAMAH-KUCHING-SARAWAKMIN08232.jpg",
-      "category": "metals"
-    },
-    {
       "title": "Gold-silver passive FoF funds vs separate gold and silver ETFs: Where should you put money in 2027? Check returns, costs",
       "description": "Gold-silver passive FoFs offer exposure to both metals through one fund, while Gold ETFs and Silver ETFs allow investors to invest in each metal individually. Over one year, Gold ETFs fell 7.44%, gold-silver FoFs declined 21.92%, and Silver ETFs lost 34.02%.&\u2026",
       "url": "https://www.livemint.com/money/personal-finance/goldsilver-passive-fof-funds-vs-separate-gold-and-silver-etfs-where-should-you-put-money-in-2027-check-returns-costs-11798703267526.html",
@@ -245,166 +290,121 @@
       "category": "metals"
     },
     {
-      "title": "20 Best Day Spas and Wellness Retreats in Australia for 2027 as Burnt-Out Travellers Seek Slower Escapes",
-      "description": "From Sydney bathhouses and Melbourne wellness escapes to Queensland retreats and Victorian hot springs, this guide highlights 20 Australian destinations for relaxation, recovery and mindful travel in 2027.",
-      "url": "https://www.ibtimes.com.au/best-day-spas-wellness-retreats-australia-2027-1882535",
-      "source": "Ibtimes.com.au",
+      "title": "Auckland, Sydney first major cities to welcome 2027 as fireworks light up the sky",
+      "description": "Auckland rang in the New Year with spectacular fireworks around its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display amid heightened security following Australia\u2019s worst mass shooting in decades last year.",
+      "url": "https://nypost.com/2026/12/31/world-news/auckland-sydney-first-major-cities-to-welcome-2027-as-fireworks-light-up-the-sky/",
+      "source": "New York Post",
       "date": "2026-12-31",
-      "image": "https://d.ibtimes.com.au/en/full/1898168/20-best-spas-wellness-retreats-australia-2027.jpg?w=1600&h=900&q=88&f=70c78057f84399e384a76986e57649f1",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153381629.jpg?quality=75&strip=all&w=1200",
       "category": "market"
     },
     {
-      "title": "Oil top gainer among commodities in 2026",
-      "description": "Oil is set to emerge as the biggest gainer in commodities this year as the Iran war triggered a historic energy supply crisis, while precious metals suffered some of the steepest losses on rising interest rates and a stronger US dollar.",
-      "url": "https://www.rte.ie/news/business/2026/1231/1604385-oil-top-gainer-among-commodities-in-2026/",
-      "source": "RTE",
+      "title": "Gucci owner discarded 150,000 luxury goods worth $78m in one year rather than selling them at discount, firm reveals after CEO called customers 'crazies' who are 'milked like cows'",
+      "description": "The disclosure comes after the French luxury group's CEO Luca de Meo sparked outrage by describing its wealthiest customers as 'crazies' who are 'milked like cows'.",
+      "url": "https://www.dailymail.com/news/article-16404071/Gucci-owner-discarded-150-000-luxury-goods-worth-78m-one-year-selling-discount-firm-reveals-CEO-called-customers-crazies-milked-like-cows.html",
+      "source": "Dailymail.com",
       "date": "2026-12-31",
-      "image": "https://www.rte.ie/images/001c9586-1600.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Nifty tops 25,200, Sensex up 542 points",
-      "description": "Benchmark indices extended gains on Thursday afternoon, the last session of 2026, with the Nifty 50 moving above 25,200. BSE Ltd led gainers on the index, while UltraTech Cement led losers.",
-      "url": "https://www.thehindubusinessline.com/markets/nifty-tops-25200-sensex-up-542-points/article71875861.ece",
-      "source": "BusinessLine",
-      "date": "2026-12-31",
-      "image": "https://bl-i.thgim.com/public/incoming/p0w3ip/article71875876.ece/alternates/LANDSCAPE_1200/iStock-2260474979%202.jpg",
+      "image": "https://i.dailymail.com/1s/2026/12/31/14/113341931-0-image-m-12_1798729040161.jpg",
       "category": "market"
     },
     {
-      "title": "Silver up over 4% on geopolitical tensions",
-      "description": "Prices of precious metals rose on Thursday, with silver soaring more than 4%, as investors turned to safe-haven assets amid heightened geopolitical tensions. Silver surged 4.69% to $42.31 per ounce, w...",
-      "url": "https://biztoc.com/x/6f08814708ec3cb0",
-      "source": "Biztoc.com",
+      "title": "New York Democrat Pushes Mandate Requiring Gun Owners to Obtain $1 Million in Liability Insurance",
+      "description": "New York Assemblywoman Nikki Lucas (D) pre-filed A223 Wednesday that would require gun owners to obtain a $1 million liability insurance policy.\nThe post New York Democrat Pushes Mandate Requiring Gun Owners to Obtain $1 Million in Liability Insurance appeare\u2026",
+      "url": "https://www.breitbart.com/2nd-amendment/2026/12/31/new-york-democrat-pushes-mandate-requiring-gun-owners-to-obtain-1-million-in-liability-insurance/",
+      "source": "Breitbart News",
       "date": "2026-12-31",
-      "image": "https://cdn.biztoc.com/6f08814708ec3cb0_s.webp",
-      "category": "geopolitics"
+      "image": "https://media.breitbart.com/media/2026/12/AP22182852190339-640x335.png",
+      "category": "market"
     },
     {
-      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-      "description": "Brent and US crude are set for their biggest annual gains since 2021, while gold, silver and palladium suffer steep losses amid a stronger dollar and higher interest rates.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
-      "source": "BusinessLine",
+      "title": "Dollar may wrong-foot bears again in 2027, say investors",
+      "description": "The dollar's 2026 rise caught investors off guard, as expectations of higher interest rates helped deliver annual gains. Analysts point to rate outlooks, economic growth, and overseas buying of US stocks and bonds as key supports. After two rate hikes, Federa\u2026",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+      "source": "Economictimes.com",
       "date": "2026-12-31",
-      "image": "https://bl-i.thgim.com/public/incoming/rxveg2/article71875469.ece/alternates/LANDSCAPE_1200/iStock-959381934.jpg",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-5133394,resizemode-75,msid-137204266/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors.jpg",
       "category": "central_bank"
     },
     {
-      "title": "Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper imports",
-      "description": "Hindustan Copper shares rallied around 10% after US President Donald Trump announced tariffs on refined copper imports, triggering a sharp rally in global copper prices. The stock rebounded from a 52-week low, despite steep recent losses, as tariff developmen\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/hindustan-copper-shares-rally-10-as-red-metal-prices-soar-after-trump-slaps-15-tariff-on-refined-copper-imports/articleshow/137187641.cms",
-      "source": "Economictimes.com",
-      "date": "2026-12-31",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-271800,resizemode-75,msid-137187641/markets/stocks/news/hindustan-copper-shares-rally-10-as-red-metal-prices-soar-after-trump-slaps-15-tariff-on-refined-copper-imports.jpg",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Microsoft Windows woefully behind the times at keeping time",
-      "description": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
-      "source": "Theregister.com",
-      "date": "2026-12-31",
-      "image": "https://image.theregister.com/5313873.webp?width=1200",
-      "category": "market"
-    },
-    {
-      "title": "The ten most beautiful women in Hollywood are revealed according to the 'Golden Ratio' - and Zendaya and Anne Hathaway top the list",
-      "description": "Anne Hathaway, Zendaya and Lucy Liu have been crowned Hollywood's most beautiful women according to a new study using the Greek Golden Ratio of Beauty.",
-      "url": "https://www.dailymail.com/lifestyle/article-16401775/The-ten-beautiful-women-Hollywood-revealed-according-Golden-Ratio-Zendaya-Anne-Hathaway-list.html",
+      "title": "Title-chasing women's team Stoke City REJECT chance to be promoted, blaming 'massive jump' in costs... just hours before Bet365 boss Denise Coates - whose family owns the club - had her \u00a3276m pay revealed",
+      "description": "Stoke City's women's performance director Steph Wakelin explained that the semi-professional side made the decision to turn down the chance of promotion last season.",
+      "url": "https://www.dailymail.com/sport/football/article-16404027/stoke-city-women-reject-promotion-costs.html",
       "source": "Dailymail.com",
       "date": "2026-12-31",
-      "image": "https://i.dailymail.com/1s/2026/12/31/10/113360135-0-image-m-13_1798714240276.jpg",
-      "category": "metals"
-    },
-    {
-      "title": "syrx-security-sdk added to PyPI",
-      "description": "Syrx AI Security & Governance SDK \u2014 local MicroBrain defense-in-depth for AI agents",
-      "url": "https://pypi.org/project/syrx-security-sdk/",
-      "source": "Pypi.org",
-      "date": "2026-12-31",
-      "image": null,
+      "image": "https://i.dailymail.com/1s/2026/12/31/14/113365641-0-image-m-43_1798728092861.jpg",
       "category": "market"
     },
     {
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "description": "Protect your home against allergens and more with these air purifiers from brands like Coway, Levoit, and IQAir.",
-      "url": "https://www.wired.com/story/best-air-purifiers/",
-      "source": "Wired",
+      "title": "The 20 Biggest Films Of 2026 At The Worldwide Box Office",
+      "description": "The biggest cinema releases of 2026, ranked by global ticket sales, from Disney\u2019s live-action Moana to two giant Marvel blockbusters.\nThe post The 20 Biggest Films Of 2026 At The Worldwide Box Office appeared first on PinkNews | Latest lesbian, gay, bi and tr\u2026",
+      "url": "https://www.thepinknews.com/2026/12/31/2026-worldwide-box-office/",
+      "source": "Thepinknews.com",
       "date": "2026-12-31",
-      "image": "https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/16:9/w_1200,h_675,c_limit/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg",
+      "image": "https://www.thepinknews.com/wp-content/uploads/2026/12/2026-worldwide-box-office-featured.jpg",
       "category": "market"
     },
     {
-      "title": "Why The Falcons Grew 59% In Value In 2026 \u2014 More Than Any Other Major U.S. Sports Team",
-      "description": "Despite disappointing results on the field, the Falcons are now worth $10.1 billion as Mercedes-Benz Stadium cements itself as a year-round entertainment powerhouse.",
-      "url": "https://www.forbes.com/sites/hanktucker/2026/12/23/why-the-falcons-grew-59-in-value-in-2026-more-than-any-other-major-us-sports-team/",
-      "source": "Forbes",
+      "title": "Show HN: Neuro-symbolic MCP microkernel \u2013 100% compliance on a local 14B LLM",
+      "description": "Article URL: https://github.com/1timnightingale/neuroSymbolic\nComments URL: https://news.ycombinator.com/item?id=51133678\nPoints: 1\n# Comments: 0",
+      "url": "https://github.com/1timnightingale/neuroSymbolic",
+      "source": "Github.com",
       "date": "2026-12-31",
-      "image": "https://s.yimg.com/lo/mysterio/api/7336f4279b9e03716fb487f299dc9cac563c17db522784cd32283076657c27b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-      "category": "market"
-    },
-    {
-      "title": "yawn-agent added to PyPI",
-      "description": "Asynchronous agent runs, tool orchestration and model ports",
-      "url": "https://pypi.org/project/yawn-agent/",
-      "source": "Pypi.org",
-      "date": "2026-12-31",
-      "image": null,
-      "category": "market"
-    },
-    {
-      "title": "Trump Signs Bill Banning Chinese Car Sales from U.S. Until at Least 2042",
-      "description": "President Donald Trump signed a bill late Wednesday night effectively banning Chinese cars from being sold in the U.S. until at least 2042.\nThe post Trump Signs Bill Banning Chinese Car Sales from U.S. Until at Least 2042 appeared first on Breitbart.",
-      "url": "https://www.breitbart.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-from-u-s-until-at-least-2042/",
-      "source": "Breitbart News",
-      "date": "2026-12-31",
-      "image": "https://media.breitbart.com/media/2026/12/china-car-sales-640x335.jpg",
-      "category": "market"
-    },
-    {
-      "title": "Analiz\u0103 WSJ. La doi ani de c\u00e2nd Donald Trump a declan\u0219at un r\u0103zboi comercial \u00eentre SUA \u0219i Canada, c\u00e2\u0219tig\u0103torul pare a fi China. For\u021bat\u0103 s\u0103 supravie\u021buiasc\u0103, cu cel mai mare partener al s\u0103u devenit amenin\u021b\u0103tor \u0219i imprevizibil, Canada vrea s\u0103 construiasc\u0103 o conduct\u0103 de petrol spre Asia, a acceptat importurile de ma\u0219ini electrice din China \u0219i vrea chiar o limitare a dolarului american, ca moned\u0103 de schimb.",
-      "description": "The Wall Street Journal g\u0103zduie\u0219te o ampl\u0103 analiz\u0103 a evolu\u021biei rela\u021biilor comerciale dintre Canada \u0219i China, urm\u0103rind negocierile premierului Mark Carney cu Beijingul, dar \u0219i precau\u021bia acestuia, \u00een condi\u021biile \u00een care China negociaz\u0103 \u0219i cu SUA \u0219i Rusia o \u00eemp\u0103r\u2026",
-      "url": "https://www.biziday.ro/380669-2/",
-      "source": "Biziday.ro",
-      "date": "2026-12-31",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdCkMKXVPbOamP3NKC-7adSqMPELHjEua_c5BFggU2EBgPTLoN71edo2s&s=10",
-      "category": "supply_demand"
-    },
-    {
-      "title": "Stephen Miller just tipped his hand with a six-word 'dangerous threat': ex-prosecutor",
-      "description": "Stephen Miller's six-word post about 2027 is a \"dangerous threat\" to President Donald Trump's critics, a former federal prosecutor warned Thursday.\"NSPM-7 will be a priority 2027,\" the White House chief of staff wrote on X on Wednesday night.The shorthand ref\u2026",
-      "url": "https://www.rawstory.com/stephen-miller-2678902547/",
-      "source": "Raw Story",
-      "date": "2026-12-31",
-      "image": "https://www.rawstory.com/media-library/white-house-deputy-chief-of-staff-stephen-miller-speaks-to-members-of-the-media-at-the-white-house-in-washington-d-c-on-july.jpg?id=67150521&width=1200&height=1200&coordinates=333%2C0%2C334%2C0",
+      "image": "https://opengraph.githubassets.com/10ca715474cb1077d2e0e234bb42f9b9b28c4e3fc2d8687c0ee4cc728e62aa24/1timnightingale/neuroSymbolic",
       "category": "geopolitics"
     },
     {
-      "title": "Are Banks and Stores Open on New Year's Day 2027? Walmart, Publix, Costco and New Year's Eve Hours to Know Now",
-      "description": "Banks and post offices close on New Year's Day, while Walmart and many retailers remain open. Store, pharmacy, delivery and holiday hours vary by location.",
-      "url": "https://www.ibtimes.com.au/new-years-eve-day-hours-banks-walmart-publix-1882536",
-      "source": "Ibtimes.com.au",
+      "title": "Under Trump, More Workers May Be Classified as Independent Contractors",
+      "description": "Beyond depriving workers of foundational legal protections, misclassification also devastates workers\u2019 wallets.",
+      "url": "https://inequality.org/article/trump-dol-worker-misclassification/",
+      "source": "Inequality.org",
       "date": "2026-12-31",
-      "image": "https://d.ibtimes.com.au/en/full/1838471/publix-supermarket-pictured-norcross-ga-feb-8-2002.jpg?w=1600&h=900&q=88&f=155f29f640710aae8047a2f71a9a71fe",
+      "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2169590088-2400x1350.jpg",
       "category": "market"
     },
     {
-      "title": "How to get your money back after paying for a prepaid meter",
-      "description": "Who qualifies for a prepaid meter refund under the MAP scheme, how electricity credits work over 120 months and what to do if your DisCo has not paid.\n\nRead More: https://punchng.com/how-to-get-your-money-back-after-paying-for-a-prepaid-meter/",
-      "url": "https://punchng.com/how-to-get-your-money-back-after-paying-for-a-prepaid-meter/",
+      "title": "Analysis:Dollar may wrong-foot bears again in 2027, investors say",
+      "description": "NEW YORK, Dec 31 : The dollar wrong-footed investors in 2026. It may do so again.\u00a0The greenback's rally in the past year defied many market participants' expectations, and some forex market experts expect the currency to remain strong in 2027, bolstered by ro\u2026",
+      "url": "https://www.channelnewsasia.com/business/analysisdollar-may-wrong-foot-bears-again-in-2027-investors-say-6745001",
+      "source": "CNA",
+      "date": "2026-12-31",
+      "image": "https://dam.mediacorp.sg/image/upload/s--Pn-nEnMh--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-31T145005Z_1_LYNXMPEMBU0PD_RTROPTP_3_USA-TRUMP-TARIFFS-INDONESIA.JPG?itok=Fr_iR8qg",
+      "category": "currency"
+    },
+    {
+      "title": "2026: Customs generate N12.3bn revenue, seize N2.5bn contraband in Kwara",
+      "description": "Kwara Customs Area Command generated N12.3bn in revenue and seized contraband worth N2.5bn in 2026, despite the closure of the Benin border, Ogundeyi says.\n\nRead More: https://punchng.com/2026-customs-generate-n12-3bn-revenue-seize-n2-5bn-contraband-in-kwara/",
+      "url": "https://punchng.com/2026-customs-generate-n12-3bn-revenue-seize-n2-5bn-contraband-in-kwara/",
       "source": "The Punch",
       "date": "2026-12-31",
-      "image": "https://punchng.com/wp-content/uploads/2026/06/Prepaid-meters-1536x864_1782517354-1200x630.webp",
-      "category": "market"
+      "image": "https://cdn.punchng.com/wp-content/uploads/2026/11/06171525/Nigeria-Customs-Service-1_1793981725-1200x630.webp",
+      "category": "geopolitics"
     },
     {
-      "title": "Checking Our Predictions for 2026",
-      "description": "Happy New Year's Eve!\u00a0 We mark that occasion by checking the predictions we made last year on New Year's Day, 2026. And come back tomorrow to make your predictions for 2027. These are free posts, so everyone can play.",
-      "url": "https://www.patheos.com/blogs/geneveith/2026/12/checking-our-predictions-for-2026/",
-      "source": "Patheos",
+      "title": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
+      "description": "Florida's pension fund divestment over the West Bank settlement goods ban could extend to the UK, Canada, France and Norway, a new report reveals.",
+      "url": "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts",
+      "source": "Fox News",
       "date": "2026-12-31",
-      "image": "https://wp-media.patheos.com/blogs/sites/305/2026/12/sport-game-celebration-cup-lighting-honor-618279-pxhere.com_.jpg",
-      "category": "market"
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/07/dublin-pro-palestinian-presser.jpg",
+      "category": "currency"
+    },
+    {
+      "title": "Dollar posts best year in a decade",
+      "description": "NEW YORK, Dec 31 : The US dollar posted its best year in over a decade on Thursday as traders evaluated how many times the Federal Reserve is likely to hike rates next year, with trading volumes thin ahead of Friday\u2019s New Year\u2019s Day holiday.The currency has b\u2026",
+      "url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981",
+      "source": "CNA",
+      "date": "2026-12-31",
+      "image": "https://dam.mediacorp.sg/image/upload/s--8hDgqfAX--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-31T143608Z_2_LYNXMPEMBU0OL_RTROPTP_3_USA-BONDS-REPO.JPG?itok=DSu_T59V",
+      "category": "central_bank"
+    },
+    {
+      "title": "Dollar heads for best year since 2015",
+      "description": "NEW YORK, Dec 31 : The US dollar was on track to post its best year in over a decade on Thursday as traders evaluated how many times the Federal Reserve is likely to hike rates next year, with trading volumes thin ahead of Friday\u2019s New Year\u2019s Day holiday.The \u2026",
+      "url": "https://www.channelnewsasia.com/business/dollar-heads-best-year-2015-6744981",
+      "source": "CNA",
+      "date": "2026-12-31",
+      "image": "https://dam.mediacorp.sg/image/upload/s--8hDgqfAX--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-31T143608Z_2_LYNXMPEMBU0OL_RTROPTP_3_USA-BONDS-REPO.JPG?itok=DSu_T59V",
+      "category": "central_bank"
     }
   ],
   "history": [
@@ -579,7 +579,7 @@
       "platinum_usd_oz": 1451.89
     }
   ],
-  "timestamp": "2027-01-01T17:04:16.549749+05:30",
+  "timestamp": "2027-01-01T20:43:55.483657+05:30",
   "run_info": {
     "schedule": "4\u00d7 daily (9 AM, 12 PM, 3 PM, 6 PM IST)",
     "timezone": "Asia/Kolkata",
